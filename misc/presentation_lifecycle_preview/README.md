@@ -78,3 +78,28 @@ The check requires both frame endpoints, both confirmations, a background/active
 Simulator reports are refused by default. `--allow-simulator` permits checking their explicitly lower-capability record structure; it still grants no device acceptance. Pair checks compare reported target, machine, OS/build, bundle version, initial thermal state and low-power mode, and require distinct run UUIDs. These fields cannot prove report origin, installed app identity or fresh process launches. The current reports do not establish matching charging state, orientation, UIKit stage geometry, or Home/touch health; record and review those separately.
 
 The [23 November host evidence](../../docs/evidence/ipados-1641-presentation-report-check-20261123.md) records synthetic negative tests and their limits. No actual iPad export has been checked yet.
+
+## Mac offscreen shader check
+
+`host_palette_probe.m` is an explicit macOS command-line diagnostic using public Foundation and Metal. It compiles the frozen `palette-v1.metal` text through `newLibraryWithSource:options:nil:error:` and reads four interior pixels from one owned 64×64 BGRA texture. It creates no window or drawable. The frozen fixture is an exact 442-byte copy of the embedded v1 shader, SHA-256 `af321f16bea0209c1054a819bacd82dcd858eccc5a440b45621487e7b24ee379`. The probe refuses other input bytes. Recheck the current app source against this snapshot before applying the result to a later app revision.
+
+From this directory, the tested build uses the full Xcode 26 SDK and linker together; adjust both paths for your installation:
+
+```sh
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang \
+  -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX26.0.sdk \
+  -fobjc-arc -Wall -Wextra -Werror -mmacosx-version-min=13.0 \
+  -framework Foundation -framework Metal host_palette_probe.m \
+  -o /tmp/macws_host_palette_probe
+/tmp/macws_host_palette_probe palette-v1.metal valid
+/tmp/macws_host_palette_probe palette-v1.metal invalid-source
+/tmp/macws_host_palette_probe palette-v1.metal clear-only
+```
+
+The OS runtime compiler is used; the optional offline Xcode Metal Toolchain is not required. Ordinary Mac GPU access is required. In the tested Codex sandbox, Metal device creation returned nil; the same binary succeeded with ordinary host execution outside that sandbox.
+
+Each mode is one process. Valid and clear-only submit one command buffer each; invalid-source submits none. Valid mode requires the four exact palette samples. Invalid-source appends fixed invalid syntax after checking the base fixture identity and requires a genuine Metal compile error. Its reported `shader_sha256` names the base fixture, not the deliberately modified compiler input. Clear-only requires four actual black samples and a failed palette comparison. Exit 0 means the selected mode produced its expected result, including the expected negative controls. It does not mean every mode rendered the palette.
+
+A 15-second alarm covers work after the handler is installed in `main`; its handler exits directly without logging. Startup before that point is outside this timer. GPU completion has a separate eight-second wait; a parent may impose an additional launch/wait limit. Timing out does not cancel already committed GPU work. Samples are inspected only after successful completion. The report has a separate `macos-offscreen` scope and always keeps `device_acceptance`, `presentation_observed` and `original_freeze_fixed` false. The app report checker refuses this schema.
+
+The [dated Mac runtime evidence](../../docs/evidence/ipados-1641-host-palette-runtime-20261123.md) includes actual GPU results, controls, deadline verification and the matched sandbox/host stock-test comparison. This establishes Mac shader/pipeline/readback behavior for the recorded source. iPad runtime compilation, MTKView lifecycle, drawable presentation, Home/touch response and the original freeze remain separate acceptance steps.

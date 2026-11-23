@@ -1,0 +1,487 @@
+{
+  "app_main_unchanged": {
+    "bytes": 22330,
+    "sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7"
+  },
+  "build": {
+    "arc": true,
+    "compiler": "Xcode26 clang",
+    "exit": 0,
+    "initial_mixed_sdk_link_failure_retained": true,
+    "minimum_macos": "13.0",
+    "sdk": "MacOSX26.0",
+    "stderr_bytes": 0,
+    "warnings_as_errors": true
+  },
+  "component_downloads": 0,
+  "date": "2026-11-23",
+  "deadline_check": {
+    "binary_sha256": "b4bb589d274566d70efcacc4fb513ced99db57b8ab3e78bf04698663f0c85121",
+    "device_calls": 0,
+    "elapsed_seconds": 15.009956040999896,
+    "exit": 124,
+    "filled_pipe_bytes": 65536,
+    "parent_had_to_kill": false,
+    "parent_timeout_seconds": 20,
+    "scope": "host-process-only",
+    "stdout_bytes": 0,
+    "test": "owned full stderr pipe"
+  },
+  "device_acceptance": false,
+  "device_connections": 0,
+  "device_mutations": 0,
+  "final_host_modes": {
+    "clear-only": {
+      "command_status": 4,
+      "compiler_error_code": 0,
+      "compiler_error_domain": "",
+      "compiler_succeeded": true,
+      "device_acceptance": false,
+      "elapsed_seconds": 0.08028749999903084,
+      "exit": 0,
+      "four_samples_match": false,
+      "gpu_command_buffers_submitted": 1,
+      "gpu_error": "",
+      "gpu_wait_seconds": 8,
+      "in_main_deadline_seconds": 15,
+      "metal_device_name": "Apple M1 Pro",
+      "metal_device_present": true,
+      "mode": "clear-only",
+      "original_freeze_fixed": false,
+      "outcome": "expected_pixel_rejection",
+      "presentation_observed": false,
+      "sample_bgra": [
+        [
+          0,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ]
+      ],
+      "schema": "macws.host-palette-probe.v1",
+      "scope": "macos-offscreen",
+      "shader_bytes": 442,
+      "shader_sha256": "af321f16bea0209c1054a819bacd82dcd858eccc5a440b45621487e7b24ee379"
+    },
+    "invalid-source": {
+      "compiler_error_code": 3,
+      "compiler_error_domain": "MTLLibraryErrorDomain",
+      "compiler_succeeded": false,
+      "device_acceptance": false,
+      "elapsed_seconds": 0.29982716599988635,
+      "exit": 0,
+      "gpu_command_buffers_submitted": 0,
+      "gpu_wait_seconds": 8,
+      "in_main_deadline_seconds": 15,
+      "metal_device_name": "Apple M1 Pro",
+      "metal_device_present": true,
+      "mode": "invalid-source",
+      "original_freeze_fixed": false,
+      "outcome": "expected_compiler_rejection",
+      "presentation_observed": false,
+      "schema": "macws.host-palette-probe.v1",
+      "scope": "macos-offscreen",
+      "shader_bytes": 442,
+      "shader_sha256": "af321f16bea0209c1054a819bacd82dcd858eccc5a440b45621487e7b24ee379"
+    },
+    "valid": {
+      "command_status": 4,
+      "compiler_error_code": 0,
+      "compiler_error_domain": "",
+      "compiler_succeeded": true,
+      "device_acceptance": false,
+      "elapsed_seconds": 1.4478460419995827,
+      "exit": 0,
+      "four_samples_match": true,
+      "gpu_command_buffers_submitted": 1,
+      "gpu_error": "",
+      "gpu_wait_seconds": 8,
+      "in_main_deadline_seconds": 15,
+      "metal_device_name": "Apple M1 Pro",
+      "metal_device_present": true,
+      "mode": "valid",
+      "original_freeze_fixed": false,
+      "outcome": "palette_readback_match",
+      "presentation_observed": false,
+      "sample_bgra": [
+        [
+          0,
+          0,
+          255,
+          255
+        ],
+        [
+          0,
+          255,
+          0,
+          255
+        ],
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          255,
+          255,
+          255
+        ]
+      ],
+      "schema": "macws.host-palette-probe.v1",
+      "scope": "macos-offscreen",
+      "shader_bytes": 442,
+      "shader_sha256": "af321f16bea0209c1054a819bacd82dcd858eccc5a440b45621487e7b24ee379"
+    }
+  },
+  "fixture_matches_extracted_app_literals": true,
+  "full_suites_in_sandbox": {
+    "guide": {
+      "errors": 0,
+      "failure_records_match_previous_full_suite": true,
+      "failures": 43,
+      "protocol_compile_exit": 0,
+      "protocol_run_exit": 0,
+      "runtime_switch_audit_exit": 0,
+      "skips": 13,
+      "suite_exit": 1,
+      "tests": 1526
+    },
+    "macpad": {
+      "errors": 0,
+      "failure_records_match_previous_full_suite": true,
+      "failures": 43,
+      "protocol_compile_exit": 0,
+      "protocol_run_exit": 0,
+      "runtime_switch_audit_exit": 0,
+      "skips": 13,
+      "suite_exit": 1,
+      "tests": 1522
+    }
+  },
+  "host": {
+    "build": "26A434",
+    "macos": "27.0.1",
+    "metal_device_name": "Apple M1 Pro"
+  },
+  "host_executable": {
+    "bytes": 74008,
+    "sha256": "b4bb589d274566d70efcacc4fb513ced99db57b8ab3e78bf04698663f0c85121",
+    "slices": [
+      {
+        "architecture": "arm64",
+        "uuid": "78BEF534-DB4B-37F3-8117-889A8936B1D8"
+      }
+    ]
+  },
+  "host_outputs_refused_by_app_report_checker": true,
+  "limits": {
+    "MTKView_or_drawable_lifecycle_validated": false,
+    "gpu_completion_wait_seconds": 8,
+    "home_or_touch_health_observed": false,
+    "iPad_shader_backend_validated": false,
+    "in_main_deadline_seconds": 15,
+    "invalid_compiler_input": {
+      "bytes": 487,
+      "sha256": "9709f636be3f21f905d61ec641ca85669593fa7cc67e8ec0893fcfd4c7d81f39"
+    },
+    "maximum_command_buffers_per_probe_process": 1,
+    "parent_wait_limit_after_launch_seconds": 20,
+    "private_texture_dimensions": [
+      64,
+      64
+    ],
+    "shader_hash_in_invalid_mode_names_base_input": true,
+    "shared_readback_buffer_bytes": 1024,
+    "startup_before_alarm_covered": false,
+    "timeout_cancels_committed_gpu_work": false
+  },
+  "original_freeze_fixed": false,
+  "presentation_observed": false,
+  "private_binary_patch_applied": false,
+  "probe_source": {
+    "bytes": 9896,
+    "sha256": "98eed9fc774d834f9a2f83a653a24840472cf2f67fbb7c142db86b5502f91fb1"
+  },
+  "raw_host_file_fingerprints": {
+    "blocked-stderr-deadline-v1.json": {
+      "bytes": 349,
+      "sha256": "342403302673d86db826248c8a1ffab4dbddb80639838e324a54f795a8be28fe"
+    },
+    "build-v1.stderr": {
+      "bytes": 1590,
+      "sha256": "a56098a0c15fb26ba143a249f4f72a0883629c2d6517edf4fdfaa92ed7fa7204"
+    },
+    "build-v1.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-v2.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-v2.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-v3.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "build-v3.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "exact-palette-v1.metal": {
+      "bytes": 442,
+      "sha256": "af321f16bea0209c1054a819bacd82dcd858eccc5a440b45621487e7b24ee379"
+    },
+    "final-clear-only-v1.receipt.json": {
+      "bytes": 629,
+      "sha256": "420c0a5fe61a80d5695e617aa08de5851d09630aed98843dd650bfbae40ef38f"
+    },
+    "final-clear-only-v1.stderr": {
+      "bytes": 251,
+      "sha256": "ffdb3b689c1c103b544b07ead73b68f0339278ea057b73e91df4bcf4a9138981"
+    },
+    "final-clear-only-v1.stdout": {
+      "bytes": 997,
+      "sha256": "943e135f1aba1322c56a399c8b6737db89c2176a350cb0b1ccbf83325e9cb4bb"
+    },
+    "final-controls-v1.json": {
+      "bytes": 345,
+      "sha256": "bf3396191da1a339dace4e0865f1f184ab56369f63ef953b3e8ea4a697294f23"
+    },
+    "final-invalid-source-v1.receipt.json": {
+      "bytes": 637,
+      "sha256": "01b0f1a494c52fa4ed0cf0f379ef001032fafa13da3dba2ee549d65d7220a990"
+    },
+    "final-invalid-source-v1.stderr": {
+      "bytes": 117,
+      "sha256": "7231dadc6731315ecb56a4f47951ecde54a7862fbe2b876dfbb1fae703062695"
+    },
+    "final-invalid-source-v1.stdout": {
+      "bytes": 826,
+      "sha256": "efee0b698504494dda1ab0717322b3ff751915489fb7f6110777e48f637bb9d0"
+    },
+    "final-refusal-hash-v1.metal": {
+      "bytes": 442,
+      "sha256": "6a344bdc5b71d90a38ba9adbbd7c1fc51673783ee1ee730255fb48d496727334"
+    },
+    "final-refusal-hash-v1.stderr": {
+      "bytes": 38,
+      "sha256": "ac33b0010adbbc60df7537e81e4e47269bf51dcfc887e4b19576f7625412ebf0"
+    },
+    "final-refusal-hash-v1.stdout": {
+      "bytes": 499,
+      "sha256": "d307cb79271c76559792f02a04f281a0bbbd0af920c76092123170f432998ab1"
+    },
+    "final-refusal-length-v1.metal": {
+      "bytes": 441,
+      "sha256": "5e98c38e5e24d6470f702e317b0571af37ddfbad6d392ade2ae8fe9adf8949cd"
+    },
+    "final-refusal-length-v1.stderr": {
+      "bytes": 38,
+      "sha256": "ac33b0010adbbc60df7537e81e4e47269bf51dcfc887e4b19576f7625412ebf0"
+    },
+    "final-refusal-length-v1.stdout": {
+      "bytes": 384,
+      "sha256": "ac17a0ef333eabbdb908afb82aba2c37dddf812558adc5978fe1549f52c527a2"
+    },
+    "final-sandbox-v1.receipt.json": {
+      "bytes": 246,
+      "sha256": "8771485d4ef25ab2c240bfb9789d5062386688d49295522d3122b4e8ace81db0"
+    },
+    "final-sandbox-v1.stderr": {
+      "bytes": 77,
+      "sha256": "76850d2455d633edb28f8db55ed670e3b41f95e2ca45317dc8d76ae4732ced0e"
+    },
+    "final-sandbox-v1.stdout": {
+      "bytes": 534,
+      "sha256": "2eb67c9175b3422ed23cbe73b4e24cf56f2fb86b7c705aa9eb498022e060f2f4"
+    },
+    "final-valid-v1.receipt.json": {
+      "bytes": 618,
+      "sha256": "2413c15df6892daa0235e95c81714f32135148c98463c78cf0c8126860b6efae"
+    },
+    "final-valid-v1.stderr": {
+      "bytes": 251,
+      "sha256": "ffdb3b689c1c103b544b07ead73b68f0339278ea057b73e91df4bcf4a9138981"
+    },
+    "final-valid-v1.stdout": {
+      "bytes": 999,
+      "sha256": "c158d20fa072f1de6db853efccd99652cf72b8536f712c1f058e78ffaf55366b"
+    },
+    "guide-audit-v1.log": {
+      "bytes": 102,
+      "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+    },
+    "guide-full-v1.log": {
+      "bytes": 55156,
+      "sha256": "fea5128381305862e1e71ef663618e3865783987c120c2c922d5e516d80da183"
+    },
+    "host-clear-only-v1.stderr": {
+      "bytes": 251,
+      "sha256": "ffdb3b689c1c103b544b07ead73b68f0339278ea057b73e91df4bcf4a9138981"
+    },
+    "host-clear-only-v1.stdout": {
+      "bytes": 1003,
+      "sha256": "dfb172154bd569134ff141380c0bb4a23772558d27892c0e5860336876106389"
+    },
+    "host-invalid-source-v1.stderr": {
+      "bytes": 117,
+      "sha256": "7231dadc6731315ecb56a4f47951ecde54a7862fbe2b876dfbb1fae703062695"
+    },
+    "host-invalid-source-v1.stdout": {
+      "bytes": 832,
+      "sha256": "cf7befe0a0336e97652b8fff9d4477c1dea90ea488ce23b63b5c152b0f302cda"
+    },
+    "host-valid-v1.stderr": {
+      "bytes": 251,
+      "sha256": "ffdb3b689c1c103b544b07ead73b68f0339278ea057b73e91df4bcf4a9138981"
+    },
+    "host-valid-v1.stdout": {
+      "bytes": 1005,
+      "sha256": "1e8864013576a5f543f58c554ac319a4933c97ac82185809f93645f5964a47f3"
+    },
+    "host_palette_probe-v3.source.m": {
+      "bytes": 9896,
+      "sha256": "98eed9fc774d834f9a2f83a653a24840472cf2f67fbb7c142db86b5502f91fb1"
+    },
+    "input-refusals-v1.json": {
+      "bytes": 440,
+      "sha256": "f15351ff2b7246e4c3dc266ee26f4ba992cb896654ceefdd823cef45552eb2f9"
+    },
+    "invalid-source-control-v1.metal": {
+      "bytes": 487,
+      "sha256": "9709f636be3f21f905d61ec641ca85669593fa7cc67e8ec0893fcfd4c7d81f39"
+    },
+    "macpad-audit-v1.log": {
+      "bytes": 102,
+      "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+    },
+    "macpad-full-v1.log": {
+      "bytes": 52737,
+      "sha256": "ab4e6827e797b9f7ab00c106e21fdab942a6be9dbc81c02b9da2445c839dc107"
+    },
+    "run_final_controls.py": {
+      "bytes": 2181,
+      "sha256": "c16f141b3fcdf570b1a30c0cb876573b34ce07b7d2162d62086ba521db95bb4d"
+    },
+    "sandbox-valid-v1.receipt.json": {
+      "bytes": 687,
+      "sha256": "6956ffeaabf167969d1822b75a179d2531432fecedf6f5e179ecedbb43d55709"
+    },
+    "sandbox-valid-v1.stderr": {
+      "bytes": 77,
+      "sha256": "76850d2455d633edb28f8db55ed670e3b41f95e2ca45317dc8d76ae4732ced0e"
+    },
+    "sandbox-valid-v1.stdout": {
+      "bytes": 540,
+      "sha256": "a911e6a7fa6e2c8ea19ccf9e738106596840760905410eb68c9d333ea40634d2"
+    },
+    "stock-host-v1.log": {
+      "bytes": 1542,
+      "sha256": "72a6e1958889febf9620edd83c8bbf86975b6f5d93c243356eb69699733b48c5"
+    },
+    "stock-sandbox-v1.log": {
+      "bytes": 61073,
+      "sha256": "7b69f5fc68f0640c78fafe99b7124054adb74ebc50c75a28f53791451e6c42f1"
+    },
+    "wrong-hash-v1.metal": {
+      "bytes": 442,
+      "sha256": "4426e94fcf9db7ca3da714f9452bb1d7f52a5811fe95a381775cfb30bb4e0ee8"
+    },
+    "wrong-hash-v1.stderr": {
+      "bytes": 38,
+      "sha256": "ac33b0010adbbc60df7537e81e4e47269bf51dcfc887e4b19576f7625412ebf0"
+    },
+    "wrong-hash-v1.stdout": {
+      "bytes": 505,
+      "sha256": "69cc8441839366ad9b7e5fbf04dd0dc5608c9a550082e2c321027fad9a9c3aae"
+    },
+    "wrong-length-v1.metal": {
+      "bytes": 443,
+      "sha256": "5dbe828095e184b1ae9a4a36d5eb8804c66a03ac65d65f9b0f1c797b878feaf8"
+    },
+    "wrong-length-v1.stderr": {
+      "bytes": 38,
+      "sha256": "ac33b0010adbbc60df7537e81e4e47269bf51dcfc887e4b19576f7625412ebf0"
+    },
+    "wrong-length-v1.stdout": {
+      "bytes": 390,
+      "sha256": "e2bd7518c4c1120da87a2e009d2e9f37f475374ed9b359cdb54930ba5185b6c0"
+    }
+  },
+  "same_binary_sandbox_attempt": {
+    "binary_sha256": "b4bb589d274566d70efcacc4fb513ced99db57b8ab3e78bf04698663f0c85121",
+    "elapsed_seconds": 0.019607374999395688,
+    "exit": 2,
+    "outcome": "metal_device_unavailable",
+    "submissions": 0,
+    "tool_execution": "default sandbox"
+  },
+  "schema": "macws.ipados-1641-host-palette-runtime-evidence.v1",
+  "scope": "macos-offscreen",
+  "shader_fixture": {
+    "bytes": 442,
+    "sha256": "af321f16bea0209c1054a819bacd82dcd858eccc5a440b45621487e7b24ee379"
+  },
+  "stock_comparison": {
+    "historical_failure_multiset_match": true,
+    "injected_library_present": false,
+    "methods": 11,
+    "optional_office_fixture_executed": false,
+    "ordinary_host_exit": 0,
+    "ordinary_host_failures": 0,
+    "ordinary_host_result": "OK",
+    "same_command_and_source_inputs": true,
+    "sandbox_exit": 1,
+    "sandbox_failures": 43,
+    "source_fingerprints": {
+      "misc/macws_nocopy_contract_probe.m": {
+        "bytes": 6966,
+        "sha256": "d1a8389e8931d5f33e8c6bf1f2d9d6fe1c7ecf7d943a0359a9e174c61b3279bc"
+      },
+      "misc/macws_texture_sampling_probe.m": {
+        "bytes": 28260,
+        "sha256": "af7f528e2015c323b1e37521936803e05532394bfa088242fed75ac35a37950c"
+      },
+      "misc/macws_texture_stride_probe.m": {
+        "bytes": 20613,
+        "sha256": "7f65e6c04b4d9e761a9c4566a66479acc2515368e50e10c05dd9979eba37ebc5"
+      },
+      "misc/test_nocopy_contract_probe.py": {
+        "bytes": 8482,
+        "sha256": "45ad530a3e4c31c0be63410a30d835520881298afdffb7acf10dae9b4f19f2a0"
+      },
+      "misc/test_texture_sampling_probe.py": {
+        "bytes": 15603,
+        "sha256": "fab850f4b979a68dff2ee7c14fe201e733affaf5bc1f41e3cadb332efd1b2a4d"
+      },
+      "misc/test_texture_stride_probe_contract.py": {
+        "bytes": 13150,
+        "sha256": "82cdc3b052b657528394ac9edc978b6761601d086e29d4d117ae4f347f9ebfab"
+      }
+    }
+  }
+}

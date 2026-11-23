@@ -1,5 +1,13 @@
 # iPadOS 16.4.1: next single stopped control
 
+**23 November Mac runtime result.** The [pinned offscreen probe](evidence/ipados-1641-host-palette-runtime-20261123.md)
+compiled and executed the exact v1 palette shader on the Mac, with matching
+GPU samples, a rejected invalid shader and a black-frame negative control.
+The 11 stock Metal methods reproduced all 43 historical failure records inside
+the sandbox and passed outside it under the same command and source inputs.
+These are Mac-only results. No iPad access, drawable presentation, device
+acceptance or original-freeze fix is established.
+
 **23 November offline report check.** The [local record checker](evidence/ipados-1641-presentation-report-check-20261123.md)
 checks the standalone app's completed v1 reports without contacting a device.
 Forty-seven synthetic tests and a 7,335-input mutation exercise cover endpoint,
