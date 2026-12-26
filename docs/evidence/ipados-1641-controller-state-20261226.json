@@ -1,0 +1,560 @@
+{
+  "app_source": {
+    "bytes": 22330,
+    "sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7"
+  },
+  "copied_frame_and_event": {
+    "bytes": 738,
+    "sha256": "c8bda1c0db96a5fc01775d6288cdde3a450469b2fa65dd329457248b496459a6"
+  },
+  "copied_methods": {
+    "confirmVisible": {
+      "bytes": 489,
+      "sha256": "2a7dc9d52657f154a1e30d9435343c8af28adb6fcecb8cf5e599096df5d9bafd"
+    },
+    "drawInMTKView": {
+      "bytes": 4896,
+      "sha256": "032074ec9e0190aeafaafde5513041e5759525f1b9580f855a881db980955301"
+    },
+    "drawableSizeWillChange": {
+      "bytes": 230,
+      "sha256": "7ab9b7c6b8c7f2c26fc3e71f445675abf66d6d5718cf43c1befb25abe718128b"
+    },
+    "fail": {
+      "bytes": 329,
+      "sha256": "c70b6112e64ccf0c70f2ae70742f1bc260b3fd0207a0e77417ee917b367610e3"
+    },
+    "frameObserved": {
+      "bytes": 364,
+      "sha256": "8135aae487f0f9ff49da842de9b0f9e080b1a669c2466ec84b96fcdf75a5f5a7"
+    },
+    "lifecycle": {
+      "bytes": 994,
+      "sha256": "d273ee47935596eedb373c0f66f92a58fee6eca0ece8a489ce4c7c36875e9bf1"
+    },
+    "modeChanged": {
+      "bytes": 137,
+      "sha256": "7e0f3dba72dd3adadbd85ddb59d90af4edfa0de31ff99e8fb3b5da8a20a01186"
+    },
+    "paletteDrawn": {
+      "bytes": 258,
+      "sha256": "4db12ee31cf0a2590949bc5b9c134391fcaf0682cddfa636f5c5f8828091ab80"
+    },
+    "record": {
+      "bytes": 655,
+      "sha256": "7e16bc2b9ee4fdd6f331f89646bfe4268fdd39b565684e2dfd1865fc7ec5c0a2"
+    },
+    "requestFrame": {
+      "bytes": 752,
+      "sha256": "ca113cfaa4f870e1d1a279b9b41bd8a098313351121cb047af3e7af95b5c3845"
+    },
+    "startRun": {
+      "bytes": 978,
+      "sha256": "50e365198edd6ccf831f58da47de6dfc670002c00198109430f773b0aec9617e"
+    },
+    "stopRun": {
+      "bytes": 92,
+      "sha256": "51220d88858c6fe0b44e0d1d4bb3dcd289dadbfcf9bb514dde3c0d6c4abebe6e"
+    }
+  },
+  "counterfactual": {
+    "app_source_sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7",
+    "counterfactual_include": {
+      "bytes": 10229,
+      "sha256": "22b31501062d18a57c6a784a4b52c919e1040c9619769c25951d7ad73f503002"
+    },
+    "expected_exit": 1,
+    "fault": "added deferred getter access in presentation callback main-queue block",
+    "observed_exit": 1,
+    "original_include": {
+      "bytes": 10186,
+      "sha256": "b6dc55df5c2f254dc3fc834ac260d015fafe3e4cbf07d4bbbff1266c5ce2bbf6"
+    },
+    "summary": {
+      "device_acceptance": false,
+      "gpu_executed": false,
+      "original_freeze_fixed": false,
+      "passed": false,
+      "presentation_observed": false,
+      "reason": "callback observation",
+      "scope": "host-copied-controller-synthetic",
+      "synthetic_inputs": true,
+      "ui_lifecycle_observed": false
+    },
+    "synthetic_only": true
+  },
+  "date": "2026-12-26",
+  "device_acceptance": false,
+  "device_connections": 0,
+  "device_mutations": 0,
+  "full_suites_in_sandbox": {
+    "guide": {
+      "c_protocol_compile_exit": 0,
+      "c_protocol_run_exit": 0,
+      "errors": 0,
+      "failures": 43,
+      "runtime_switch_audit_exit": 0,
+      "same_failure_multiset_as_previous": true,
+      "skips": 13,
+      "suite_exit": 1,
+      "tests": 1532
+    },
+    "macpad": {
+      "c_protocol_compile_exit": 0,
+      "c_protocol_run_exit": 0,
+      "errors": 0,
+      "failures": 43,
+      "runtime_switch_audit_exit": 0,
+      "same_failure_multiset_as_previous": true,
+      "skips": 13,
+      "suite_exit": 1,
+      "tests": 1528
+    }
+  },
+  "gpu_executed": false,
+  "limits": {
+    "archived_iPad_crash_reproduced": false,
+    "compile_wait_seconds": 60,
+    "getter_sentinel_is_stricter_synthetic_rule": true,
+    "harness_input_limit_bytes": 131072,
+    "native_in_main_alarm_seconds": 10,
+    "native_startup_before_alarm_covered": false,
+    "new_output_directory_required": true,
+    "real_UIKit_MetalKit_objects_used": false,
+    "real_concurrent_driver_delivery_tested": false,
+    "real_shader_or_resource_setup_executed": false,
+    "run_wait_seconds": 20,
+    "source_input_limit_bytes": 65536,
+    "source_version_pinned": true,
+    "visible_device_acceptance_pending": true
+  },
+  "original_freeze_fixed": false,
+  "presentation_observed": false,
+  "private_native_patch_applied": false,
+  "production_app_changed": false,
+  "python_integration_tests": {
+    "exit": 0,
+    "methods": 6,
+    "native_cases_total": 32
+  },
+  "raw_host_file_fingerprints": {
+    "controller-state-20261226-attempt1/controller_frame.inc": {
+      "bytes": 738,
+      "sha256": "c8bda1c0db96a5fc01775d6288cdde3a450469b2fa65dd329457248b496459a6"
+    },
+    "controller-state-20261226-attempt1/controller_methods.inc": {
+      "bytes": 10186,
+      "sha256": "b6dc55df5c2f254dc3fc834ac260d015fafe3e4cbf07d4bbbff1266c5ce2bbf6"
+    },
+    "controller-state-20261226-attempt1/controller_state_harness.m": {
+      "bytes": 23633,
+      "sha256": "e1d8d3941269e954bc33fc6bf9f34f95e1525e06aa6ce670070567882903df89"
+    },
+    "controller-state-20261226-attempt1/device-api-branch": {
+      "bytes": 134320,
+      "sha256": "38c384981e1974717c6cad73015c4817343122e674878a9f0861b1daf33df0ed"
+    },
+    "controller-state-20261226-attempt1/device-api-branch-build.receipt.json": {
+      "bytes": 1295,
+      "sha256": "f8400a40dbdcece06919222c09f4593f69354c621ec921d24ba378ef238fa0b0"
+    },
+    "controller-state-20261226-attempt1/device-api-branch-build.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt1/device-api-branch-build.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt1/device-api-branch-run.receipt.json": {
+      "bytes": 498,
+      "sha256": "d1dfc6cae2d1317fb66ea32f7124e1eb9810059053791889a8319817cfc5c1ce"
+    },
+    "controller-state-20261226-attempt1/device-api-branch-run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt1/device-api-branch-run.stdout": {
+      "bytes": 1884,
+      "sha256": "eabdd52c568eea544de9f772699a4165ad8532fa5b938340a1416467b346ebac"
+    },
+    "controller-state-20261226-attempt1/inputs.json": {
+      "bytes": 2286,
+      "sha256": "c70123e46fb5a7f0bdb52c49b830445bb4b83bd9e8ceae41992d7f3cb3513c58"
+    },
+    "controller-state-20261226-attempt1/result.json": {
+      "bytes": 7099,
+      "sha256": "c21895bb5e9be968c3276aae1028e5d6ce7f366d4f8bed1dfcfe8a602969abbd"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch": {
+      "bytes": 133704,
+      "sha256": "6238cfd35d0d10f9d9c419bc82c46908d7d3fa285de2100e53bacbbfbd7f6545"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch-build.receipt.json": {
+      "bytes": 1298,
+      "sha256": "1385182295e953ed88e7c25fd8c6f6d1ea3d98d3f9ab6699f6b150bd15148983"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch-build.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch-build.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch-run.receipt.json": {
+      "bytes": 501,
+      "sha256": "46268a252066b13a41e9ec164a715c07f0c3b2d7a0c1ee0ac71e1dae099e0ca5"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch-run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt1/simulator-api-branch-run.stdout": {
+      "bytes": 1700,
+      "sha256": "11ebc71851517d17742ac9bd752f3227feb3ef2fc569d981759e4eadc5d9028a"
+    },
+    "controller-state-20261226-attempt2/controller_frame.inc": {
+      "bytes": 738,
+      "sha256": "c8bda1c0db96a5fc01775d6288cdde3a450469b2fa65dd329457248b496459a6"
+    },
+    "controller-state-20261226-attempt2/controller_methods.inc": {
+      "bytes": 10186,
+      "sha256": "b6dc55df5c2f254dc3fc834ac260d015fafe3e4cbf07d4bbbff1266c5ce2bbf6"
+    },
+    "controller-state-20261226-attempt2/controller_state_harness.m": {
+      "bytes": 24237,
+      "sha256": "fd7a9d6fe3185ea31395242e83667bd203a03e10491bf380614f142eef55602f"
+    },
+    "controller-state-20261226-attempt2/device-api-branch": {
+      "bytes": 151280,
+      "sha256": "b313a6a9aef7ca9ddf98bddffcc4d80c51522a8083ea33a86a49c8afb49b7469"
+    },
+    "controller-state-20261226-attempt2/device-api-branch-build.receipt.json": {
+      "bytes": 1295,
+      "sha256": "5d1a4835f832ff9f02b234aea48d18e171957cd6cf9e5c47b88d5888b752872a"
+    },
+    "controller-state-20261226-attempt2/device-api-branch-build.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt2/device-api-branch-build.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt2/device-api-branch-run.receipt.json": {
+      "bytes": 498,
+      "sha256": "5a6ad6f6afb7f94a6b67d8f38ccb094c772287ae5615390700bc967d97a0655b"
+    },
+    "controller-state-20261226-attempt2/device-api-branch-run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt2/device-api-branch-run.stdout": {
+      "bytes": 1995,
+      "sha256": "0754ea2c28041e839152bc6434780cfcd20c82ed94b763f971a815ba325bd5a2"
+    },
+    "controller-state-20261226-attempt2/inputs.json": {
+      "bytes": 2286,
+      "sha256": "28b6d30f30e58582538a7319e57c87ba9039b5d771f131d5f93a9effa44dd92f"
+    },
+    "controller-state-20261226-attempt2/result.json": {
+      "bytes": 7365,
+      "sha256": "05cd62662b021fea5e1c60c5e2c334859690ffec15992d769744632415b46945"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch": {
+      "bytes": 134200,
+      "sha256": "9ae633f7df204833f612ac64d4b9b2042d0adae7e371262528e406ed9c35e13f"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch-build.receipt.json": {
+      "bytes": 1298,
+      "sha256": "4379a95e7364061a66d9158bde11c73f4b7090a5ef72c7643ba9d3972c7a9c93"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch-build.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch-build.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch-run.receipt.json": {
+      "bytes": 501,
+      "sha256": "ed3a65f0112755694c418209b3c3f7bb0f51368338568e2a76db4aa418624ca9"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch-run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-attempt2/simulator-api-branch-run.stdout": {
+      "bytes": 1811,
+      "sha256": "3c14203f052d48d06204d12d89fd7dbb29208e1bb8a6185dcd858bad5ca5b4dd"
+    },
+    "controller-state-20261226-deferred-control/control-manifest.json": {
+      "bytes": 839,
+      "sha256": "84f61ffafbce1cf1d87f874e2eca4d64268ba39e1bc3b1c8ceba5a59855d5a38"
+    },
+    "controller-state-20261226-deferred-control/controller_frame.inc": {
+      "bytes": 738,
+      "sha256": "c8bda1c0db96a5fc01775d6288cdde3a450469b2fa65dd329457248b496459a6"
+    },
+    "controller-state-20261226-deferred-control/controller_methods.inc": {
+      "bytes": 10229,
+      "sha256": "22b31501062d18a57c6a784a4b52c919e1040c9619769c25951d7ad73f503002"
+    },
+    "controller-state-20261226-deferred-control/controller_state_harness.m": {
+      "bytes": 24237,
+      "sha256": "fd7a9d6fe3185ea31395242e83667bd203a03e10491bf380614f142eef55602f"
+    },
+    "controller-state-20261226-deferred-control/device-api-branch": {
+      "bytes": 151408,
+      "sha256": "8e4ca2c29214c2a59c432d956b9742323d219059b71f08d8e49011577006f66f"
+    },
+    "controller-state-20261226-deferred-control/fault-build.receipt.json": {
+      "bytes": 1319,
+      "sha256": "ebaaf4e6c5e1c81a07123455c3744b3a9e1e3bbbf94a9fd03723f6cee26d81a1"
+    },
+    "controller-state-20261226-deferred-control/fault-build.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-deferred-control/fault-build.stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-deferred-control/fault-run.receipt.json": {
+      "bytes": 505,
+      "sha256": "c68b3d8fca3ff3332906268e76cca679e3bcc0f52a13888870cf183c7fb6e3ef"
+    },
+    "controller-state-20261226-deferred-control/fault-run.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "controller-state-20261226-deferred-control/fault-run.stdout": {
+      "bytes": 299,
+      "sha256": "a56c93d03e80f23e07d27e3db963cb3998b5b649f04211453515710bce2db755"
+    },
+    "controller-state-focused-v1.log": {
+      "bytes": 1162,
+      "sha256": "1abaa80255c4b94f101536f0ec5928c2df0549241a15cd743a279cf6f28962cb"
+    },
+    "controller-state-gates-20261226/guide-audit-v1.log": {
+      "bytes": 102,
+      "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+    },
+    "controller-state-gates-20261226/guide-protocol-v1": {
+      "bytes": 86048,
+      "sha256": "95024e72e3dfe1cfa63c25e14d25e95a7ee2d56da3957e98d6ef2d717a215c17"
+    },
+    "controller-state-gates-20261226/macpad-audit-v1.log": {
+      "bytes": 102,
+      "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+    },
+    "controller-state-gates-20261226/macpad-protocol-v1": {
+      "bytes": 86048,
+      "sha256": "0f4daf5ee7fd5f0873623cd27f95d213223a7f2a9cac6a2302551118e6238dab"
+    },
+    "controller-state-guide-full-v1.log": {
+      "bytes": 55162,
+      "sha256": "a486a004c28727be0b2e335aba105ac0889f860f6960792d2c1d8263a2bb26df"
+    },
+    "controller-state-macpad-full-v1.log": {
+      "bytes": 52743,
+      "sha256": "e69f17387ff4a5e2bbdc4912cf2203b66ed231505982e5b0b77dc075acf6b3be"
+    }
+  },
+  "schema": "macws.ipados-1641-controller-state-evidence.v1",
+  "scope": "host-copied-controller-synthetic",
+  "source_files": {
+    "misc/presentation_lifecycle_preview/controller_state_harness.m": {
+      "bytes": 24237,
+      "sha256": "fd7a9d6fe3185ea31395242e83667bd203a03e10491bf380614f142eef55602f"
+    },
+    "misc/presentation_lifecycle_preview/run_controller_state.py": {
+      "bytes": 9127,
+      "sha256": "d59f142edd5927265d26c63304b1681e3b3fda3f51d3e426af29b4dea6d99527"
+    },
+    "misc/test_presentation_controller_state.py": {
+      "bytes": 5673,
+      "sha256": "35c6b6c0c618d416a350fec7812a39520c381e6e4e2ca2d21071b0f876a15a23"
+    }
+  },
+  "timezone": "Europe/Zagreb",
+  "ui_lifecycle_observed": false,
+  "variants": [
+    {
+      "binary": {
+        "bytes": 151280,
+        "sha256": "b313a6a9aef7ca9ddf98bddffcc4d80c51522a8083ea33a86a49c8afb49b7469"
+      },
+      "summary": {
+        "case_count": 17,
+        "cases": [
+          {
+            "name": "UIKit active guard and one run",
+            "passed": true
+          },
+          {
+            "name": "Inactive interruption is not background return",
+            "passed": true
+          },
+          {
+            "name": "Early inactivity refuses pending observation",
+            "passed": true
+          },
+          {
+            "name": "Background requires first confirmation",
+            "passed": true
+          },
+          {
+            "name": "Stop invalidates pending UIKit observation",
+            "passed": true
+          },
+          {
+            "name": "Second frame needs its own confirmation before background",
+            "passed": true
+          },
+          {
+            "name": "Metal callback order 0",
+            "passed": true
+          },
+          {
+            "name": "Metal callback order 1",
+            "passed": true
+          },
+          {
+            "name": "Stopped Metal callbacks cannot enable confirmation",
+            "passed": true
+          },
+          {
+            "name": "GPU error refuses observation",
+            "passed": true
+          },
+          {
+            "name": "Mismatched prescribed pixels refuse observation",
+            "passed": true
+          },
+          {
+            "name": "Missing drawable refuses commit",
+            "passed": true
+          },
+          {
+            "name": "Missing encoder refuses commit",
+            "passed": true
+          },
+          {
+            "name": "Zero presentation refuses observation",
+            "passed": true
+          },
+          {
+            "name": "Nonfinite presentation refuses observation",
+            "passed": true
+          },
+          {
+            "name": "Getter sentinel detects receiver outside callback",
+            "passed": true
+          },
+          {
+            "name": "Original record cap and drop count",
+            "passed": true
+          }
+        ],
+        "device_acceptance": false,
+        "gpu_executed": false,
+        "in_main_deadline_seconds": 10,
+        "original_freeze_fixed": false,
+        "passed": true,
+        "presentation_observed": false,
+        "schema": "macws.controller-state-native-summary.v1",
+        "scope": "host-copied-controller-synthetic",
+        "synthetic_inputs": true,
+        "ui_lifecycle_observed": false,
+        "variant": "device-api-branch"
+      },
+      "variant": "device-api-branch"
+    },
+    {
+      "binary": {
+        "bytes": 134200,
+        "sha256": "9ae633f7df204833f612ac64d4b9b2042d0adae7e371262528e406ed9c35e13f"
+      },
+      "summary": {
+        "case_count": 15,
+        "cases": [
+          {
+            "name": "UIKit active guard and one run",
+            "passed": true
+          },
+          {
+            "name": "Inactive interruption is not background return",
+            "passed": true
+          },
+          {
+            "name": "Early inactivity refuses pending observation",
+            "passed": true
+          },
+          {
+            "name": "Background requires first confirmation",
+            "passed": true
+          },
+          {
+            "name": "Stop invalidates pending UIKit observation",
+            "passed": true
+          },
+          {
+            "name": "Second frame needs its own confirmation before background",
+            "passed": true
+          },
+          {
+            "name": "Metal callback order 0",
+            "passed": true
+          },
+          {
+            "name": "Metal callback order 1",
+            "passed": true
+          },
+          {
+            "name": "Stopped Metal callbacks cannot enable confirmation",
+            "passed": true
+          },
+          {
+            "name": "GPU error refuses observation",
+            "passed": true
+          },
+          {
+            "name": "Mismatched prescribed pixels refuse observation",
+            "passed": true
+          },
+          {
+            "name": "Missing drawable refuses commit",
+            "passed": true
+          },
+          {
+            "name": "Missing encoder refuses commit",
+            "passed": true
+          },
+          {
+            "name": "Getter sentinel detects receiver outside callback",
+            "passed": true
+          },
+          {
+            "name": "Original record cap and drop count",
+            "passed": true
+          }
+        ],
+        "device_acceptance": false,
+        "gpu_executed": false,
+        "in_main_deadline_seconds": 10,
+        "original_freeze_fixed": false,
+        "passed": true,
+        "presentation_observed": false,
+        "schema": "macws.controller-state-native-summary.v1",
+        "scope": "host-copied-controller-synthetic",
+        "synthetic_inputs": true,
+        "ui_lifecycle_observed": false,
+        "variant": "simulator-api-branch"
+      },
+      "variant": "simulator-api-branch"
+    }
+  ]
+}

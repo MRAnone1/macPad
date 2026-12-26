@@ -103,3 +103,19 @@ Each mode is one process. Valid and clear-only submit one command buffer each; i
 A 15-second alarm covers work after the handler is installed in `main`; its handler exits directly without logging. Startup before that point is outside this timer. GPU completion has a separate eight-second wait; a parent may impose an additional launch/wait limit. Timing out does not cancel already committed GPU work. Samples are inspected only after successful completion. The report has a separate `macos-offscreen` scope and always keeps `device_acceptance`, `presentation_observed` and `original_freeze_fixed` false. The app report checker refuses this schema.
 
 The [dated Mac runtime evidence](../../docs/evidence/ipados-1641-host-palette-runtime-20261123.md) includes actual GPU results, controls, deadline verification and the matched sandbox/host stock-test comparison. This establishes Mac shader/pipeline/readback behavior for the recorded source. iPad runtime compilation, MTKView lifecycle, drawable presentation, Home/touch response and the original freeze remain separate acceptance steps.
+
+## Copied-controller state checks
+
+`run_controller_state.py` copies twelve unchanged controller methods plus the original event helper and frame class from the reviewed v1 `main.m`. It refuses any other app-source SHA-256 before compiling or creating the output directory. The methods run on the Mac against explicit Foundation stand-ins for UIKit and the Metal objects they message. The helper does not change or rebuild the iPad app.
+
+```sh
+python3 run_controller_state.py --output-dir /tmp/macws-controller-state-new-attempt
+```
+
+The output directory must be new. It retains copied inputs, per-method hashes, compiler arguments, stdout/stderr, receipts and the combined result. Full Xcode is required; `--developer-dir` selects its Developer directory. An injected-library environment is refused. Builds use the matching compiler and SDK with ARC, blocks and warnings as errors. Each child has a ten-second in-main alarm; the parent bounds compile and run waits. Startup before the alarm is outside its scope.
+
+Two host builds exercise the device and Simulator preprocessor branches. These are synthetic API variants, not device or Simulator executions. The current runs cover 17 and 15 cases: active-state start, one run, two requested frames, transient inactivity, missing confirmations, Stop, both callback orders, stale callbacks, bad status/prescribed pixels, missing resources, invalid presentation time and the event cap. Samples and callback times are supplied by stand-ins; no GPU or UIKit rendering happens here. The original async blocks still execute through the Mac main queue.
+
+A getter sentinel records receiver access outside its synthetic callback lifetime. This is deliberately stricter than a general claim about real `MTLDrawable` getters. A test-only counterfactual adds a deferred getter access to a private copied include; the native cases then fail. This demonstrates test sensitivity, not reproduction of the archived iPad crash. The production app source remains unchanged.
+
+Every output has scope `host-copied-controller-synthetic`; GPU execution, observed UI lifecycle, presentation, device acceptance and freeze-fix flags remain false. The app report checker refuses this schema. The [dated controller-state evidence](../../docs/evidence/ipados-1641-controller-state-20261226.md) records the copied-source identity, native cases and counterfactual. Real OS notification delivery, UIKit layout, driver lifetime and the visible iPad trial remain open.

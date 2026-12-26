@@ -1,5 +1,12 @@
 # iPadOS 16.4.1: next single stopped control
 
+**26 December copied-controller checks.** The [source-pinned host harness](evidence/ipados-1641-controller-state-20261226.md)
+runs twelve unchanged app methods with synthetic UI/Metal inputs. Its two API
+branches pass 17 and 15 scenarios; a private deferred-getter counterfactual is
+detected. This tests state guards and callback handling, with no UIKit rendering,
+GPU execution or device acceptance. The production app and native runtime are
+unchanged. The iPad is still unavailable.
+
 **23 November Mac runtime result.** The [pinned offscreen probe](evidence/ipados-1641-host-palette-runtime-20261123.md)
 compiled and executed the exact v1 palette shader on the Mac, with matching
 GPU samples, a rejected invalid shader and a black-frame negative control.
