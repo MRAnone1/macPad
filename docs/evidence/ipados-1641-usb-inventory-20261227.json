@@ -1,0 +1,389 @@
+{
+  "app_deployed": false,
+  "binaries": [
+    {
+      "bytes": 173152,
+      "name": "jbctl",
+      "sha256": "64701bf3968cc4f79fe39b7e581e4db0e3aefb10cefcaf24dfd1737a8c6e599c",
+      "slices": [
+        {
+          "UUID": "c2466aa4-2f3e-374f-a78b-6c6d751999c5",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 2
+        },
+        {
+          "UUID": "092eb768-2a8a-3272-99b8-f19f22b34492",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "bytes": 603296,
+      "name": "libjailbreak",
+      "sha256": "83e39815a5b0f55d076dc576222a9acfdaca76c0b83c99c465ac221c97d301e5",
+      "slices": [
+        {
+          "UUID": "d56bb518-1723-3483-a244-2ddbabb19eb0",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 6
+        },
+        {
+          "UUID": "bf647578-b7dd-3f1c-898a-5cccb4b19c79",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 6
+        }
+      ]
+    },
+    {
+      "bytes": 111616,
+      "name": "SpringBoard",
+      "sha256": "ecb29cfb8850f6c7cc64fae48b522adf54bd855216ee3ab673bce9b561197d24",
+      "slices": [
+        {
+          "UUID": "44055250-e230-3c4a-9b04-e7756054cbe0",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "bytes": 86224,
+      "name": "MTLCompilerService",
+      "sha256": "0c68763082c8c57c0ae87a64f05e331617285e413485561abae815dc802c1c2c",
+      "slices": [
+        {
+          "UUID": "4d96b90f-8d89-309d-a29d-f836bd2aaade",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "error": "FileNotFoundError",
+      "name": "iOS_Metal"
+    },
+    {
+      "error": "FileNotFoundError",
+      "name": "iOS_AGXMetal"
+    },
+    {
+      "bytes": 85312,
+      "name": "selected_WindowServer",
+      "sha256": "b8386dbd24ceedb70fc82eab9c74a315e83d19131282522a3fc55ca2a69be416",
+      "slices": [
+        {
+          "UUID": "465422c7-3cfc-3e9f-9c04-813f3a265aa6",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "bytes": 1422432,
+      "name": "selected_arm64_hook",
+      "sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b",
+      "slices": [
+        {
+          "UUID": "2552c7f2-0946-3525-9771-d6d48b44c0e9",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 6
+        }
+      ]
+    },
+    {
+      "bytes": 1431984,
+      "name": "selected_arm64e_hook",
+      "sha256": "803bcccf8cb9afd8d3b96bdbe88ca13d79463e6a09f2c192d346bc5300541008",
+      "slices": [
+        {
+          "UUID": "8d9d059f-f308-3a07-be9e-bb23123ba997",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 6
+        }
+      ]
+    },
+    {
+      "bytes": 68560,
+      "name": "selected_wrapper",
+      "sha256": "e7f1d9e9966826022372248a308c2e28126758a97057ada43551c1a206549d20",
+      "slices": [
+        {
+          "UUID": "bf207849-42b2-3a26-b431-a04b0f42818d",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "bytes": 2957904,
+      "name": "macOS_dyld",
+      "sha256": "79e8c49d20fd9504a254ccf5200d5af4044cfa170d1961591446b6d7973ebc1c",
+      "slices": [
+        {
+          "UUID": "9e98a840-a3ac-31c1-ab97-829af9bd6864",
+          "architecture": "x86_64",
+          "cpu_subtype": 3,
+          "filetype": 7
+        },
+        {
+          "UUID": "bd993f39-c902-37d6-8bd8-6d827c7f121e",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 7
+        }
+      ]
+    },
+    {
+      "error": "FileNotFoundError",
+      "name": "macOS_Metal"
+    },
+    {
+      "error": "FileNotFoundError",
+      "name": "macOS_AGXMetal13_3"
+    },
+    {
+      "error": "FileNotFoundError",
+      "name": "macOS_IOMobileFramebuffer"
+    }
+  ],
+  "binary_comparison_20261109": {
+    "cache_identity_refreshed": false,
+    "loaded_image_identity_established": false,
+    "same_full_records": 9,
+    "successful_direct_files": 9,
+    "unchanged_direct_file_missing_errors": 5
+  },
+  "command_assessments": {
+    "launch_jobs": {
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 17217,
+      "truncated": false
+    },
+    "mounts": {
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 2154,
+      "truncated": false
+    },
+    "processes": {
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 27920,
+      "truncated": false
+    },
+    "registry": {
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 14661,
+      "truncated": false
+    },
+    "trustcache": {
+      "exit": 0,
+      "stderr_bytes": 0,
+      "stdout_bytes": 3875,
+      "truncated": false
+    }
+  },
+  "date": "2026-12-27",
+  "device_acceptance": false,
+  "device_mutations": 0,
+  "display_failure_reproduced": false,
+  "embedded_uname_error": "FileNotFoundError",
+  "file_bytes_hashed": 6940480,
+  "free_space": {
+    "/private/var": {
+      "available_bytes": 87165206528,
+      "readonly": false,
+      "total_bytes": 255927603200
+    },
+    "/private/var/mnt/rootfs": {
+      "available_bytes": 87165206528,
+      "readonly": false,
+      "total_bytes": 255927603200
+    }
+  },
+  "freeze_cause_identified": false,
+  "identity": {
+    "all_requested_sysctl_statuses_zero": true,
+    "boot_before_after_valid_nonempty_equal": true,
+    "boot_differs_from_20261109": true,
+    "kernel_build": "20E252",
+    "kernel_release": "22.4.0",
+    "machine": "iPad13,6",
+    "memory_bytes": 7896825856,
+    "model": "J518AP",
+    "physical_cpu_count": 8
+  },
+  "jailbreak_version": "3.0.10",
+  "kernel_memory_reads": 0,
+  "limits": {
+    "alarm_or_disconnect_guarantees_descendant_or_kernel_cancellation": false,
+    "device_alarm_seconds_after_imports": 28,
+    "file_hash_budget_is_pre_stat_only": true,
+    "inventory_creates_control_cleanup_or_trust_authority": false,
+    "utility_output_cap_is_post_buffer_slice": true,
+    "utility_timeout_seconds": 4
+  },
+  "original_freeze_fixed": false,
+  "port_payload_sha256": "fa9509ca091a6f9d44d8c42c76e1b7e9d2ba576c0a189237acbc72b3f7ab8a58",
+  "port_status": "unverified",
+  "private_native_patch_applied": false,
+  "private_raw_capture_fingerprints": [
+    {
+      "exit": 0,
+      "label": "initial-absolute-sysctl-path-failure",
+      "streams": {
+        "stderr": {
+          "bytes": 102,
+          "sha256": "268370102736a9f71da77ef38c421000d62aef213e2e963f6eca118632aea132"
+        },
+        "stdout": {
+          "bytes": 9,
+          "sha256": "914f0526cb2a0404b29f5c2117805c9446e4ea20a4a18ae974f66eea9f8ad754"
+        }
+      },
+      "timed_out": false
+    },
+    {
+      "exit": 127,
+      "label": "noninteractive-sysctl-path-failure",
+      "streams": {
+        "stderr": {
+          "bytes": 33,
+          "sha256": "6ad440f83376663273c6cc5b612313788bf4b1096e214d3f80b97f56c3558141"
+        },
+        "stdout": {
+          "bytes": 7,
+          "sha256": "d4431c5127a04a3695bb810b98d7385b306f1c3617771f50c0e191ad7b954eb2"
+        }
+      },
+      "timed_out": false
+    },
+    {
+      "exit": 0,
+      "label": "uname-id-login-confirmation",
+      "streams": {
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 25,
+          "sha256": "154dba821820b1953058f0499fe9b993396d5dd68b16e97cfb35b98a400a1929"
+        }
+      },
+      "timed_out": false
+    },
+    {
+      "exit": 0,
+      "label": "discovery",
+      "streams": {
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 29818,
+          "sha256": "16de0b133ba7548ae4db9dabf870491f0415b619ef81f21ed9b1c2bb9af2e13d"
+        }
+      },
+      "timed_out": false
+    },
+    {
+      "exit": 0,
+      "label": "frozen-port-inventory",
+      "streams": {
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 77276,
+          "sha256": "4ca0ec562fef5fbfc8a4d247e16fe96266d1ae0d8e4d89d14a176e3615b81d5f"
+        }
+      },
+      "timed_out": false
+    }
+  ],
+  "rootfs": {
+    "directory_present": true,
+    "macos_rootless_usr_path_present": false,
+    "reported_filesystem_readonly": false,
+    "separate_mount_row_observed": false
+  },
+  "runtime_snapshot": {
+    "backboardd_process_matches": 1,
+    "diagnostic_markers": {
+      "macws_iogpu_error_diag": false,
+      "macws_pipeline_diag": false,
+      "macws_res_diag": false,
+      "macws_runtime_diagnostics": false,
+      "macws_submit_diag": false,
+      "macws_submit_fast_ring": false,
+      "macws_submit_ring": false
+    },
+    "launchdchroot_process_matches": 0,
+    "macws_launch_job_matches": 0,
+    "macws_process_matches": 0,
+    "physical_ui_readiness_confirmed": false,
+    "springboard_process_matches": 1,
+    "thermal_samples": [
+      "nominal",
+      "nominal"
+    ],
+    "windowserver_process_matches": 0
+  },
+  "schema": "macws.ipados-1641-usb-inventory-evidence.v1",
+  "scope": "read-only-current-port-inventory-over-usb",
+  "timezone": "Europe/Zagreb",
+  "transport": {
+    "automatic_retry": false,
+    "elapsed_seconds": 0.5311645000183489,
+    "exit": 0,
+    "host_wait_seconds": 35,
+    "method": "USB-usbmux-one-connection-local-relay",
+    "new_pairing_requested": false,
+    "relay_closed": true,
+    "relay_deadline_seconds": 42,
+    "relay_error_count": 0,
+    "strict_existing_host_key": true,
+    "timed_out": false,
+    "wifi_fallback_used": false
+  },
+  "trust_report": {
+    "candidate_admission_established": false,
+    "command_exit": 0,
+    "common_count": 76,
+    "entry_count": 81,
+    "health_established": false,
+    "historical_20261109_entry_count": 147,
+    "new_only_count": 5,
+    "old_only_count": 71,
+    "truncated": false
+  },
+  "versions": {
+    "iPadOS": {
+      "ProductBuildVersion": "20E252",
+      "ProductName": "iPhone OS",
+      "ProductVersion": "16.4.1"
+    },
+    "macOS_rootfs": {
+      "ProductBuildVersion": "22F66",
+      "ProductName": "macOS",
+      "ProductVersion": "13.4"
+    }
+  },
+  "workload_launches": 0
+}

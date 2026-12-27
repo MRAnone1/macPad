@@ -1,5 +1,14 @@
 # iPadOS 16.4.1: next single stopped control
 
+**27 December USB inventory.** The [fresh read-only capture](evidence/ipados-1641-usb-inventory-20261227.md)
+confirms USB SSH, iPad13,6 / 20E252, Ventura rootfs 13.4 / 22F66 and Dopamine
+3.0.10. Nine direct Mach-O records match 9 November; five missing-file rows are
+unchanged. The reported trust set is now 81 entries and the boot differs from
+November. No WindowServer/MacWS process or job was observed. This replaces the
+older unavailability statement only for tested USB access. It does not confirm
+physical readiness, refresh cache identities, authorize a control/cleanup/trust
+action or establish display/freeze acceptance. No app or GPU trial ran.
+
 **26 December copied-controller checks.** The [source-pinned host harness](evidence/ipados-1641-controller-state-20261226.md)
 runs twelve unchanged app methods with synthetic UI/Metal inputs. Its two API
 branches pass 17 and 15 scenarios; a private deferred-getter counterfactual is
