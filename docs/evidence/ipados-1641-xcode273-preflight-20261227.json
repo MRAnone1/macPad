@@ -1,0 +1,191 @@
+{
+  "analysis": {
+    "compiler_error_count": 0,
+    "diagnostic_count": 0,
+    "report_count": 1,
+    "stderr_category": "two generic destination placeholder metadata diagnostics",
+    "stderr_is_empty": false,
+    "warning_count": 0
+  },
+  "artifact": {
+    "architecture": "arm64",
+    "build_versions": [
+      {
+        "min_os": "16.4.0",
+        "platform": 2,
+        "sdk": "27.3.0"
+      }
+    ],
+    "bundle": "dev.macws.presentationcompare",
+    "bytes": 164152,
+    "cpu_subtype": 0,
+    "embedded_profile_present": false,
+    "filetype": 2,
+    "sha256": "62913920a4ecd491a322282855d75bfe0c53e1d456e63dd560ebf2c69dda2d44",
+    "signature_verified": false,
+    "unsigned_confirmed": true,
+    "uuids": [
+      "477c2ba8-d59d-3571-b765-916df4723bbd"
+    ],
+    "version": "1"
+  },
+  "date": "2026-12-27",
+  "device_acceptance": false,
+  "device_discovery": {
+    "device_commands_executed": 0,
+    "device_hub_sidebar_empty_observed": true,
+    "new_pairing_requested": false,
+    "ssh_connected": false,
+    "usbmux_target_product_match_count": 1,
+    "usbmux_usb_device_count": 1,
+    "xcdevice_exit": 0,
+    "xcdevice_ipad_match_count": 0,
+    "xcdevice_only_local_mac_row": true
+  },
+  "host_available_bytes_observed": 36782080000,
+  "ipad_app_installed": false,
+  "ipad_app_launched": false,
+  "legacy_package_present_in_checked_locations": false,
+  "native_runtime_patched": false,
+  "next_step": "Investigate an isolated official legacy-toolchain CLI route; no automatic registration, trust workaround, host compatibility override or iPadOS update.",
+  "official_support": {
+    "checked_date": "2026-12-27",
+    "ios_16_4_deployment_target_allowed": true,
+    "source": "https://developer.apple.com/xcode/system-requirements/",
+    "xcode_26_6_cli_on_macos_27_validated": false,
+    "xcode_26_6_documented_macos_major_range": [
+      26
+    ],
+    "xcode_26_6_ios_device_support_minimum": 15,
+    "xcode_27_3_minimum_ios_device_support": 17
+  },
+  "only_current_mac_available_user_report": true,
+  "ordinary_signing": {
+    "app_signed": false,
+    "certificate_created_by_agent": false,
+    "personal_team_option_observed": true,
+    "personal_team_selected_by_agent": false,
+    "profile_created_by_agent": false,
+    "registration_requested_by_agent": false,
+    "user_reported_signed_into_xcode": true
+  },
+  "original_display_failure_reproduced": false,
+  "original_freeze_fixed": false,
+  "port_status": "unverified",
+  "private_capture_fingerprints": {
+    "device_build_inputs": {
+      "bytes": 1609,
+      "sha256": "929bcfcb1f4113bd0b97514a3d7f4d9e4d21738cb7f756f2843ee51bc4ac41bd"
+    },
+    "device_build_stderr": {
+      "bytes": 480,
+      "sha256": "70d8eda8b7e6018483f5895f5530c9035b652287fc88e28bf1834d6e5d0645c8"
+    },
+    "device_build_stdout": {
+      "bytes": 117343,
+      "sha256": "3d6ba18ba02e5c1914c98db40c792587af5036a47e636687dd4e728582c1fe30"
+    },
+    "static_analysis_report": {
+      "bytes": 366,
+      "sha256": "3bd67e743a4b668cbe57bbd98b897943cfd61c98765397277a1521c98faec7e4"
+    },
+    "toolchain_checks": [
+      {
+        "exit": 0,
+        "operation": "version",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 31,
+        "stdout_sha256": "793ba777e94bbd1ecafe6597db6a5275e6f42b2b71c093a83b4a6137c7df9dd5",
+        "timed_out": false
+      },
+      {
+        "exit": 0,
+        "operation": "first-launch-check",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      {
+        "exit": 0,
+        "operation": "sdks",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 745,
+        "stdout_sha256": "bfc7d3141ae5b32f7ea62a73b2778bb78c37503881d7fc56b83e2d4d71789189",
+        "timed_out": false
+      }
+    ],
+    "usbmux_structured_observation": {
+      "bytes": 896,
+      "sha256": "75f82b36135037a7bec7c12a6ef3b0fb76b84128c0eef47c25ee22461273a5a2"
+    },
+    "xcdevice_stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "xcdevice_stdout": {
+      "bytes": 424,
+      "sha256": "8a73a67261a3aed037c3c59e3b918525f34ed8c7d95b65979ed550bb060d2f82"
+    }
+  },
+  "schema": "macws.ipados-1641-xcode273-preflight-evidence.v1",
+  "scope": "updated-host-build-and-device-support-preflight",
+  "source_files": {
+    "Info.plist": {
+      "bytes": 1363,
+      "sha256": "729e21a8db99a8bf0f7deac30c5c5451d978433849c1f5839ad1b9a3ffb37491"
+    },
+    "MacWSPresentationCompare.xcodeproj/project.pbxproj": {
+      "bytes": 9188,
+      "sha256": "c50c3bdd235f033d42915907e6a37c97840b98cd3aa2c4765c9907ff1fdec1d4"
+    },
+    "MacWSPresentationCompare.xcodeproj/xcshareddata/xcschemes/MacWSPresentationCompare.xcscheme": {
+      "bytes": 2323,
+      "sha256": "9d53f9c4870803e3aba332dc0fe4e753533f4c6347cc5ce61490098df158cb9a"
+    },
+    "main.m": {
+      "bytes": 22330,
+      "sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7"
+    }
+  },
+  "timezone": "Europe/Zagreb",
+  "unsigned_build": {
+    "device_acceptance": false,
+    "elapsed_seconds": 7.810397499997634,
+    "exit": 0,
+    "install_attempted": false,
+    "launch_attempted_on_ipad": false,
+    "product": {
+      "binary_bytes": 164152,
+      "binary_sha256": "62913920a4ecd491a322282855d75bfe0c53e1d456e63dd560ebf2c69dda2d44",
+      "bundle": "dev.macws.presentationcompare",
+      "embedded_profile_exists": false,
+      "minimum_os": "16.4",
+      "platform": "iphoneos",
+      "sdk": "iphoneos27.3",
+      "version": "1"
+    },
+    "scope": "updated-xcode-unsigned-device-build-and-analysis",
+    "signing_attempted": false,
+    "source_files_changed_during_build": [],
+    "stderr": {
+      "bytes": 480,
+      "sha256": "70d8eda8b7e6018483f5895f5530c9035b652287fc88e28bf1834d6e5d0645c8"
+    },
+    "stdout": {
+      "bytes": 117343,
+      "sha256": "3d6ba18ba02e5c1914c98db40c792587af5036a47e636687dd4e728582c1fe30"
+    },
+    "timed_out": false
+  },
+  "xcode": {
+    "build": "27C47",
+    "first_launch_check_exit": 0,
+    "gui_open_observed": true,
+    "license_or_first_launch_setup_requested": false,
+    "version": "27.3"
+  }
+}

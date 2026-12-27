@@ -1,5 +1,14 @@
 # iPadOS 16.4.1: next single stopped control
 
+**27 December updated Xcode.** The [new 27.3 preflight](evidence/ipados-1641-xcode273-preflight-20261227.md)
+builds/analyzes the unchanged app successfully, but the result is unsigned.
+USB still identifies the iPad; updated Xcode/Device Hub do not list it. Apple's
+current device support starts at iOS 17, excluding this 16.4.1 target even
+though compilation for 16.4 succeeds. User sign-in and a visible Personal Team
+do not replace signing/profile or device support. An isolated legacy CLI route
+on the only available Mac remains a theory. No certificate, registration, app
+installation/launch, runtime patch or freeze acceptance occurred.
+
 **27 December app-install preparation.** A later host preflight and human
 confirmation are recorded in the [same dated evidence](evidence/ipados-1641-usb-inventory-20261227.md#later-27-december--ordinary-app-deployment-preflight).
 The iPad is reported ready and Xcode lists it as available over USB. Ordinary
