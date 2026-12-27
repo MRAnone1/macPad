@@ -236,6 +236,72 @@
     "utility_output_cap_is_post_buffer_slice": true,
     "utility_timeout_seconds": 4
   },
+  "ordinary_signing_preflight": {
+    "coredevice_target_install_support_established": false,
+    "date": "2026-12-27",
+    "device_acceptance": false,
+    "existing_device_product": {
+      "bytes": 164152,
+      "embedded_profile_present": false,
+      "sha256": "02f38bae98f458293dd0da374fec4dbf4b665975a474e5980230bb53fd3bf002",
+      "unsigned": true
+    },
+    "gui_launch_result": "LaunchServices kLSIncompatibleApplicationVersionErr; update reported by user",
+    "host_visible_identity_rows": 3,
+    "install_attempted": false,
+    "launch_attempted_on_ipad": false,
+    "ordinary_ios_signing_suitability_established": false,
+    "original_freeze_fixed": false,
+    "private_capture_fingerprints": [
+      {
+        "apple_development_rows": 0,
+        "exit": 0,
+        "identity_rows": 3,
+        "name": "signing-identities",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 380,
+        "stdout_sha256": "f63877e1fc197177320b1526f037dc71709c953a1def62e78cd99c19ec378303",
+        "timed_out": false
+      },
+      {
+        "exit": 0,
+        "name": "coredevice-list",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "timed_out": false
+      },
+      {
+        "exit": 0,
+        "name": "xcdevice-list",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 2543,
+        "stdout_sha256": "d3953e25b547363f652e372b17cb68e3d159114b403daf6c5876d262dd881a50",
+        "timed_out": false
+      }
+    ],
+    "private_working_copy_created": true,
+    "production_source_sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7",
+    "scope": "ordinary-apple-signing-readiness-only",
+    "signing_attempted": false,
+    "standard_apple_development_identity_label_matches": 0,
+    "standard_profile_directories_checked": 2,
+    "standard_profile_directories_present": 0,
+    "user_reported_device_ready": true,
+    "user_reported_xcode_update_in_progress": true,
+    "working_copy_source_files_verified": 4,
+    "xcdevice_target": {
+      "available": true,
+      "interface": "usb",
+      "model": "iPad13,6",
+      "os": "16.4.1 (20E252)"
+    },
+    "xcode_probing_paused_during_update": true,
+    "xcode_version_before_update": "26.0 / 17A324"
+  },
   "original_freeze_fixed": false,
   "port_payload_sha256": "fa9509ca091a6f9d44d8c42c76e1b7e9d2ba576c0a189237acbc72b3f7ab8a58",
   "port_status": "unverified",

@@ -97,3 +97,38 @@ environment-dependent failures; they were not repeated or promoted to green.
 [Machine-readable evidence](ipados-1641-usb-inventory-20261227.json) ·
 [Prior inventory and freeze witnesses](ipados-1641-inventory-and-freeze-20261116.md) ·
 [Unchanged controller host checks](ipados-1641-controller-state-20261226.md)
+
+
+## Later 27 December — ordinary app deployment preflight
+
+The user now confirms that the iPad is unlocked, charging and responding
+normally. This is a human observation, not an inference from SSH or Xcode.
+The host's normal Xcode device listing independently identifies the exact
+physical iPad13,6 / 16.4.1 (20E252) as available over USB. CoreDevice's separate
+list does not establish app-install/launch capabilities for this legacy target;
+its unidentified placeholder must not be relabeled as the target.
+
+A normal host keychain read sees three signing identities, none with a standard
+Apple/iPhone development label. Their suitability for ordinary iOS deployment
+is unproven. Neither standard local provisioning-profile directory exists.
+The earlier restricted-process zero-identity result was a visibility limitation
+and is not the normal host count. No certificate, account, profile or signing
+setting was created or changed. The existing 164,152-byte device build is
+unsigned and has no embedded profile; it cannot substitute for a signed app.
+
+The Xcode 26.0 GUI opening attempt returned LaunchServices' incompatible-version
+error. The user reports that Xcode is being updated because that version is
+incompatible with the current OS. All further Xcode probes/builds are paused
+while the update runs. Installed command-line tools had reported 26.0 / 17A324;
+the post-update version, device support and signing route must be checked anew.
+No compatibility setting, application bundle or global developer path was edited.
+
+A private trial working copy now contains four byte-verified source/project
+files from the unchanged standalone app. Its original source pin is retained;
+no team, custom entitlement or jailbreak signing route was added. Personal
+Xcode signing configuration can remain in that copy rather than the published
+project. No signing, iPad installation or app launch occurred. After the update,
+ordinary development signing/profile and the actual signed artifact remain
+prerequisites. UIKit comes first; a separate fresh-process Metal trial follows
+only after the corresponding visible observations are obtained. The original
+freeze remains unresolved.

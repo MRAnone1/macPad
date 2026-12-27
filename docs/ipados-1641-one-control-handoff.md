@@ -1,5 +1,14 @@
 # iPadOS 16.4.1: next single stopped control
 
+**27 December app-install preparation.** A later host preflight and human
+confirmation are recorded in the [same dated evidence](evidence/ipados-1641-usb-inventory-20261227.md#later-27-december--ordinary-app-deployment-preflight).
+The iPad is reported ready and Xcode lists it as available over USB. Ordinary
+Apple development signing is not yet established; the user is updating Xcode
+after the GUI refused to open. Tool probing is paused during the update. A
+source-verified private trial copy is ready, but no app was signed, installed or
+launched. Recheck the new toolchain/support and actual signed artifact before
+the standalone UIKit-first trial. This grants no retained-control admission.
+
 **27 December USB inventory.** The [fresh read-only capture](evidence/ipados-1641-usb-inventory-20261227.md)
 confirms USB SSH, iPad13,6 / 20E252, Ventura rootfs 13.4 / 22F66 and Dopamine
 3.0.10. Nine direct Mach-O records match 9 November; five missing-file rows are
