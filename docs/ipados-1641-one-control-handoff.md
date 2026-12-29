@@ -1,5 +1,13 @@
 # iPadOS 16.4.1: next single stopped control
 
+**Later 29 December Mac-only shader result.** With the iPad unavailable, the
+[exact v2 shader](evidence/ipados-1641-v2-host-shader-20261229.md) compiles and
+produces both frame palettes on the Mac GPU. Real wrong-frame, black-frame and
+invalid-source controls produce their expected rejections. No drawable or iPad
+trial occurs. The app/IPA and positive-presentation-time gate are unchanged.
+This adds Mac shader evidence only; current device readiness, installed identity
+and the UIKit-first physical comparison remain pending.
+
 **29 December offline diagnostic candidate.** A [separate v2 app and checker](evidence/ipados-1641-presentation-v2-candidate-20261229.md)
 now build and pass 89 focused host tests in both repositories. Actual frame
 contents differ, with immediate/manual second-frame triggers under the same

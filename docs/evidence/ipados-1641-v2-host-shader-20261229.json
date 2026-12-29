@@ -1,0 +1,744 @@
+{
+  "actual_host_runs": {
+    "binary": {
+      "bytes": 74232,
+      "sha256": "f21365de3c172c9d8108ad574c7912cdc597759d0859bce83d6820933e82a391"
+    },
+    "device_acceptance": false,
+    "fixture": {
+      "bytes": 517,
+      "sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f"
+    },
+    "observations": [
+      {
+        "elapsed_seconds": 0.39047333295457065,
+        "exit": 0,
+        "mode": "frame1",
+        "parent_wait_limit_seconds": 20,
+        "parent_wait_timed_out": false,
+        "report": {
+          "command_status": 4,
+          "compiler_error_code": 0,
+          "compiler_error_domain": "",
+          "compiler_input_bytes": 517,
+          "compiler_input_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "compiler_message": "",
+          "compiler_succeeded": true,
+          "device_acceptance": false,
+          "draw_encoded": true,
+          "encoded_frame": 1,
+          "expected_frame": 1,
+          "four_samples_match": true,
+          "gpu_command_buffers_submitted": 1,
+          "gpu_error": "",
+          "gpu_executed": true,
+          "gpu_wait_seconds": 8,
+          "host_os": "Version 27.0.1 (Build 26A434)",
+          "in_main_deadline_seconds": 15,
+          "matches_clear_black": false,
+          "matches_frame1": true,
+          "matches_frame2": false,
+          "metal_device_name": "Apple M1 Pro",
+          "metal_device_present": true,
+          "mode": "frame1",
+          "original_freeze_fixed": false,
+          "outcome": "palette_readback_match",
+          "presentation_observed": false,
+          "sample_bgra": [
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ]
+          ],
+          "schema": "macws.host-palette-probe.v2",
+          "scope": "macos-offscreen-v2-shader",
+          "shader_bytes": 517,
+          "shader_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "ui_lifecycle_observed": false
+        },
+        "stderr": {
+          "bytes": 263,
+          "sha256": "31d97ffa98bc2bc4bc3ef3d4f4a4a0feb633b28b5a0116697bcdd3bbe1e6e360"
+        },
+        "stdout": {
+          "bytes": 1358,
+          "sha256": "346688be2da8ecaabf7b57e85d99fef3b09bd787cede950f44e945840d36b655"
+        }
+      },
+      {
+        "elapsed_seconds": 0.0908765839994885,
+        "exit": 0,
+        "mode": "frame2",
+        "parent_wait_limit_seconds": 20,
+        "parent_wait_timed_out": false,
+        "report": {
+          "command_status": 4,
+          "compiler_error_code": 0,
+          "compiler_error_domain": "",
+          "compiler_input_bytes": 517,
+          "compiler_input_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "compiler_message": "",
+          "compiler_succeeded": true,
+          "device_acceptance": false,
+          "draw_encoded": true,
+          "encoded_frame": 2,
+          "expected_frame": 2,
+          "four_samples_match": true,
+          "gpu_command_buffers_submitted": 1,
+          "gpu_error": "",
+          "gpu_executed": true,
+          "gpu_wait_seconds": 8,
+          "host_os": "Version 27.0.1 (Build 26A434)",
+          "in_main_deadline_seconds": 15,
+          "matches_clear_black": false,
+          "matches_frame1": false,
+          "matches_frame2": true,
+          "metal_device_name": "Apple M1 Pro",
+          "metal_device_present": true,
+          "mode": "frame2",
+          "original_freeze_fixed": false,
+          "outcome": "palette_readback_match",
+          "presentation_observed": false,
+          "sample_bgra": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ]
+          ],
+          "schema": "macws.host-palette-probe.v2",
+          "scope": "macos-offscreen-v2-shader",
+          "shader_bytes": 517,
+          "shader_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "ui_lifecycle_observed": false
+        },
+        "stderr": {
+          "bytes": 263,
+          "sha256": "31d97ffa98bc2bc4bc3ef3d4f4a4a0feb633b28b5a0116697bcdd3bbe1e6e360"
+        },
+        "stdout": {
+          "bytes": 1358,
+          "sha256": "b84b2821053c016711aa206e76deda370cf94d10ae781a6ae23a446bb1a76b76"
+        }
+      },
+      {
+        "elapsed_seconds": 0.09058120800182223,
+        "exit": 0,
+        "mode": "wrong-frame2",
+        "parent_wait_limit_seconds": 20,
+        "parent_wait_timed_out": false,
+        "report": {
+          "command_status": 4,
+          "compiler_error_code": 0,
+          "compiler_error_domain": "",
+          "compiler_input_bytes": 517,
+          "compiler_input_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "compiler_message": "",
+          "compiler_succeeded": true,
+          "device_acceptance": false,
+          "draw_encoded": true,
+          "encoded_frame": 1,
+          "expected_frame": 2,
+          "four_samples_match": false,
+          "gpu_command_buffers_submitted": 1,
+          "gpu_error": "",
+          "gpu_executed": true,
+          "gpu_wait_seconds": 8,
+          "host_os": "Version 27.0.1 (Build 26A434)",
+          "in_main_deadline_seconds": 15,
+          "matches_clear_black": false,
+          "matches_frame1": true,
+          "matches_frame2": false,
+          "metal_device_name": "Apple M1 Pro",
+          "metal_device_present": true,
+          "mode": "wrong-frame2",
+          "original_freeze_fixed": false,
+          "outcome": "expected_wrong_frame_rejection",
+          "presentation_observed": false,
+          "sample_bgra": [
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ]
+          ],
+          "schema": "macws.host-palette-probe.v2",
+          "scope": "macos-offscreen-v2-shader",
+          "shader_bytes": 517,
+          "shader_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "ui_lifecycle_observed": false
+        },
+        "stderr": {
+          "bytes": 263,
+          "sha256": "31d97ffa98bc2bc4bc3ef3d4f4a4a0feb633b28b5a0116697bcdd3bbe1e6e360"
+        },
+        "stdout": {
+          "bytes": 1373,
+          "sha256": "0831f1b0d1958d51d2a5f2f169b682ff4f2b6310589e7f83dae3cad9d9f7a03f"
+        }
+      },
+      {
+        "elapsed_seconds": 0.09024870803114027,
+        "exit": 0,
+        "mode": "clear-only",
+        "parent_wait_limit_seconds": 20,
+        "parent_wait_timed_out": false,
+        "report": {
+          "command_status": 4,
+          "compiler_error_code": 0,
+          "compiler_error_domain": "",
+          "compiler_input_bytes": 517,
+          "compiler_input_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "compiler_message": "",
+          "compiler_succeeded": true,
+          "device_acceptance": false,
+          "draw_encoded": false,
+          "encoded_frame": 2,
+          "expected_frame": 2,
+          "four_samples_match": false,
+          "gpu_command_buffers_submitted": 1,
+          "gpu_error": "",
+          "gpu_executed": true,
+          "gpu_wait_seconds": 8,
+          "host_os": "Version 27.0.1 (Build 26A434)",
+          "in_main_deadline_seconds": 15,
+          "matches_clear_black": true,
+          "matches_frame1": false,
+          "matches_frame2": false,
+          "metal_device_name": "Apple M1 Pro",
+          "metal_device_present": true,
+          "mode": "clear-only",
+          "original_freeze_fixed": false,
+          "outcome": "expected_clear_only_rejection",
+          "presentation_observed": false,
+          "sample_bgra": [
+            [
+              0,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              0,
+              0,
+              255
+            ]
+          ],
+          "schema": "macws.host-palette-probe.v2",
+          "scope": "macos-offscreen-v2-shader",
+          "shader_bytes": 517,
+          "shader_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "ui_lifecycle_observed": false
+        },
+        "stderr": {
+          "bytes": 263,
+          "sha256": "31d97ffa98bc2bc4bc3ef3d4f4a4a0feb633b28b5a0116697bcdd3bbe1e6e360"
+        },
+        "stdout": {
+          "bytes": 1361,
+          "sha256": "faf3d012d8aac0e9046f82ddc1b76de79609fe7ec9fe08fa7d526b9ac81efc8e"
+        }
+      },
+      {
+        "elapsed_seconds": 0.0904669999727048,
+        "exit": 0,
+        "mode": "invalid-source",
+        "parent_wait_limit_seconds": 20,
+        "parent_wait_timed_out": false,
+        "report": {
+          "compiler_error_code": 3,
+          "compiler_error_domain": "MTLLibraryErrorDomain",
+          "compiler_input_bytes": 562,
+          "compiler_input_sha256": "444f36433fab9c0c8f9509693241877a86d2f8d168119eb745ca6ad4cd1b22dc",
+          "compiler_message": "program_source:6:1: error: expected unqualified-id\nthis is deliberately invalid metal syntax !\n^\n",
+          "compiler_succeeded": false,
+          "device_acceptance": false,
+          "draw_encoded": false,
+          "encoded_frame": 0,
+          "expected_frame": 0,
+          "gpu_command_buffers_submitted": 0,
+          "gpu_executed": false,
+          "gpu_wait_seconds": 8,
+          "host_os": "Version 27.0.1 (Build 26A434)",
+          "in_main_deadline_seconds": 15,
+          "metal_device_name": "Apple M1 Pro",
+          "metal_device_present": true,
+          "mode": "invalid-source",
+          "original_freeze_fixed": false,
+          "outcome": "expected_compiler_rejection",
+          "presentation_observed": false,
+          "schema": "macws.host-palette-probe.v2",
+          "scope": "macos-offscreen-v2-shader",
+          "shader_bytes": 517,
+          "shader_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+          "ui_lifecycle_observed": false
+        },
+        "stderr": {
+          "bytes": 120,
+          "sha256": "034f5ea224271b136a433f8c8e5b64426de758834d3bb032d1f4c4da5a6e4bfd"
+        },
+        "stdout": {
+          "bytes": 1098,
+          "sha256": "63fb5ede2c516ae2a3f3b932238de83bf4cf10b3ee8da3d6ce9ef6a491c6ebb9"
+        }
+      }
+    ],
+    "original_freeze_fixed": false,
+    "presentation_observed": false,
+    "scope": "mac-only-exact-v2-shader-runtime"
+  },
+  "alarm_handler_test": {
+    "automatic_15_second_expiry_measured": false,
+    "exact_foundation_read_position_verified": false,
+    "exit": 124,
+    "explicit_sigalrm_after_input_phase_marker": true,
+    "no_additional_logging": true
+  },
+  "app_checker_refusals": [
+    {
+      "exit": 2,
+      "mode": "frame1",
+      "reason": "report_keys"
+    },
+    {
+      "exit": 2,
+      "mode": "frame2",
+      "reason": "report_keys"
+    },
+    {
+      "exit": 2,
+      "mode": "wrong-frame2",
+      "reason": "report_keys"
+    },
+    {
+      "exit": 2,
+      "mode": "clear-only",
+      "reason": "report_keys"
+    },
+    {
+      "exit": 2,
+      "mode": "invalid-source",
+      "reason": "report_keys"
+    }
+  ],
+  "app_source_unchanged": true,
+  "compile": {
+    "device_acceptance": false,
+    "elapsed_seconds": 0.3800873329746537,
+    "executable": {
+      "bytes": 74232,
+      "sha256": "f21365de3c172c9d8108ad574c7912cdc597759d0859bce83d6820933e82a391"
+    },
+    "exit": 0,
+    "fixture": {
+      "bytes": 517,
+      "sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f"
+    },
+    "gpu_executed": false,
+    "scope": "host-compile-only-no-gpu-run",
+    "source": {
+      "bytes": 11604,
+      "sha256": "2ab134e7f7be06b2153154a89d32798618e9e7909fb1a99a8d54826e2cd61170"
+    },
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "date": "2026-12-29",
+  "device_acceptance": false,
+  "device_actions": 0,
+  "device_connections": 0,
+  "extraction": {
+    "device_acceptance": false,
+    "literal_count": 3,
+    "scope": "independent-known-source-literal-extraction",
+    "shader_bytes": 517,
+    "shader_sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f",
+    "source_sha256": "9a3bb0c44e3146bcb847d04ca3a2cd80a5ceff5dfe30b2be68a62e9f22ce0c29"
+  },
+  "focused_and_required_gates": {
+    "MacWSBootingGuide-diagnostics-publication": [
+      {
+        "check": "focused",
+        "elapsed_seconds": 4.735102459031623,
+        "exit": 0,
+        "streams": {
+          "MacWSBootingGuide-diagnostics-publication-focused.stderr": {
+            "bytes": 17293,
+            "sha256": "58699fb2b441a6636ff52b2ffd95e656d2e10642b320540cc777c91466458ec3"
+          },
+          "MacWSBootingGuide-diagnostics-publication-focused.stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      {
+        "check": "audit",
+        "elapsed_seconds": 0.661513333034236,
+        "exit": 0,
+        "streams": {
+          "MacWSBootingGuide-diagnostics-publication-audit.stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "MacWSBootingGuide-diagnostics-publication-audit.stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      {
+        "check": "protocol-build",
+        "elapsed_seconds": 0.10991425003157929,
+        "exit": 0,
+        "streams": {
+          "MacWSBootingGuide-diagnostics-publication-protocol-build.stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "MacWSBootingGuide-diagnostics-publication-protocol-build.stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      {
+        "check": "protocol-run",
+        "elapsed_seconds": 0.17184462497243658,
+        "exit": 0,
+        "streams": {
+          "MacWSBootingGuide-diagnostics-publication-protocol-run.stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "MacWSBootingGuide-diagnostics-publication-protocol-run.stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    ],
+    "macPad": [
+      {
+        "check": "focused",
+        "elapsed_seconds": 4.637232208973728,
+        "exit": 0,
+        "streams": {
+          "macPad-focused.stderr": {
+            "bytes": 17293,
+            "sha256": "cfb076a9a111d0f013a57d6c78fb319ef38cfeffb2fe6e93240b45800ec46537"
+          },
+          "macPad-focused.stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      {
+        "check": "audit",
+        "elapsed_seconds": 0.6870582500123419,
+        "exit": 0,
+        "streams": {
+          "macPad-audit.stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "macPad-audit.stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      {
+        "check": "protocol-build",
+        "elapsed_seconds": 0.11345329199684784,
+        "exit": 0,
+        "streams": {
+          "macPad-protocol-build.stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "macPad-protocol-build.stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      {
+        "check": "protocol-run",
+        "elapsed_seconds": 0.17460658302297816,
+        "exit": 0,
+        "streams": {
+          "macPad-protocol-run.stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "macPad-protocol-run.stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    ]
+  },
+  "focused_methods_per_repository": 94,
+  "full_suites": {
+    "MacWSBootingGuide-diagnostics-publication": {
+      "elapsed_seconds": 70.49953029199969,
+      "error_ids": [],
+      "error_records": 0,
+      "exit": 1,
+      "failure_ids": [
+        "test_stock_managed (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_managed)",
+        "test_stock_managed_allocation_only (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_managed_allocation_only)",
+        "test_stock_shared (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_shared)",
+        "test_stock_shared_allocation_only (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_shared_allocation_only)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='shared', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='shared', office=True)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='managed', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='managed', office=True)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='shared', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='shared', office=True)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='managed', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='managed', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='shared', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='shared', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='managed', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='managed', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='shared', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='shared', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='managed', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='managed', office=True)",
+        "test_actual_shader_compile_failure_is_not_pass (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_shader_compile_failure_is_not_pass)",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='shared', preset='small')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='shared', preset='actual')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='shared', preset='office')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='managed', preset='small')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='managed', preset='actual')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='managed', preset='office')",
+        "test_nocopy_recorded_office_row_stride (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_recorded_office_row_stride) (storage='shared')",
+        "test_nocopy_recorded_office_row_stride (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_recorded_office_row_stride) (storage='managed')",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='shared', actual_size=False)",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='shared', actual_size=True)",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='managed', actual_size=False)",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='managed', actual_size=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='plain', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='plain', storage='managed', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='surface', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='ca-image', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='plain', storage='shared', actual=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='surface', storage='shared', actual=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='ca-image', storage='shared', actual=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='buffer-view', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='buffer-copy', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='buffer-copy', storage='managed', actual=False)"
+      ],
+      "failure_records": 43,
+      "same_failure_multiset_as_20261226": true,
+      "streams": {
+        "MacWSBootingGuide-diagnostics-publication-full.stderr": {
+          "bytes": 54371,
+          "sha256": "f07d6281b457f5bfb4822119a5fc3c735de77345faf44db6e95693292c02afef"
+        },
+        "MacWSBootingGuide-diagnostics-publication-full.stdout": {
+          "bytes": 832,
+          "sha256": "285caffb786c3bded7c2b7279c8d5952d66fc2274943bd54043d09f2da7fa16b"
+        }
+      },
+      "tests": 1573,
+      "timed_out": false
+    },
+    "macPad": {
+      "elapsed_seconds": 63.08450029103551,
+      "error_ids": [],
+      "error_records": 0,
+      "exit": 1,
+      "failure_ids": [
+        "test_stock_managed (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_managed)",
+        "test_stock_managed_allocation_only (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_managed_allocation_only)",
+        "test_stock_shared (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_shared)",
+        "test_stock_shared_allocation_only (test_nocopy_contract_probe.NoCopyStockMetalControl.test_stock_shared_allocation_only)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='shared', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='shared', office=True)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='managed', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='plain', storage='managed', office=True)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='shared', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='shared', office=True)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='managed', office=False)",
+        "test_actual_fragment_render_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_fragment_render_pixels) (mode='nocopy-buffer-view', storage='managed', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='shared', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='shared', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='managed', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='plain', storage='managed', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='shared', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='shared', office=True)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='managed', office=False)",
+        "test_actual_read_and_sample_pixels (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_read_and_sample_pixels) (mode='nocopy-buffer-view', storage='managed', office=True)",
+        "test_actual_shader_compile_failure_is_not_pass (test_texture_sampling_probe.TextureSamplingStockControl.test_actual_shader_compile_failure_is_not_pass)",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='shared', preset='small')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='shared', preset='actual')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='shared', preset='office')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='managed', preset='small')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='managed', preset='actual')",
+        "test_nocopy_buffer_view (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_buffer_view) (storage='managed', preset='office')",
+        "test_nocopy_recorded_office_row_stride (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_recorded_office_row_stride) (storage='shared')",
+        "test_nocopy_recorded_office_row_stride (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_recorded_office_row_stride) (storage='managed')",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='shared', actual_size=False)",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='shared', actual_size=True)",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='managed', actual_size=False)",
+        "test_nocopy_small_and_actual_shared_and_managed (test_texture_stride_probe_contract.TextureStrideStockControl.test_nocopy_small_and_actual_shared_and_managed) (storage='managed', actual_size=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='plain', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='plain', storage='managed', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='surface', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='ca-image', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='plain', storage='shared', actual=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='surface', storage='shared', actual=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='ca-image', storage='shared', actual=True)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='buffer-view', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='buffer-copy', storage='shared', actual=False)",
+        "test_original_modes_preserved (test_texture_stride_probe_contract.TextureStrideStockControl.test_original_modes_preserved) (mode='buffer-copy', storage='managed', actual=False)"
+      ],
+      "failure_records": 43,
+      "same_failure_multiset_as_20261226": true,
+      "streams": {
+        "macPad-full.stderr": {
+          "bytes": 51952,
+          "sha256": "73782e1c92ef74d418cc8c330db6c795fd47ae57f7c47baea03154769b808c90"
+        },
+        "macPad-full.stdout": {
+          "bytes": 832,
+          "sha256": "afbbcab4b8c7a14d1b108ce4aab0a82b46b8d4c7138c1ec5a6083935688b88d5"
+        }
+      },
+      "tests": 1569,
+      "timed_out": false
+    }
+  },
+  "host_unit_methods_added": 5,
+  "ipa_unchanged_sha256": "98ed02288c74c58b9b516e46c278a11515c9a5baa7656e831170465e7edfe12c",
+  "new_host_boundary_tests_execute_gpu": false,
+  "original_freeze_fixed": false,
+  "presentation_observed": false,
+  "remaining": [
+    "current iPad availability and readiness",
+    "normal v2 signing/installation and installed identity",
+    "UIKit/manual finite device control",
+    "frame-distinct Metal return-trigger comparison on iPad",
+    "Home/touch and post-trial thermal/crash observations",
+    "original MacWS freeze diagnosis"
+  ],
+  "review": {
+    "docs_runtime_and_privacy_root_review_passed": true,
+    "final_additional_agent_docs_review_interrupted_by_usage_limit": true,
+    "probe_source_independent_readonly_review_passed": true,
+    "probe_source_root_review_passed": true
+  },
+  "schema": "macws.v2-host-shader-runtime-evidence.v1",
+  "scope": "mac-only-exact-v2-shader-offscreen-runtime-and-controls",
+  "shared_artifacts": {
+    "docs/evidence/ipados-1641-v2-host-shader-20261229.md": {
+      "bytes": 5970,
+      "sha256": "3dbe1728477665298caa2baa96b84be9027f0a939e31584c9743479c778c5ada"
+    },
+    "docs/ipados-1641-one-control-handoff.md": {
+      "bytes": 19513,
+      "sha256": "dce677f19532293682876448fed0d630f2b654f33c2a9312b69c5a5f9052f13b"
+    },
+    "misc/presentation_lifecycle_v2_preview/README.md": {
+      "bytes": 12669,
+      "sha256": "bf08ec9b9cfdc90ad3a40cd429cdb259720a64a900617fce7835b0a6dac381d7"
+    },
+    "misc/presentation_lifecycle_v2_preview/host_palette_probe_v2.m": {
+      "bytes": 11604,
+      "sha256": "2ab134e7f7be06b2153154a89d32798618e9e7909fb1a99a8d54826e2cd61170"
+    },
+    "misc/presentation_lifecycle_v2_preview/palette-v2.metal": {
+      "bytes": 517,
+      "sha256": "5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f"
+    },
+    "misc/test_presentation_v2_host_shader.py": {
+      "bytes": 6401,
+      "sha256": "3e8ab5d6848671312bac363cdafe60643d089baf0898aa0568795c8591fb3560"
+    }
+  },
+  "timezone": "Europe/Zagreb",
+  "ui_lifecycle_observed": false,
+  "user_reported_ipad_unavailable": true
+}

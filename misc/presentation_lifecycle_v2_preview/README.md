@@ -164,6 +164,45 @@ normalization then reuses the existing v1 endpoint, lifecycle, type and positive
 timestamp guards. No source report is rewritten; results hash the original v2
 bytes. New schema/version and malformed or failed reports remain refused.
 
+## Mac-only exact shader check
+
+`palette-v2.metal` is the exact 517-byte decoded shader from this pinned app
+source, with SHA-256
+`5948c264ddbb03ee2591c0fd57581511e2f48138794f4092c21abf4b7e6a375f`.
+The separately scoped `host_palette_probe_v2.m` refuses other input bytes. With
+the full Xcode compiler and matching Mac SDK, it can be built from this folder:
+
+```sh
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang \
+  -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk \
+  -fobjc-arc -Wall -Wextra -Werror -mmacosx-version-min=13.0 \
+  -framework Foundation -framework Metal host_palette_probe_v2.m \
+  -o /tmp/macws_host_palette_probe_v2
+/tmp/macws_host_palette_probe_v2 palette-v2.metal frame1
+/tmp/macws_host_palette_probe_v2 palette-v2.metal frame2
+/tmp/macws_host_palette_probe_v2 palette-v2.metal wrong-frame2
+/tmp/macws_host_palette_probe_v2 palette-v2.metal clear-only
+/tmp/macws_host_palette_probe_v2 palette-v2.metal invalid-source
+```
+
+Each mode is one explicit Mac process, at most one offscreen GPU command and
+four pixel samples. `frame1` and `frame2` require their distinct expected
+palettes. `wrong-frame2` binds frame 1 but compares against frame 2 and requires
+that mismatch; `clear-only` requires opaque black and a failed palette match;
+`invalid-source` requires a real Metal compile error and submits no command.
+Exit 0 means that mode's prescribed positive or negative result was observed.
+
+An in-main 15-second alarm and an eight-second GPU wait bound the work after
+the handler is installed. Startup is outside that alarm; callers can impose a
+parent launch/wait bound. Timeouts do not cancel committed GPU work. No window,
+drawable, UIKit or iPad is used. Actual successful runs and scope limits are
+recorded in the [dated Mac shader evidence](../../docs/evidence/ipados-1641-v2-host-shader-20261229.md).
+These reports are deliberately refused by the app checker.
+
+From the repository root, `python3 -m unittest misc.test_presentation_v2_host_shader -v`
+checks extraction and refusal/deadline-handler boundaries without asking for
+a Metal device. The actual GPU runs remain separate explicit observations.
+
 ## Next physical trial
 
 Keep the installed v1 app and its reports. Install the separately identified
