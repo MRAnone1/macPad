@@ -1,5 +1,15 @@
 # iPadOS 16.4.1: next single stopped control
 
+**29 December device return and v2 installation.** Fresh [USB inventory and
+package inspection](evidence/ipados-1641-v2-device-install-20261229.md) confirm
+the known hardware/build, nine unchanged direct binary identities and nominal
+coarse thermal state. The normally installed diagnostic v2 has matching UUID,
+all 29 file-backed sections and imports/build/entry commands. A default host CMS
+decode observes a matching, unexpired development profile listing this iPad;
+no independent trust-chain attestation is claimed. Older preview processes are
+observed and ordinary app-switcher closure is requested. No v2 frame trial or
+freeze acceptance is claimed. Next: fresh UIKit/manual control and report.
+
 **Later 29 December Mac-only shader result.** With the iPad unavailable, the
 [exact v2 shader](evidence/ipados-1641-v2-host-shader-20261229.md) compiles and
 produces both frame palettes on the Mac GPU. Real wrong-frame, black-frame and

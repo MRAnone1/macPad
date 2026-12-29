@@ -1,0 +1,351 @@
+{
+  "agent_entered_credentials": false,
+  "app_source_sha256": "9a3bb0c44e3146bcb847d04ca3a2cd80a5ceff5dfe30b2be68a62e9f22ce0c29",
+  "credential_or_code_received_in_chat": false,
+  "date": "2026-12-29",
+  "device_acceptance": false,
+  "fresh_native_control_or_cleanup_admission": false,
+  "human_readiness": {
+    "USB_connected": true,
+    "charging": true,
+    "source": "current user reply before installation",
+    "touch_normal": true,
+    "unlocked": true
+  },
+  "installed_artifact": {
+    "all_file_backed_sections_match_unsigned_product": true,
+    "app_launch_requested": false,
+    "bundle_version": "2",
+    "code_signature_command_present": true,
+    "device_acceptance": false,
+    "display_name": "Presentation Diagnostic 2",
+    "dyld_environment_commands_absent": true,
+    "imports_rpaths_build_and_entry_commands_match": true,
+    "installed_binary_bytes": 193168,
+    "installed_binary_sha256": "d240b6acd48f9a395030b2e6de5c728ccd18b1e3dc74218e3f0787ae1b0518d5",
+    "matching_section_count": 29,
+    "metadata_errors": 0,
+    "normal_host_profile_observation": {
+      "bundle_identifier_matches_profile": true,
+      "current_usb_device_listed": true,
+      "decoder_mode": "normal host default security cms -D; no verification-skip option",
+      "development_get_task_allow": true,
+      "exit": 0,
+      "expiration_in_future": true,
+      "independent_apple_trust_not_claimed": true,
+      "platforms": [
+        "iOS",
+        "xrOS",
+        "visionOS"
+      ],
+      "stderr_bytes": 0,
+      "stdout_bytes": 8279
+    },
+    "original_freeze_fixed": false,
+    "profile": {
+      "cms_decode_exit": 1,
+      "cms_decoded": false,
+      "profile_present": true
+    },
+    "scope": "installed-v2-code-and-profile-observation",
+    "unique_match": true,
+    "uuid": "26a5c4f6-6a48-3722-9ec7-e14fa6ac2a8d"
+  },
+  "installed_read_receipt": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.5009436249965802,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "read_installed_v2_package",
+    "pairing_requested": false,
+    "payload_sha256": "e3d12ce29d459a30fb78c7c675a887cc08c638e729b959a73893215468531a2e",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 276659,
+    "stdout_sha256": "d9f489a40bd0deff0f182815c909205dd3ba58988874b27ea32992dd3d9a89c7",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "inventory": {
+    "app_start_requested": false,
+    "changed_binary_labels": [],
+    "device_acceptance": false,
+    "device_mutations": 0,
+    "free_space": {
+      "/private/var": {
+        "available_bytes": 87279939584,
+        "readonly": false,
+        "total_bytes": 255927603200
+      },
+      "/private/var/mnt/rootfs": {
+        "available_bytes": 87279939584,
+        "readonly": false,
+        "total_bytes": 255927603200
+      }
+    },
+    "identity": {
+      "hw.machine": "iPad13,6",
+      "kern.osrelease": "22.4.0",
+      "kern.osversion": "20E252"
+    },
+    "jailbreak_version": "3.0.10",
+    "matching_runtime_basenames": [
+      "MacWSWindowPreview20261009",
+      "MacWSLifecyclePreviewV10720261009",
+      "MacWSSupervisorPreviewV11320261009",
+      "MacWSRecovery",
+      "MacWSStreamPreviewV10420261009",
+      "MacWSInFlightPreviewV10920261009",
+      "MacWSRestartPreviewV11120261009",
+      "MacWSLifecyclePreviewV10520261009",
+      "MacWSGPUPreview",
+      "MacWSPresentationCompare"
+    ],
+    "missing_direct_file_labels": [
+      "iOS_Metal",
+      "iOS_AGXMetal",
+      "macOS_Metal",
+      "macOS_AGXMetal13_3",
+      "macOS_IOMobileFramebuffer"
+    ],
+    "process_snapshot_exit": 0,
+    "rootfs_directory_present": true,
+    "same_boot_as_dec27": true,
+    "same_boot_within_capture": true,
+    "same_direct_binary_identities_as_dec27": 9,
+    "scope": "fresh-read-only-inventory-before-v2-install",
+    "thermal_samples": [
+      "nominal",
+      "nominal"
+    ],
+    "trust_entry_lengths": [
+      99
+    ],
+    "trust_entry_lengths_previous_dec27": [
+      81
+    ],
+    "v2_installation_not_yet_requested_at_inventory": true,
+    "versions": {
+      "iPadOS": {
+        "ProductBuildVersion": "20E252",
+        "ProductName": "iPhone OS",
+        "ProductVersion": "16.4.1"
+      },
+      "macOS_rootfs": {
+        "ProductBuildVersion": "22F66",
+        "ProductName": "macOS",
+        "ProductVersion": "13.4"
+      }
+    }
+  },
+  "inventory_bounds_limitations": [
+    "file reads are not all hard-byte-bounded",
+    "captured subprocess output truncation follows full capture",
+    "host SSH timeout alone would not prove remote child termination"
+  ],
+  "inventory_receipt": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.5404931669472717,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "frozen_port_inventory",
+    "pairing_requested": false,
+    "payload_sha256": "fa9509ca091a6f9d44d8c42c76e1b7e9d2ba576c0a189237acbc72b3f7ab8a58",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 91385,
+    "stdout_sha256": "301f63e9d635b0cd5cb93b1a8fecaf688d0de69a6887cc1b06ed4efb6e8c2653",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "next_step": "fresh UIKit/manual finite trial and v2 export before any Metal comparison",
+  "normal_v2_installation_requested": true,
+  "old_preview_closure_status": "ordinary app-switcher closure requested; not yet confirmed",
+  "old_preview_processes_closed": false,
+  "original_freeze_fixed": false,
+  "private_file_fingerprints": {
+    "embedded-profile": {
+      "bytes": 12385,
+      "sha256": "ee96496bb1d83f7c05558ba3b3956dd3b08298a08d04a6e7488546697101e804"
+    },
+    "installed.raw.stdout": {
+      "bytes": 276659,
+      "sha256": "d9f489a40bd0deff0f182815c909205dd3ba58988874b27ea32992dd3d9a89c7"
+    },
+    "inventory.raw.stdout": {
+      "bytes": 91385,
+      "sha256": "301f63e9d635b0cd5cb93b1a8fecaf688d0de69a6887cc1b06ed4efb6e8c2653"
+    },
+    "normal-host-profile-decoder.stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "normal-host-profile-decoder.stdout": {
+      "bytes": 8279,
+      "sha256": "7980b517eb815f133a1d96d0e194104ca71a5437c62d3cc1e1f7bfe9a325c83d"
+    },
+    "restricted-profile-decoder.stderr": {
+      "bytes": 117,
+      "sha256": "ec26f366462fb07ed0bd383215d70b39cc951cc9b07834fb4c99d2e2aff361d2"
+    }
+  },
+  "private_runtime_or_security_patch_requested": false,
+  "schema": "macws.ipados-1641-v2-device-install-stage.v1",
+  "scope": "fresh-read-only-inventory-normal-install-and-package-observation",
+  "section_comparison": {
+    "all_file_backed_sections_equal": true,
+    "installed_sections": {
+      "__DATA,__data": {
+        "bytes": 288,
+        "sha256": "feb31b17eea6e3958993b6ddf8b8a49ea85bba41f91d184bdb67be9419a2ece4"
+      },
+      "__DATA,__objc_classrefs": {
+        "bytes": 272,
+        "sha256": "c9c096162b60ecd5389f7c0448abe41739c292aa66dd45783a032dfa68cc73f6"
+      },
+      "__DATA,__objc_const": {
+        "bytes": 3112,
+        "sha256": "0687a8d770fae487a2c85a575818218c0ff957e320bc5c96f2e985d865ffd1d3"
+      },
+      "__DATA,__objc_data": {
+        "bytes": 320,
+        "sha256": "4f374e6b76a0fa92cebd466a58a7d0bc7f19d45b8f9720c0c02d033d9a139899"
+      },
+      "__DATA,__objc_ivar": {
+        "bytes": 128,
+        "sha256": "3d5946073a903cc3f0aa5c4b3386200bffb0bfc4945751c47e33f1c1cfec8ed3"
+      },
+      "__DATA,__objc_selrefs": {
+        "bytes": 2496,
+        "sha256": "ae592c0ff75da747cef3c1273284dd10a2074710482324007b23cc0a1432ee6c"
+      },
+      "__DATA,__objc_superrefs": {
+        "bytes": 8,
+        "sha256": "3bcbe08bcbfa3cd2d4d27d9028156f3d4fc53af12142391204f0c15dd59ea2d5"
+      },
+      "__DATA_CONST,__cfstring": {
+        "bytes": 4192,
+        "sha256": "7ab64405fccf6338314e79849de86732a14cc4b4bc1eed891c85553de2f252fc"
+      },
+      "__DATA_CONST,__const": {
+        "bytes": 240,
+        "sha256": "b18441814aa749e2d3ff9d1cae5b5a344c878f5d3d4a78900e8662bc399495b0"
+      },
+      "__DATA_CONST,__got": {
+        "bytes": 384,
+        "sha256": "bda13ad1070ae7dd2f36b7527c093ae58cefc26131cc36762f8358999f5f44ab"
+      },
+      "__DATA_CONST,__objc_arraydata": {
+        "bytes": 32,
+        "sha256": "a7c070e3fc8153351a4c2890658aaa75a129f0f7229f690188cd4644fe489dd4"
+      },
+      "__DATA_CONST,__objc_arrayobj": {
+        "bytes": 48,
+        "sha256": "b2a57099720fd9ea8768140b907baa7183ff10f6ff3c81af3006bad889478ad2"
+      },
+      "__DATA_CONST,__objc_classlist": {
+        "bytes": 32,
+        "sha256": "bf694715286e3a0fcd6ca94792d2b8a4dc3a4b99ff6f4d32072b9523d242ba25"
+      },
+      "__DATA_CONST,__objc_imageinfo": {
+        "bytes": 8,
+        "sha256": "94039884329d3732c577860f40d0dfdf883ff89dac332f87216e692c08892fa2"
+      },
+      "__DATA_CONST,__objc_intobj": {
+        "bytes": 24,
+        "sha256": "4e816a103bf9d151ca4a5ec9e5250036c8781ac7e93be369b3c2d8cc83f9fbde"
+      },
+      "__DATA_CONST,__objc_protolist": {
+        "bytes": 24,
+        "sha256": "b289a8df054e70d64fb5e74758190b56252a531faebf0d999c720693b05b4df5"
+      },
+      "__TEXT,__const": {
+        "bytes": 16,
+        "sha256": "db70e598a72aa0572196d55211ef5d3230e115be7572fd2ad08daef356bbccd5"
+      },
+      "__TEXT,__cstring": {
+        "bytes": 3339,
+        "sha256": "6549e1324fc3486118c125e79d4af7daa31c4eb2b34069b4fde7661c6df0c9cd"
+      },
+      "__TEXT,__gcc_except_tab": {
+        "bytes": 1608,
+        "sha256": "bde8263e8e1b16ff6dccec519e0ff939dcd58113aa3292dc585a7d8312c30bfd"
+      },
+      "__TEXT,__objc_classname": {
+        "bytes": 106,
+        "sha256": "007c66549cb32cdcd3e21b6d8baa788ad5cb35b521dc2909b8c63bbeabae075b"
+      },
+      "__TEXT,__objc_methlist": {
+        "bytes": 2084,
+        "sha256": "4b10e02b12c0bc37760812607997c70b4b8db04c4d482e29d99944dbf63ef11e"
+      },
+      "__TEXT,__objc_methname": {
+        "bytes": 8034,
+        "sha256": "70ae105fcdad2a24f82623b7b9ba742e1123136de47fcfbf4204c08216ac6f84"
+      },
+      "__TEXT,__objc_methtype": {
+        "bytes": 2731,
+        "sha256": "3922e175ae5f7e729c92491da388ec7b0230d362cb39f35cba9845ad74d8747e"
+      },
+      "__TEXT,__objc_stubs": {
+        "bytes": 7264,
+        "sha256": "71821c51cfc9945c81491d9f74ecb61beaeb59e04d1fa58b6c2abb228e376113"
+      },
+      "__TEXT,__oslogstring": {
+        "bytes": 130,
+        "sha256": "1c762895de0a4f26e2f47459abe6cfaa0060f1a5b2464f1db13196b82791a6f3"
+      },
+      "__TEXT,__stubs": {
+        "bytes": 384,
+        "sha256": "f28d064209ebea5c9a2a13598543793c1cbcd0983cf1618183db24825e60ecb6"
+      },
+      "__TEXT,__text": {
+        "bytes": 43132,
+        "sha256": "93c5d1100b25b0c426fba0ce4352ee8fea7297a61828a447d2cf1299b54c061c"
+      },
+      "__TEXT,__unwind_info": {
+        "bytes": 480,
+        "sha256": "a63ee2d5aa8cd04b0767066d44a08a7e6ca00244751c5661de90c4d4128ff273"
+      },
+      "__TEXT,__ustring": {
+        "bytes": 46,
+        "sha256": "0d4ffe396f010c721d93090a071d77b93e5e5763bae5862391b2112218c1ad9e"
+      }
+    },
+    "same_uuid": true
+  },
+  "signing_client": "Sideloadly 0.80",
+  "unsigned_ipa": {
+    "bytes": 39669,
+    "sha256": "98ed02288c74c58b9b516e46c278a11515c9a5baa7656e831170465e7edfe12c"
+  },
+  "usb_presence": {
+    "checks": [
+      {
+        "target_matches": true
+      }
+    ],
+    "device_commands_executed": 0,
+    "install_attempted": false,
+    "launch_attempted": false,
+    "matching_ipad_count": 1,
+    "pair_requested": false,
+    "scope": "usb-presence-only",
+    "ssh_connected": false,
+    "usb_device_count": 1
+  },
+  "v2_presentation_observed": false,
+  "v2_test_explicitly_launched": false
+}
