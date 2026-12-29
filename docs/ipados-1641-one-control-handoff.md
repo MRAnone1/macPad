@@ -1,5 +1,14 @@
 # iPadOS 16.4.1: next single stopped control
 
+**29 December offline diagnostic candidate.** A [separate v2 app and checker](evidence/ipados-1641-presentation-v2-candidate-20261229.md)
+now build and pass 89 focused host tests in both repositories. Actual frame
+contents differ, with immediate/manual second-frame triggers under the same
+fixture and positive-presentation-time guards. Independent review fixed stale
+return handling; the full suites retain exactly the same 43 historical Metal
+failure records. An unsigned IPA is prepared. Nothing new is installed or run
+on the iPad; signing, installed identity and UIKit-first visible acceptance
+remain pending. The original freeze and native control-admission gates stay open.
+
 **28 December supplied device trials.** The user reports successful installation
 through Sideloadly. The [preserved v1 exports](evidence/ipados-1641-presentation-device-20261228.md)
 include a structurally completed UIKit run and a distinct Metal run whose second

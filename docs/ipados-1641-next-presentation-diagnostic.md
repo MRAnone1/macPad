@@ -1,5 +1,10 @@
 # Proposed second presentation diagnostic
 
+**29 December implementation status:** the [separate v2 candidate](evidence/ipados-1641-presentation-v2-candidate-20261229.md)
+implements this design and has completed offline source, build and host-test
+checks. It is unsigned and has no device acceptance. The original dated design
+below is retained as its scope and motivation.
+
 28 December 2026. Design only. This does not change or replace the installed v1
 app, its report schema/checker, or the native MacWS runtime. It is motivated by
 the [preserved return-time zero-timestamp report](evidence/ipados-1641-presentation-device-20261228.md),
