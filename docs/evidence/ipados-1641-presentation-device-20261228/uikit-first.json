@@ -1,0 +1,149 @@
+{
+  "schema": "macws.presentation-comparison.v1",
+  "events": [
+    {
+      "wall_seconds": 1798493867.337953,
+      "target": "device",
+      "uptime_seconds": 121993.07482233334,
+      "frame": 0,
+      "event": "app_ready",
+      "run": "",
+      "presentation_callback_supported": 1,
+      "os": "16.4.1",
+      "bundle_version": "1",
+      "machine": "iPad13,6",
+      "os_build": "Version 16.4.1 (Build 20E252)"
+    },
+    {
+      "run": "",
+      "frame": 0,
+      "wall_seconds": 1798493867.627592,
+      "application_state": 0,
+      "event": "UIApplicationDidBecomeActiveNotification",
+      "uptime_seconds": 121993.36447100001
+    },
+    {
+      "wall_seconds": 1798493884.3688211,
+      "uptime_seconds": 122010.10616525,
+      "frame": 0,
+      "event": "run_started",
+      "run": "11111111-2222-4333-8444-555555555555",
+      "mode": "UIKit",
+      "low_power": false,
+      "thermal": 0
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493884.369519,
+      "event": "frame_requested",
+      "uptime_seconds": 122010.10684129168
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493884.372311,
+      "event": "uikit_draw",
+      "uptime_seconds": 122010.109633875
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493887.4439092,
+      "event": "human_colors_visible",
+      "uptime_seconds": 122013.18131654167
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493896.617317,
+      "application_state": 0,
+      "event": "UIApplicationWillResignActiveNotification",
+      "uptime_seconds": 122022.35496879167
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493897.4763122,
+      "application_state": 2,
+      "event": "UIApplicationDidEnterBackgroundNotification",
+      "uptime_seconds": 122023.21398391668
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493897.871366,
+      "application_state": 2,
+      "event": "UIApplicationWillEnterForegroundNotification",
+      "uptime_seconds": 122023.60905283334
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 1,
+      "wall_seconds": 1798493898.369773,
+      "application_state": 0,
+      "event": "UIApplicationDidBecomeActiveNotification",
+      "uptime_seconds": 122024.10746925001
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493898.370048,
+      "event": "frame_requested",
+      "uptime_seconds": 122024.10774295834
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493898.3736792,
+      "event": "uikit_draw",
+      "uptime_seconds": 122024.11137625
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493901.765806,
+      "event": "human_colors_visible",
+      "uptime_seconds": 122027.50359587501
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493911.0803251,
+      "application_state": 0,
+      "event": "UIApplicationWillResignActiveNotification",
+      "uptime_seconds": 122036.81835937501
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493911.654416,
+      "application_state": 2,
+      "event": "UIApplicationDidEnterBackgroundNotification",
+      "uptime_seconds": 122037.39246575
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493968.887958,
+      "application_state": 2,
+      "event": "UIApplicationWillEnterForegroundNotification",
+      "uptime_seconds": 122094.62753270834
+    },
+    {
+      "run": "11111111-2222-4333-8444-555555555555",
+      "frame": 2,
+      "wall_seconds": 1798493969.5480828,
+      "application_state": 0,
+      "event": "UIApplicationDidBecomeActiveNotification",
+      "uptime_seconds": 122095.28767704168
+    }
+  ],
+  "finished": true,
+  "mode": "UIKit",
+  "target": "device",
+  "dropped_events": 0,
+  "presentation_callback_supported": 1,
+  "outcome": "two_frames_observed_and_confirmed",
+  "human_review_required": true
+}

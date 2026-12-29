@@ -1,5 +1,28 @@
 # iPadOS 16.4.1: next single stopped control
 
+**28 December supplied device trials.** The user reports successful installation
+through Sideloadly. The [preserved v1 exports](evidence/ipados-1641-presentation-device-20261228.md)
+include a structurally completed UIKit run and a distinct Metal run whose second
+GPU command completes with matching samples, but whose presentation timestamp
+is zero. It fails closed. The user separately confirms visible fields and normal
+touch after return; identical frame contents cannot prove a second presentation.
+No installed signature/binary verification or original-freeze fix is established.
+The [next diagnostic](ipados-1641-next-presentation-diagnostic.md) is a design
+only. This update supersedes the earlier installation/visible-trial-pending
+statement for user-reported progress, not the native control-admission gates.
+
+**28 December signing preparation.** The [isolated-toolchain and AltServer evidence](evidence/ipados-1641-isolated-signing-preparation-20261228.md)
+records trusted archive/bundle checks, a retained setup refusal and copied
+TV-component package-election witness. Old xcdevice now sees the reconnected
+16.4.1 USB iPad, but both legacy builds still fail destination selection.
+An unsigned v1 IPA is ready. User-approved AltServer 1.8.7 is installed; its
+menu/authentication step is pending because UI access/review is unavailable.
+The user now reports AltServer sign-in error -20970; credentials were not
+received and authentication is not confirmed. No app sign/install/visible trial
+or freeze acceptance is confirmed. This is a
+preparation-stage observation; its publication was pending at capture. All
+original control-admission gates remain open.
+
 **27 December updated Xcode.** The [new 27.3 preflight](evidence/ipados-1641-xcode273-preflight-20261227.md)
 builds/analyzes the unchanged app successfully, but the result is unsigned.
 USB still identifies the iPad; updated Xcode/Device Hub do not list it. Apple's

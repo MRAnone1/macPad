@@ -1,0 +1,289 @@
+{
+  "api_sources": [
+    {
+      "interpretation": "Zero means not presented or associated frame dropped, not proof of successful new presentation.",
+      "url": "https://developer.apple.com/documentation/metal/mtldrawable/presentedtime"
+    },
+    {
+      "interpretation": "Snapshot timestamp inside callback; no deferred getter poll.",
+      "url": "https://developer.apple.com/documentation/metal/mtldrawable/addpresentedhandler(_:)"
+    }
+  ],
+  "assessments": {
+    "metal": {
+      "exit": 2,
+      "result": {
+        "authenticity_verified": false,
+        "completed_record_consistent": false,
+        "device_acceptance": false,
+        "human_review_required": true,
+        "original_freeze_fixed": false,
+        "reason": "run_incomplete"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 204,
+        "sha256": "24207b02d5759d0f021032dd7f29f16e7d8dbe80003de4f11718fa1893d3ff4e"
+      }
+    },
+    "pair": {
+      "exit": 2,
+      "result": {
+        "authenticity_verified": false,
+        "completed_record_consistent": false,
+        "device_acceptance": false,
+        "human_review_required": true,
+        "original_freeze_fixed": false,
+        "reason": "run_incomplete"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 204,
+        "sha256": "24207b02d5759d0f021032dd7f29f16e7d8dbe80003de4f11718fa1893d3ff4e"
+      }
+    },
+    "uikit": {
+      "exit": 0,
+      "result": {
+        "authenticity_verified": false,
+        "completed_record_consistent": true,
+        "context": {
+          "bundle_version": "1",
+          "low_power": false,
+          "machine": "iPad13,6",
+          "os": "16.4.1",
+          "os_build": "Version 16.4.1 (Build 20E252)",
+          "thermal": 0
+        },
+        "device_acceptance": false,
+        "device_presentation_records_complete": false,
+        "human_review_required": true,
+        "input_sha256": "eafb0be72ea0eac47ddcebb6665c2d6a0ff27439923d7e084f6fcddb700bbc41",
+        "mode": "UIKit",
+        "original_freeze_fixed": false,
+        "run": "54047C91-C918-4736-AEBD-EDB879C5A566",
+        "schema": "macws.presentation-record-assessment.v1",
+        "target": "device"
+      },
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 637,
+        "sha256": "8a06638e976e5c537ddecde8fa9d0b9f648aa8eb95bd7013049a97e4c266d850"
+      }
+    }
+  },
+  "date": "2026-12-28",
+  "device_acceptance": false,
+  "full_suite_not_rerun_reason": "Changes are captured fixtures, regression tests and documentation; unchanged production sources. Focused report/controller tests and required runtime-switch/protocol gates passed. Historical full-suite environment failures remain documented separately.",
+  "independent_review": {
+    "api_contract_supports_positive_time_gate": true,
+    "fixture_decoded_equality_except_run_UUID": true,
+    "no_checker_defect_found_for_captured_case": true
+  },
+  "installed_binary_or_profile_verified": false,
+  "native_runtime_changed": false,
+  "new_device_actions": 0,
+  "new_device_connections": 0,
+  "new_gpu_trials": 0,
+  "next_diagnostic_design_only": true,
+  "original_freeze_fixed": false,
+  "original_freeze_reproduced": false,
+  "post_trial_crashes_or_thermals_copied": false,
+  "records": {
+    "metal-return-zero": {
+      "event_count": 22,
+      "mode": "Metal",
+      "original": {
+        "bytes": 6751,
+        "sha256": "a0d7408ce4d66e54ecc0ed4f75bce2e95be21fee969ee52c31ea3392423eabec"
+      },
+      "outcome": "failed_or_stopped",
+      "published_fixture": {
+        "bytes": 6585,
+        "sha256": "a5a6e545874c23979aafe50d0e09ac16fcc459461f9f839a0209154c94d78ed0"
+      },
+      "redactions": [
+        "Nonempty run UUID replaced consistently; no event, value or outcome changed."
+      ]
+    },
+    "uikit-first": {
+      "event_count": 17,
+      "mode": "UIKit",
+      "original": {
+        "bytes": 4525,
+        "sha256": "eafb0be72ea0eac47ddcebb6665c2d6a0ff27439923d7e084f6fcddb700bbc41"
+      },
+      "outcome": "two_frames_observed_and_confirmed",
+      "published_fixture": {
+        "bytes": 4404,
+        "sha256": "82bdf77d9187afd77784ed5bb75c49c9829e8e2a605f3be9d95fe781a58c4ce2"
+      },
+      "redactions": [
+        "Nonempty run UUID replaced consistently; no event, value or outcome changed."
+      ]
+    },
+    "uikit-reexport": {
+      "event_count": 29,
+      "mode": "UIKit",
+      "original": {
+        "bytes": 7712,
+        "sha256": "0d6d237e4463c9022fceff04a8241dfc9926f16531b1f45b9a8b69b8029f9696"
+      },
+      "outcome": "two_frames_observed_and_confirmed"
+    }
+  },
+  "schema": "macws.ipados-1641-presentation-device-evidence.v1",
+  "scope": "user-supplied-v1-device-reports-and-host-assessment",
+  "shared_artifacts": {
+    "docs/evidence/ipados-1641-presentation-device-20261228.md": {
+      "bytes": 5924,
+      "sha256": "72250bb557d86c2c9a7ede0993625cdb2cbbd4d950976f6bcb3f18ae71b366bf"
+    },
+    "docs/evidence/ipados-1641-presentation-device-20261228/README.md": {
+      "bytes": 1566,
+      "sha256": "afb55181c34b397935d7fbda21dee365b584c7383747255f1535ba4ab88c8d10"
+    },
+    "docs/evidence/ipados-1641-presentation-device-20261228/metal-return-zero.json": {
+      "bytes": 6585,
+      "sha256": "a5a6e545874c23979aafe50d0e09ac16fcc459461f9f839a0209154c94d78ed0"
+    },
+    "docs/evidence/ipados-1641-presentation-device-20261228/uikit-first.json": {
+      "bytes": 4404,
+      "sha256": "82bdf77d9187afd77784ed5bb75c49c9829e8e2a605f3be9d95fe781a58c4ce2"
+    },
+    "docs/ipados-1641-next-presentation-diagnostic.md": {
+      "bytes": 4332,
+      "sha256": "8430b2499dbb31001f29e03b6a50190153071a6e845cdbd743a8da881b667244"
+    },
+    "docs/ipados-1641-one-control-handoff.md": {
+      "bytes": 18301,
+      "sha256": "b7f1b74a97716ffb60cc9f557b2696958a31250088dec84eb5e9e368203c861e"
+    },
+    "misc/presentation_lifecycle_preview/README.md": {
+      "bytes": 15954,
+      "sha256": "f531481265acc15f5ca6155297fb9e5c68a4fb98b6ede73916a16dad24859c35"
+    },
+    "misc/test_presentation_device_records.py": {
+      "bytes": 4507,
+      "sha256": "f23123010adc0c5638e984af6b7c80f265d44e5886b3ac50792d8d898fe29a2a"
+    }
+  },
+  "source": {
+    "app": {
+      "bytes": 22330,
+      "sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7"
+    },
+    "app_changed": false,
+    "checker": {
+      "bytes": 15527,
+      "sha256": "bf343496502237a2cd9f19571cd20dfe0fcba09213628eabf93a38f637cf592e"
+    },
+    "checker_changed": false
+  },
+  "tests": {
+    "MacWSBootingGuide-diagnostics-publication": {
+      "captured_record_methods": 5,
+      "focused": {
+        "elapsed_seconds": 3.6279488340078387,
+        "exit": 0,
+        "stderr_bytes": 10487,
+        "stderr_sha256": "1481a7f3bfa6a0ccd7c41f81e6ac98c089af1e069f6e01ca7c098bc980eb5c16",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "focused_methods": 58,
+      "gates": [
+        {
+          "check": "runtime-switch-audit",
+          "elapsed_seconds": 0.7205580419977196,
+          "exit": 0,
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 102,
+          "stdout_sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+        },
+        {
+          "check": "protocol-build",
+          "elapsed_seconds": 2.0378070840088185,
+          "exit": 0,
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "check": "protocol-run",
+          "elapsed_seconds": 0.19595141700119711,
+          "exit": 0,
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 32,
+          "stdout_sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+        }
+      ]
+    },
+    "macPad": {
+      "captured_record_methods": 5,
+      "focused": {
+        "elapsed_seconds": 3.6567949170130305,
+        "exit": 0,
+        "stderr_bytes": 10487,
+        "stderr_sha256": "fd0b63543f93b6261fb7fedcddbcbf6bc2e6f6ad836e358fad90031137f1d303",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "focused_methods": 58,
+      "gates": [
+        {
+          "check": "runtime-switch-audit",
+          "elapsed_seconds": 0.7207059589854907,
+          "exit": 0,
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 102,
+          "stdout_sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+        },
+        {
+          "check": "protocol-build",
+          "elapsed_seconds": 2.037545916013187,
+          "exit": 0,
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 0,
+          "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "check": "protocol-run",
+          "elapsed_seconds": 0.19760991598013788,
+          "exit": 0,
+          "stderr_bytes": 0,
+          "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "stdout_bytes": 32,
+          "stdout_sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+        }
+      ]
+    }
+  },
+  "theory": {
+    "cause_proven": false,
+    "driver_bug_proven": false,
+    "return_notification_scheduling_may_contribute": true
+  },
+  "timezone": "Europe/Zagreb",
+  "user_observations": {
+    "all_four_fields_visible_after_return_reported": true,
+    "installation_through_sideloadly_reported": true,
+    "normal_touch_after_metal_trial_reported": true,
+    "observation_channel": "chat; separate from exported event history",
+    "second_frame_identity_verified": false
+  }
+}

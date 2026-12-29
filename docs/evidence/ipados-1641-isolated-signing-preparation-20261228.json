@@ -1,0 +1,748 @@
+{
+  "altserver": {
+    "archive_bytes": 13910687,
+    "archive_sha256": "6de92c06e30c499f812a149909080944dfd36b25f63827894164ab4c2f886fad",
+    "authentication_user_report": {
+      "account_security_changed": false,
+      "authentication_success_confirmed": false,
+      "credentials_received_by_agent": false,
+      "date": "2026-12-28",
+      "error_code": -20970,
+      "identity_or_attestation_override_attempted": false,
+      "message": "AltServer could not sign in with your Apple ID. Your account information was entered incorrectly.",
+      "official_fix_confirmed": false,
+      "related_public_reports": [
+        "https://github.com/altstoreio/AltStore/issues/1922",
+        "https://github.com/altstoreio/AltStore/issues/1924"
+      ],
+      "report_match_proves_personal_root_cause": false,
+      "source": "user-reported-dialog",
+      "user_states_password_correct": true
+    },
+    "build": "106",
+    "certificate_or_profile_created_by_agent": false,
+    "credentials_entered_by_agent": false,
+    "duplicate_extracted_source_removed_with_original_zip_retained": true,
+    "gatekeeper_exit": 0,
+    "initial_update_prompt_observed": true,
+    "installed": true,
+    "launch_observed": true,
+    "official_archive_url": "https://cdn.altstore.io/file/altstore/altserver.zip",
+    "primary_binary_sha256": "024bdd697e3f0a2b9710617bfcd2b965b84d4800ffe665c2a7877457337cc24a",
+    "signature_exit": 0,
+    "test_app_install_confirmed": false,
+    "ui_access_timed_out": true,
+    "update_prompt_choice_confirmed": false,
+    "user_authorized_setup": true,
+    "version": "1.8.7"
+  },
+  "archive": {
+    "bytes": 2318258791,
+    "extracted_bundle_deep_strict_signature_exit": 0,
+    "pkgutil_trusted_apple_status": true,
+    "primary_tool_signature_exits": [
+      0,
+      0
+    ],
+    "sha256": "06384762f286fb4d20440f7a67ba40cdf79bedb1cbee9e5111e3030a53a6cb81",
+    "verified_clone": true,
+    "xip_elapsed_seconds": 79.17891575000249,
+    "xip_exit": 0,
+    "xip_reported_validation_not_attempted": true
+  },
+  "automation_limit": {
+    "action": "open macOS status-menu application",
+    "bypass_attempted": false,
+    "executed": false,
+    "reason": "automatic approval review unavailable at usage limit",
+    "safety_rejection": false
+  },
+  "date": "2026-12-28",
+  "destination_failure": {
+    "exact_underlying_platform_defect_identified": false,
+    "missing_platform_formatter_offset_hex": "0x5eb50",
+    "missing_sdk_files_proven": false,
+    "producer_entry_offset_hex": "0x5e714",
+    "producing_binary_sha256": "f1bb9e19731fbf4a433c6321e0ca31d787a83ffb683f918cc6cfc9a973a9e48a",
+    "simulator_installation_prescribed": false
+  },
+  "device_acceptance": false,
+  "git_commit_push_pending": true,
+  "isolated_toolchain": {
+    "build": "17F113",
+    "full_setup_check_exit": 69,
+    "full_setup_qualified": false,
+    "minimum_macos": "26.2",
+    "observed_shared_coredevice": "699.4",
+    "old_devicectl_wrapper_called": false,
+    "only_two_scoped_info_plist_hashes_checked_unchanged": true,
+    "sdk": "26.5",
+    "separate_license_check_exit": 0,
+    "shared_framework_replacement_requested": false,
+    "version": "26.6",
+    "version_command_exit": 0,
+    "wrapper_expected_coredevice": "518.33"
+  },
+  "later_user_reported_installation": {
+    "client": "Sideloadly",
+    "evidence": "ipados-1641-presentation-device-20261228.md",
+    "installed_reported": true,
+    "preparation_flags_above_are_historical": true,
+    "signed_installed_artifact_independently_verified": false
+  },
+  "legacy_unsigned_builds": {
+    "explicit_sdk": {
+      "compiler_success": false,
+      "elapsed_seconds": 2.1748954170034267,
+      "exit": 70,
+      "raw_streams": {
+        "stderr": {
+          "bytes": 541,
+          "sha256": "d849e0c6c4ac84264d05d009ee4b04b9f096b051d563a6cc8b3d4107361e5431"
+        },
+        "stdout": {
+          "bytes": 1490,
+          "sha256": "59fdd70ceb76b06cfff3acc2b7dbb79ae6aeb00a45fa7a0dca025723ceaab788"
+        }
+      },
+      "timed_out": false
+    },
+    "generic": {
+      "compiler_success": false,
+      "elapsed_seconds": 1.3189981670002453,
+      "exit": 70,
+      "raw_streams": {
+        "stderr": {
+          "bytes": 1045,
+          "sha256": "7148530d6e5cfdd41f5a50875977c42d159d1d9fbe2c22e18374adf359efb8f5"
+        },
+        "stdout": {
+          "bytes": 1226,
+          "sha256": "21c631693b7be29e2573233b9e79be9daf4aa5ad24da30b0c20eb32fa4d25b70"
+        }
+      },
+      "timed_out": false
+    }
+  },
+  "native_runtime_patched": false,
+  "original_freeze_fixed": false,
+  "port_status": "unverified",
+  "prerequisite": {
+    "component": "tv.devicechrome",
+    "framework_sha256": "8d885e26af2e7c30c3ba87da8d94a122043dabf34020a970cec2e6053f5cffed",
+    "installed_version": "377",
+    "metadata_comparison": {
+      "installed_component": {
+        "CFBundleIdentifier": "com.apple.dt.devicekit.chrome.tv",
+        "CFBundleShortVersionString": "377",
+        "CFBundleVersion": "377"
+      },
+      "installed_info_sha256": "05d809bd5654430d3d6f56e64f77399eb0b66c419af199d9ed2784d7eae11329",
+      "package_component_rows": [
+        {
+          "CFBundleShortVersionString": "381.1",
+          "CFBundleVersion": "381.1",
+          "SourceVersion": "381001000000000",
+          "id": "com.apple.dt.devicekit.chrome.tv",
+          "path": "./Library/Developer/DeviceKit/Chrome/tv.devicechrome"
+        }
+      ],
+      "package_sha256": "5d7f6d28a9bf8a94290bd5c9d6ef1bd3c605e1914d9cbb785652aea637491aef",
+      "scope": "read-only-specific-prerequisite-metadata",
+      "shared_components_modified": false,
+      "xar_exit": 0
+    },
+    "package": "XcodeSystemResources.pkg",
+    "package_election_log_timestamp": "2026-12-28T10:58:05.910161+01:00",
+    "package_or_component_installed": false,
+    "packaged_version": "381.1",
+    "process_image_uuid": "2CFA427F-5590-30BF-AF66-EB3B98B8C15F",
+    "sender_image_uuid": "8A6401B3-24B3-379D-B94D-1062ED6563FE",
+    "xcodebuild_sha256": "d508f0e1901151843804e4af512d4587ad0e422039e43e14abf22792360ad3d4"
+  },
+  "raw_capture_fingerprints": {
+    "archive_operations": [
+      {
+        "elapsed_seconds": 0.07805191600346006,
+        "exit": 0,
+        "operation": "clone-source",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 1.6017128329840489,
+        "exit": 0,
+        "operation": "archive-signature",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 917,
+          "sha256": "4179eaa7a1e2d40661682bbe2184a460433f296f948a162a6452a21c8abd7ff1"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 0.023006332980003208,
+        "exit": 0,
+        "operation": "archive-toc",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      }
+    ],
+    "expansion": {
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 268,
+        "sha256": "5da3a0e8a4ee27c444cfe137ed24eb1ab0876796572bf81aa2e60a1b4e76f792"
+      }
+    },
+    "installed_altserver_operations": [
+      {
+        "exit": 0,
+        "operation": "source-signature",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exit": 0,
+        "operation": "copy",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exit": 0,
+        "operation": "installed-signature",
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "exit": 0,
+        "operation": "installed-gatekeeper",
+        "stderr_bytes": 68,
+        "stderr_sha256": "9ca37c8d57667809a397da491e044854dbdd5b05339fa0b1baed26e8cd85e773",
+        "stdout_bytes": 0,
+        "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    ],
+    "license_check": {
+      "stderr": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "stdout": {
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      }
+    },
+    "qualification_operations": [
+      {
+        "elapsed_seconds": 19.153621624980588,
+        "exit": 0,
+        "operation": "bundle-codesign",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 0.8399963330011815,
+        "exit": 0,
+        "operation": "bundle-signing-authority",
+        "stderr": {
+          "bytes": 1185,
+          "sha256": "ccb248eaba1fe4437b5fa49e11caf15fad4d6e0939c3245b219cadec27fd65c7"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 0.027948583010584116,
+        "exit": 0,
+        "operation": "xcodebuild-codesign",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 0.02278320799814537,
+        "exit": 0,
+        "operation": "xcdevice-codesign",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 1.407494500017492,
+        "exit": 0,
+        "operation": "version",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 32,
+          "sha256": "18730ed2ae28a2c9cf0c2d5db549033a4f07089331391a7133b7b32187454fa9"
+        },
+        "timed_out": false
+      },
+      {
+        "elapsed_seconds": 0.3022576250077691,
+        "exit": 69,
+        "operation": "first-launch-check",
+        "stderr": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "stdout": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "timed_out": false
+      }
+    ],
+    "static_artifacts": {
+      "destination_review": {
+        "DVTFoundation.disassembly.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "DVTFoundation.header-and-uuid.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "DVTFoundation.header-and-uuid.stdout.private.bin": {
+          "bytes": 30376,
+          "sha256": "2e290f966bc6cbc3f79742fdea230226b66ef6c7c97e1cd8c7080e60115f31b9"
+        },
+        "DVTFoundation.relevant-disassembly.private.txt": {
+          "bytes": 6476,
+          "sha256": "bf5d391f12e33cd946ac2544fdd5d4cbf53a4da2a45c4b59518c3332ab2d3c6d"
+        },
+        "DVTFoundation.relevant-symbols.private.txt": {
+          "bytes": 1417,
+          "sha256": "0d0e5d8c9783d61211ac1b5d5dc2b240a95ae3fc20a00e0ea962100ca8735ca0"
+        },
+        "DVTFoundation.symbols.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "IDEFoundation.device-ineligibility-constructor-complete.private.txt": {
+          "bytes": 70423,
+          "sha256": "2fd329cf81ec75ac8bb5f5c9bb335351e0d5d090dabfffa93592d93c5754305f"
+        },
+        "IDEFoundation.disassembly.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "IDEFoundation.header-and-uuid.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "IDEFoundation.header-and-uuid.stdout.private.bin": {
+          "bytes": 37182,
+          "sha256": "240dfa7a25591412caef83f315869d97d8001db816d788bf84994ebc338eea76"
+        },
+        "IDEFoundation.producing-error-strings.private.json": {
+          "bytes": 2220,
+          "sha256": "30788fc701f6d66b975fbf7e75d04ef6ec24e5ac8a9a66200faf4e6231da3fa4"
+        },
+        "IDEFoundation.relevant-disassembly.private.txt": {
+          "bytes": 108584,
+          "sha256": "2e4f367b622223b24b6d9edf01869a124e816cbaf376af83fb848afbfb7815a4"
+        },
+        "IDEFoundation.relevant-symbols.private.txt": {
+          "bytes": 69869,
+          "sha256": "e8dac14468bd110c38ee7c53cadd2ebd8f5148c36122546a2567a872b515c0ad"
+        },
+        "IDEFoundation.symbols.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "artifact-index.private.json": {
+          "bytes": 7980,
+          "sha256": "b2cffec80bcef05e627acc5d8e3ebebd1f25e8cc6aab928fe134219e5efedb83"
+        },
+        "conclusions.redacted.md": {
+          "bytes": 4452,
+          "sha256": "21d248862c1801d67911f518305c04a244c66800a22b2a4e5976c2d9e497fbe1"
+        },
+        "essential-missing-platform-error-excerpt.private.txt": {
+          "bytes": 2137,
+          "sha256": "0b0c450431255ae0542b0293fe2c9e1c43b40b4f52b4a3f008ca71f339a6ad55"
+        },
+        "manifest.private.json": {
+          "bytes": 4772,
+          "sha256": "c39ceff487c71bce0f4aac43ff9f294d2eface8ba9f7fae777a2c59d77bdb792"
+        },
+        "official-apple-source-notes.private.md": {
+          "bytes": 1085,
+          "sha256": "47c301b57eb86e8310cfa7fd860f2985eaf765abed17509e916455764ca74f4b"
+        },
+        "platform-metadata-0-Info.plist": {
+          "bytes": 1567,
+          "sha256": "5ae2430c515d8aa52556d849a4edd588be024ec52ad6e524d1b95ffea909f131"
+        },
+        "platform-metadata-1-version.plist": {
+          "bytes": 524,
+          "sha256": "9fa7990127dd1c21f7f27a34afdc083a96bbc15b19e28995fbd6423f3dcbc0be"
+        },
+        "platform-metadata-2-SDKSettings.plist": {
+          "bytes": 3143,
+          "sha256": "492a04b553c3fd6c42e5c78b49647eb1ec19c3518a75bebd7bd33df6e62b88a4"
+        },
+        "platform-metadata-3-SDKSettings.json": {
+          "bytes": 3419,
+          "sha256": "6d01ffc01efe09ccb1bbaf5e90a96a34b07bfe049ee77e7352303984193f83f0"
+        },
+        "platform-metadata-4-SystemVersion.plist": {
+          "bytes": 492,
+          "sha256": "c559177d06d9d64dd30376fe0903a6da63a7c5fd477d8784261c67ffb50d360f"
+        },
+        "static-metadata-manifest.private.json": {
+          "bytes": 6270,
+          "sha256": "0e85fd84e2b3aa568201caedcecf8383a0336131399cd0c619ee3f69190118c9"
+        },
+        "unsigned-device-build-q3jsfp9x.assessment.json": {
+          "bytes": 555,
+          "sha256": "4edcad6cb96d15ef51273235acbd3aa6c8a71d891ba46fd701e238aa0394e6d6"
+        },
+        "unsigned-device-build-q3jsfp9x.existing-log.redacted-selected.private.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "unsigned-device-build-q3jsfp9x.existing-log.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "unsigned-device-build-q3jsfp9x.existing-log.stdout.private.bin": {
+          "bytes": 2774,
+          "sha256": "8d21c4bb1b031e327bd8b1542f487c9087ee4ba92d13cf85d0a934f73f7cad6c"
+        },
+        "unsigned-device-build-q3jsfp9x.inputs.private.json": {
+          "bytes": 1770,
+          "sha256": "ee3662a4fa601cf8cd32e3ebb5945dc7dddd184eefb581118b07694dc64bb747"
+        },
+        "unsigned-device-build-q3jsfp9x.stderr.private.bin": {
+          "bytes": 1045,
+          "sha256": "7148530d6e5cfdd41f5a50875977c42d159d1d9fbe2c22e18374adf359efb8f5"
+        },
+        "unsigned-device-build-q3jsfp9x.stdout.private.bin": {
+          "bytes": 1226,
+          "sha256": "21c631693b7be29e2573233b9e79be9daf4aa5ad24da30b0c20eb32fa4d25b70"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.assessment.json": {
+          "bytes": 567,
+          "sha256": "2468a6a6c25dbff04999564f8167321ec78bc77df590e3c3e1904730c663803d"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.existing-log.redacted-selected.private.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.existing-log.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.existing-log.stdout.private.bin": {
+          "bytes": 2774,
+          "sha256": "cedab5a974ffd229801ae9e6f7f13c21c1c8bda8702726c02f06cb94e5a1389e"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.inputs.private.json": {
+          "bytes": 2003,
+          "sha256": "4c9f6410864f1b04d59d0ff1c24e00584909ae4c5838f414b4f541878a3c6fe4"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.stderr.private.bin": {
+          "bytes": 541,
+          "sha256": "d849e0c6c4ac84264d05d009ee4b04b9f096b051d563a6cc8b3d4107361e5431"
+        },
+        "unsigned-explicit-sdk-3q6zsbhm.stdout.private.bin": {
+          "bytes": 1490,
+          "sha256": "59fdd70ceb76b06cfff3acc2b7dbb79ae6aeb00a45fa7a0dca025723ceaab788"
+        }
+      },
+      "prerequisite_review": {
+        "DVTSystemPrerequisites.disassembly.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "DVTSystemPrerequisites.disassembly.stdout.private.bin": {
+          "bytes": 356786,
+          "sha256": "e84dbda31ca6202c45a6baa1b5f0b30af43be0d034cf95c06bdb88640ecc14f9"
+        },
+        "DVTSystemPrerequisites.identity.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "DVTSystemPrerequisites.identity.stdout.private.bin": {
+          "bytes": 306,
+          "sha256": "fb118d473dd6ed6d09ba0cb9e32940c66a16be08c8b2874c084af5a97371cd5e"
+        },
+        "DVTSystemPrerequisites.mach-header-uuid.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "DVTSystemPrerequisites.mach-header-uuid.stdout.private.bin": {
+          "bytes": 15093,
+          "sha256": "ad148bf83691c0fec4ac1aa5500aa2920161b3fac928e1dd37f06ac2055ae452"
+        },
+        "DVTSystemPrerequisites.symbols.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "DVTSystemPrerequisites.symbols.stdout.private.bin": {
+          "bytes": 84281,
+          "sha256": "74b24e2036a1ea103ace5e738ccfaaf1fc452868132d037280ec48086ad4de1a"
+        },
+        "artifact-index.private.json": {
+          "bytes": 8532,
+          "sha256": "61e3649f1839147a0c01c1592bc9a038bd83aa9c06c382c48de4d040d4022b73"
+        },
+        "conclusions.private.md": {
+          "bytes": 5927,
+          "sha256": "d86599074cd65a3b6539241765b6a501e9d80fbd77a91c9a3a7237f41b837a89"
+        },
+        "decoded-constant-strings.private.json": {
+          "bytes": 3414,
+          "sha256": "3a374ffbfe656d9131afce6871507a1362967089c6c5a7faa074928d3d0fcdea"
+        },
+        "essential-disassembly-excerpts.private.txt": {
+          "bytes": 14793,
+          "sha256": "dd9eabb51eba34a70cf9236fd90015daf9706470318f60ca77ed39266e55d0ce"
+        },
+        "mach-o-uuids.private.json": {
+          "bytes": 211,
+          "sha256": "63bd539107a8a862393f0591ed860293b2d20fb0d7bb1510bf48b14b23b78138"
+        },
+        "manifest.private.json": {
+          "bytes": 9887,
+          "sha256": "40dcf1f5d8866005a9daa8d6d2493cba3b7a2da99fd5bc412da75766204ee2b2"
+        },
+        "qualify-first-launch-check.stderr.original.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "unified-log-electing-package-authorized.command.private.json": {
+          "bytes": 721,
+          "sha256": "bb77dcf3ca0ec1860f05f38b3dd6f13b964f688c65ce2b9e81faa44b00be0a1a"
+        },
+        "unified-log-electing-package-authorized.selected.private.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "unified-log-electing-package-authorized.stderr.private.bin": {
+          "bytes": 95,
+          "sha256": "8640ec128518222bd098bd01632e52dcd927c9edeb2c486bff67a3d9ed5d8ad1"
+        },
+        "unified-log-electing-package-authorized.stdout.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "unified-log-electing-package-second-precision.command.private.json": {
+          "bytes": 999,
+          "sha256": "28033f3b6a7f6fb8cba60ef6d512684d9a87af2888166183f0daafe889deda81"
+        },
+        "unified-log-electing-package-second-precision.selected.private.json": {
+          "bytes": 1140,
+          "sha256": "424cd1b5b23b1a53814b36b83c75e1bf69498dc357fe0e5c427dda029661cc9c"
+        },
+        "unified-log-electing-package-second-precision.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "unified-log-electing-package-second-precision.stdout.private.bin": {
+          "bytes": 1938,
+          "sha256": "eb6e22c1c0e8892a9cf14d0cb8b94dcafbf3c834c95c66ca1ca4be6637fe76c9"
+        },
+        "unified-log-electing-package.stderr.private.bin": {
+          "bytes": 32,
+          "sha256": "3d1bfc20628becabc4bda68e57c58ad567d3a8aa0c8aa281f68b58bb28a3d0e5"
+        },
+        "unified-log-electing-package.stdout.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "unified-log-selected-identities.private.json": {
+          "bytes": 3,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+        },
+        "xcdevice.disassembly.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcdevice.disassembly.stdout.private.bin": {
+          "bytes": 125851,
+          "sha256": "b6d599df65e1584e31bcb9284338729a1dd761269323add5ae2d94f9812628a9"
+        },
+        "xcdevice.identity.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcdevice.identity.stdout.private.bin": {
+          "bytes": 225,
+          "sha256": "98c897675a793cdafc6be8603adfda9c8fbb66b0c1083b1a55d0de3e2938abbd"
+        },
+        "xcdevice.mach-header-uuid.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcdevice.mach-header-uuid.stdout.private.bin": {
+          "bytes": 11677,
+          "sha256": "16e4dd742cc15aa8dde4573a8f7213215ef856524a496d792e7ac2c903f2170e"
+        },
+        "xcdevice.symbols.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcdevice.symbols.stdout.private.bin": {
+          "bytes": 21794,
+          "sha256": "ee611ffb9fcd63d082184ab3045021b531760129d764aa91444440be30b7918a"
+        },
+        "xcodebuild.disassembly.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcodebuild.disassembly.stdout.private.bin": {
+          "bytes": 117116,
+          "sha256": "c5abd051b4d5446e436ce3c61c8f1615f586571c73afe33cf3e462ece7cad71c"
+        },
+        "xcodebuild.identity.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcodebuild.identity.stdout.private.bin": {
+          "bytes": 227,
+          "sha256": "787dbd832af4125c86e5c14ca45775e2ebe6b150e0f6f546cca03c7912a46b92"
+        },
+        "xcodebuild.mach-header-uuid.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcodebuild.mach-header-uuid.stdout.private.bin": {
+          "bytes": 11615,
+          "sha256": "4cd673ceb5c7f0e797ada8bda4948d189a60c25bd5c5cd8be6a88a1cdfa45bcc"
+        },
+        "xcodebuild.symbols.stderr.private.bin": {
+          "bytes": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "xcodebuild.symbols.stdout.private.bin": {
+          "bytes": 21502,
+          "sha256": "6374c76840e65a0c9d213a69d3b9eb566a5c67578d72e29fd5b0f2fc2064f653"
+        }
+      }
+    }
+  },
+  "reconnected_observation": {
+    "admission_granted": false,
+    "app_install_or_launch_requested": false,
+    "elapsed_seconds": 8.970521625014953,
+    "exit": 0,
+    "pairing_or_registration_requested": false,
+    "scope": "reconnected-device-read-only",
+    "setup_qualification_passed": false,
+    "stderr": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "stdout": {
+      "bytes": 1302,
+      "sha256": "aa3ca0915e8c943b3e5d65ada4b4af9aef4c4ca96015c90fcaa3e921ace01ec6"
+    },
+    "target_error_codes": [
+      null
+    ],
+    "target_summaries": [
+      {
+        "available": true,
+        "interface": "usb",
+        "modelCode": "iPad13,6",
+        "operatingSystemVersion": "16.4.1 (20E252)"
+      }
+    ],
+    "timed_out": false,
+    "unknown_usb_queries": 0,
+    "usb_device_count": 1,
+    "usb_target_match_count": 1,
+    "xcdevice_target_match_count": 1
+  },
+  "schema": "macws.ipados-1641-isolated-signing-preparation-evidence.v1",
+  "scope": "host-toolchain-and-user-approved-signing-preparation",
+  "timezone": "Europe/Zagreb",
+  "unsigned_ipa": {
+    "bundle": "dev.macws.presentationcompare",
+    "date": "2026-12-28",
+    "device_acceptance": false,
+    "entries": {
+      "Payload/MacWSPresentationCompare.app/Info.plist": {
+        "bytes": 1135,
+        "sha256": "d86cb2126695bbbba8b68d958748a5d795c34cde36fea1feb88b842fff8f529c"
+      },
+      "Payload/MacWSPresentationCompare.app/MacWSPresentationCompare": {
+        "bytes": 164152,
+        "sha256": "62913920a4ecd491a322282855d75bfe0c53e1d456e63dd560ebf2c69dda2d44"
+      },
+      "Payload/MacWSPresentationCompare.app/PkgInfo": {
+        "bytes": 8,
+        "sha256": "82502191c9484b04d685374f9879a0066069c49b8acae7a04b01d38d07e8eca0"
+      }
+    },
+    "installed": false,
+    "ipa": {
+      "bytes": 34739,
+      "sha256": "43410d79adff7a27a240cb3bf584c59c7979bfc720ab3ff987c63f641d088b4c"
+    },
+    "launched": false,
+    "minimum_os": "16.4",
+    "profile_present": false,
+    "scope": "unsigned-standalone-trial-package",
+    "sdk": "iphoneos27.3",
+    "signed": false,
+    "source_sha256": "b75c5296347ef4c6a3d464ea667413dd3bd6a96d3c654f2d8b3a0062bbdba0e7",
+    "version": "1"
+  },
+  "visible_trial_run": false
+}

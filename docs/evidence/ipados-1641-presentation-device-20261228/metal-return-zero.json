@@ -1,0 +1,257 @@
+{
+  "schema": "macws.presentation-comparison.v1",
+  "events": [
+    {
+      "wall_seconds": 1798494121.485213,
+      "target": "device",
+      "uptime_seconds": 122247.228854125,
+      "frame": 0,
+      "event": "app_ready",
+      "run": "",
+      "presentation_callback_supported": 1,
+      "os": "16.4.1",
+      "bundle_version": "1",
+      "machine": "iPad13,6",
+      "os_build": "Version 16.4.1 (Build 20E252)"
+    },
+    {
+      "run": "",
+      "frame": 0,
+      "wall_seconds": 1798494121.901911,
+      "application_state": 0,
+      "event": "UIApplicationDidBecomeActiveNotification",
+      "uptime_seconds": 122247.64556304167
+    },
+    {
+      "wall_seconds": 1798494127.205111,
+      "uptime_seconds": 122252.94890866667,
+      "frame": 0,
+      "event": "run_started",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "mode": "Metal",
+      "low_power": false,
+      "thermal": 0
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 0,
+      "wall_seconds": 1798494127.2051492,
+      "event": "metal_setup_started",
+      "uptime_seconds": 122252.94894070835
+    },
+    {
+      "wall_seconds": 1798494127.214632,
+      "height": 480,
+      "uptime_seconds": 122252.95842695834,
+      "frame": 0,
+      "event": "drawable_size_changed",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "width": 2308
+    },
+    {
+      "wall_seconds": 1798494127.2146559,
+      "uptime_seconds": 122252.95844808334,
+      "frame": 0,
+      "event": "metal_setup_finished",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "error": "",
+      "pipeline_ready": 1
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 1,
+      "wall_seconds": 1798494127.214967,
+      "event": "frame_requested",
+      "uptime_seconds": 122252.95875904168
+    },
+    {
+      "wall_seconds": 1798494127.216825,
+      "drawable_height": 480,
+      "uptime_seconds": 122252.96061829168,
+      "frame": 1,
+      "drawable_width": 2308,
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "event": "command_commit"
+    },
+    {
+      "wall_seconds": 1798494127.218301,
+      "status": 4,
+      "uptime_seconds": 122252.96209712501,
+      "frame": 1,
+      "event": "command_completed",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "four_samples_match": true,
+      "sample_bgra": [
+        [
+          0,
+          0,
+          255,
+          255
+        ],
+        [
+          0,
+          255,
+          0,
+          255
+        ],
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          255,
+          255,
+          255
+        ]
+      ],
+      "error": ""
+    },
+    {
+      "wall_seconds": 1798494127.22996,
+      "presented_time": 122252.9730701667,
+      "uptime_seconds": 122252.97375445835,
+      "frame": 1,
+      "event": "drawable_presented",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "positive_presented_time": 1,
+      "drawable_id": 0
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 1,
+      "wall_seconds": 1798494128.32179,
+      "event": "human_colors_visible",
+      "uptime_seconds": 122254.06561475001
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 1,
+      "wall_seconds": 1798494129.490858,
+      "application_state": 0,
+      "event": "UIApplicationWillResignActiveNotification",
+      "uptime_seconds": 122255.23471370834
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 1,
+      "wall_seconds": 1798494130.235508,
+      "application_state": 2,
+      "event": "UIApplicationDidEnterBackgroundNotification",
+      "uptime_seconds": 122255.97938195834
+    },
+    {
+      "wall_seconds": 1798494130.36293,
+      "height": 480,
+      "uptime_seconds": 122256.10681587501,
+      "frame": 1,
+      "event": "drawable_size_changed",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "width": 1104
+    },
+    {
+      "wall_seconds": 1798494130.422643,
+      "height": 480,
+      "uptime_seconds": 122256.16652391668,
+      "frame": 1,
+      "event": "drawable_size_changed",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "width": 2308
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 1,
+      "wall_seconds": 1798494132.045752,
+      "application_state": 2,
+      "event": "UIApplicationWillEnterForegroundNotification",
+      "uptime_seconds": 122257.789674625
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 1,
+      "wall_seconds": 1798494132.553807,
+      "application_state": 0,
+      "event": "UIApplicationDidBecomeActiveNotification",
+      "uptime_seconds": 122258.29774383335
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 2,
+      "wall_seconds": 1798494132.554151,
+      "event": "frame_requested",
+      "uptime_seconds": 122258.29808633334
+    },
+    {
+      "wall_seconds": 1798494132.555615,
+      "drawable_height": 480,
+      "uptime_seconds": 122258.29954979167,
+      "frame": 2,
+      "drawable_width": 2308,
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "event": "command_commit"
+    },
+    {
+      "wall_seconds": 1798494132.556988,
+      "status": 4,
+      "uptime_seconds": 122258.30092866668,
+      "frame": 2,
+      "event": "command_completed",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "four_samples_match": true,
+      "sample_bgra": [
+        [
+          0,
+          0,
+          255,
+          255
+        ],
+        [
+          0,
+          255,
+          0,
+          255
+        ],
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          255,
+          255,
+          255
+        ]
+      ],
+      "error": ""
+    },
+    {
+      "wall_seconds": 1798494132.560617,
+      "presented_time": 0,
+      "uptime_seconds": 122258.30455883335,
+      "frame": 2,
+      "event": "drawable_presented",
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "positive_presented_time": 0,
+      "drawable_id": 1
+    },
+    {
+      "run": "AAAAAAAA-BBBB-4CCC-8DDD-EEEEEEEEEEEE",
+      "frame": 2,
+      "wall_seconds": 1798494132.560678,
+      "reason": "Presentation callback has no positive presentation timestamp",
+      "event": "run_failed",
+      "uptime_seconds": 122258.30461320834
+    }
+  ],
+  "finished": true,
+  "mode": "Metal",
+  "target": "device",
+  "dropped_events": 0,
+  "presentation_callback_supported": 1,
+  "outcome": "failed_or_stopped",
+  "human_review_required": true
+}

@@ -40,7 +40,7 @@ For a signed command-line build, use the device build command above, omit `CODE_
 
 ## Finite paired trial
 
-Physical-device acceptance is pending as of 22 November 2026. When the device is available, use the same orientation, window size, charging state, and starting thermal state for both modes. The fixture has red and green above blue and yellow. The app uses application lifecycle notifications and permits one two-frame run per process launch.
+Physical-device acceptance remains pending. The [first user-supplied device reports on 28 December](../../docs/evidence/ipados-1641-presentation-device-20261228.md) include a completed UIKit record and a failed Metal return with a zero second presentation timestamp. The user reports visible fields and normal touch; identical frame contents cannot establish that the second drawable appeared. Keep this failure unchanged. When a further trial is prepared, use the same orientation, window size, charging state, and starting thermal state for both modes. The fixture has red and green above blue and yellow. The app uses application lifecycle notifications and permits one two-frame run per process launch.
 
 1. Start with a fresh app process, select **UIKit**, and tap **Start**. The UIKit control does not initialize Metal.
 2. When **Four colors visible** becomes available, inspect all four fields and tap it once. This records the first human confirmation.
@@ -60,7 +60,7 @@ The Simulator build reports `target: "simulator"` and `presentation_callback_sup
 
 Reports retain at most 256 events and count later dropped events. Export refuses a JSON payload over 1 MiB. Review the OS/build metadata, target, mode, outcome, and event sequence before interpreting a report. A completed standalone trial does not establish that the original MacWS display stall is fixed; compare any reproduced symptom and system report by time in the dated acceptance record.
 
-The unchanged v1 producer boxes three derived C expressions as `NSNumber` integers: `presentation_callback_supported` is `0/1`, and successful `pipeline_ready` and `positive_presented_time` are `1`. These are distinct from its genuine boolean fields such as `finished`, `human_review_required`, `low_power` and `four_samples_match`. The checker requires the exact corresponding JSON types. A local Foundation serialization witness and an arm64 iOS-target compiler AST confirm the boxing distinction; the first genuine iPad export is still pending. See the [23 November typing correction and host evidence](../../docs/evidence/ipados-1641-presentation-report-check-20261123.md).
+The unchanged v1 producer boxes three derived C expressions as `NSNumber` integers: `presentation_callback_supported` is `0/1`, and successful `pipeline_ready` and `positive_presented_time` are `1`. These are distinct from its genuine boolean fields such as `finished`, `human_review_required`, `low_power` and `four_samples_match`. The checker requires the exact corresponding JSON types. A local Foundation serialization witness and an arm64 iOS-target compiler AST confirm the boxing distinction; the user-supplied 28 December exports have the corresponding numeric and boolean types. This does not independently verify their installed producer. See the [23 November typing correction and host evidence](../../docs/evidence/ipados-1641-presentation-report-check-20261123.md).
 
 ## Local record check
 
@@ -77,7 +77,7 @@ The check requires both frame endpoints, both confirmations, a background/active
 
 Simulator reports are refused by default. `--allow-simulator` permits checking their explicitly lower-capability record structure; it still grants no device acceptance. Pair checks compare reported target, machine, OS/build, bundle version, initial thermal state and low-power mode, and require distinct run UUIDs. These fields cannot prove report origin, installed app identity or fresh process launches. The current reports do not establish matching charging state, orientation, UIKit stage geometry, or Home/touch health; record and review those separately.
 
-The [23 November host evidence](../../docs/evidence/ipados-1641-presentation-report-check-20261123.md) records synthetic negative tests and their limits. No actual iPad export has been checked yet.
+The [23 November host evidence](../../docs/evidence/ipados-1641-presentation-report-check-20261123.md) records synthetic negative tests and their limits. The [28 December captured-record regressions](../test_presentation_device_records.py) separately exercise run-ID-redacted user-supplied exports, keeping the failed Metal record refused even under counterfactual success flags or human-confirmation edits. Those in-memory counterfactuals are never device evidence. A [separate diagnostic design](../../docs/ipados-1641-next-presentation-diagnostic.md) proposes distinct frame contents and a one-variable return-trigger comparison; it is not implemented here.
 
 ## Mac offscreen shader check
 
