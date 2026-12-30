@@ -1,5 +1,23 @@
 # iPadOS 16.4.1: next single stopped control
 
+**30 December both v2 Metal return triggers.** [Manual and immediate reports](evidence/ipados-1641-v2-metal-return-20261230.md)
+each complete both GPU commands with exact frame-specific samples, but frame 2
+has a zero presentation timestamp and the strict record fails. The user reports
+the distinct second arrangement visible and normal touch for both runs. A
+post-trial coarse thermal query is nominal. These are separate visual and
+machine-timestamp observations, not an accepted original-freeze fix. Manual
+request timing rules out an immediate-only explanation. Next distinction is
+foreground second-frame behavior/provider identity; no further graphics trial
+or native patch is admitted by these records alone.
+
+**30 December recovered UIKit/manual control.** A [direct read of the existing
+v2 export](evidence/ipados-1641-v2-uikit-manual-20261230.md) obtains the 22-event
+UIKit/manual run, both frame-distinct in-app confirmations and zero drops. The
+unchanged checker accepts record consistency only. No test was repeated for
+recovery. The user confirms normal current operation. Next is one fresh-process
+Metal/manual control and a direct export read; no Metal outcome or original
+freeze fix is established by the UIKit report.
+
 **29 December device return and v2 installation.** Fresh [USB inventory and
 package inspection](evidence/ipados-1641-v2-device-install-20261229.md) confirm
 the known hardware/build, nine unchanged direct binary identities and nominal

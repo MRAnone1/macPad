@@ -1,4 +1,4 @@
-"""Regressions from user-supplied, run-ID-redacted device reports.
+"""Regressions from saved, run-ID-redacted device exports.
 
 These are saved record checks, not new device executions or authenticity tests.
 Counterfactual edits below exist only in memory and must never become evidence.
@@ -87,6 +87,63 @@ class CapturedPresentationRecords(unittest.TestCase):
                 with self.assertRaisesRegex(checker.Refused, '^presentation_value$'):
                     checker.assess(encoded(report))
         self.assertEqual(checker.load(self.metal), original)
+
+    def test_recovered_v2_manual_uikit_record_keeps_real_scene_state_and_no_acceptance(self):
+        path = HERE.parent / 'docs/evidence/ipados-1641-v2-uikit-manual-20261230/record.json'
+        raw = path.read_bytes()
+        self.assertEqual(hashlib.sha256(raw).hexdigest(),
+                         '49166517c6fddc28dc8262ead31a2863ca0f9354918949ee3e7978dd47d67c49')
+        spec = importlib.util.spec_from_file_location(
+            'recovered_v2_record_checker', HERE / 'presentation_lifecycle_v2_preview/check_report.py')
+        v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(v2)
+        result = v2.assess(raw)
+        self.assertIs(result['completed_record_consistent'], True)
+        self.assertEqual((result['mode'], result['trigger']), ('UIKit', 'manual'))
+        for field in ('authenticity_verified', 'device_acceptance',
+                      'device_presentation_records_complete', 'metadata_atomic',
+                      'original_freeze_fixed'):
+            self.assertIs(result[field], False)
+        snapshots = [e for e in json.loads(raw)['events'] if e['event'] == 'ui_snapshot']
+        self.assertEqual([e['scene_activation_state'] for e in snapshots], [0, 0, 1, 2, 1, 0, 0])
+        resign = next(e for e in snapshots if
+                      e['lifecycle_name'] == 'UIApplicationWillResignActiveNotification')
+        # Actual UIKit delivered app state 0 and scene state 1 in this snapshot.
+        # Neither an assumed app-state 1 nor a null scene is a producer contract.
+        self.assertEqual((resign['application_state'], resign['scene_activation_state']), (0, 1))
+
+    def test_v2_metal_both_return_triggers_preserve_failed_timestamp_records(self):
+        spec = importlib.util.spec_from_file_location(
+            'captured_v2_metal_checker', HERE / 'presentation_lifecycle_v2_preview/check_report.py')
+        v2 = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(v2)
+        folder = HERE.parent / 'docs/evidence/ipados-1641-v2-metal-return-20261230'
+        for mode, digest in (
+                ('manual', '2ab6318a4b268237439c4c9f1636f577e1f4239666cdf64dbed8e5762cd38bce'),
+                ('immediate', '7c20afb86c40a8088bc2d5cc569513ee74e91de1a28cc97b0b80d39948050d9f')):
+            with self.subTest(trigger=mode):
+                raw = (folder / (mode + '.json')).read_bytes()
+                self.assertEqual(hashlib.sha256(raw).hexdigest(), digest)
+                with self.assertRaisesRegex(v2.Refused, '^run_incomplete$'):
+                    v2.assess(raw)
+                report = json.loads(raw)
+                self.assertEqual(report['trigger'], mode)
+                completed = [e for e in report['events'] if e['event'] == 'command_completed']
+                self.assertEqual([e['frame'] for e in completed], [1, 2])
+                for frame, row in enumerate(completed, 1):
+                    self.assertEqual(row['status'], 4)
+                    self.assertIs(row['four_samples_match'], True)
+                    self.assertEqual(row['sample_bgra'], v2.PIXELS[frame])
+                # This counterfactual must never be saved as runtime evidence:
+                # even a forged success and second human event cannot turn the
+                # captured zero time into a positive presentation witness.
+                report['outcome'] = 'two_frames_observed_and_confirmed'
+                failed = report['events'][-1]
+                self.assertEqual(failed['event'], 'run_failed')
+                failed.update(event='human_colors_visible', arrangement=v2.ARRANGEMENTS[2])
+                del failed['reason']
+                with self.assertRaisesRegex(v2.Refused, '^presentation_value$'):
+                    v2.assess(encoded(report))
 
 
 if __name__ == '__main__':

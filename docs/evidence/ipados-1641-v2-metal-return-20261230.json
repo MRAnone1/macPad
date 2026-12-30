@@ -1,0 +1,478 @@
+{
+  "actual_callback_provider_binding_established": false,
+  "application_or_checker_source_changed": false,
+  "automated_record_acceptance": false,
+  "date": "2026-12-30",
+  "device_acceptance": false,
+  "driver_bug_proven": false,
+  "focused_test_methods_per_repository": 96,
+  "focused_test_receipts": {
+    "MacWSBootingGuide-diagnostics-publication": {
+      "elapsed_seconds": 7.316018333018292,
+      "exit": 0,
+      "stderr_bytes": 17739,
+      "stderr_sha256": "282779d4523e95578f536d2e507cea49557ad80996fdbf462d5ca4c8268830d9",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "macPad": {
+      "elapsed_seconds": 7.315889832971152,
+      "exit": 0,
+      "stderr_bytes": 17739,
+      "stderr_sha256": "0975dc7b576d97c288a60e4f1e7512f582914f8d4ca49d56c08efcb48a7d9cc2",
+      "stdout_bytes": 0,
+      "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "full_suite_not_repeated_reason": "Only captured-data regressions and documentation changed; app, renderer and all checker sources unchanged. All 96 focused methods pass. Earlier whole-suite environment failures remain retained.",
+  "human_observations": {
+    "immediate": {
+      "channel": "explicit completion reply; not inserted into export",
+      "device_normal": true,
+      "row_swapped_pattern_visible": true
+    },
+    "manual": {
+      "channel": "explicit chat reply; not inserted into export",
+      "device_normal": true,
+      "row_swapped_pattern_visible": true
+    }
+  },
+  "immediate_only_trigger_is_not_necessary_for_observed_v2_zero": true,
+  "native_patch_requested": false,
+  "next_provider_diagnostic_implemented": false,
+  "next_provider_diagnostic_specification": "../ipados-1641-presentedtime-provider-observation.md",
+  "original_freeze_fixed": false,
+  "original_freeze_reproduced": false,
+  "post_trial_coarse_observation": {
+    "contents_read": false,
+    "error_type": null,
+    "examined_entries": 17,
+    "no_global_crash_absence_claim": true,
+    "recent_matching_file_count": 0,
+    "selected_crash_directory_present": true,
+    "thermal_samples": [
+      "nominal",
+      "nominal"
+    ]
+  },
+  "post_trial_receipt": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.31251374998828396,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "post_trial_coarse_read",
+    "pairing_requested": false,
+    "payload_sha256": "5b4c120d3f523788360e83f22065b0e91e53206d41503706e9bb1c691e792324",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 793,
+    "stdout_sha256": "9ffe652b9a778e1822f6d6618f9c69189fbb537af8606dbf1aaf8840a9c1f381",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "provider_identity_read": {
+    "actual_app_callback_class_observed": false,
+    "candidates": [
+      {
+        "argument_count": 2,
+        "class": "MTKOffscreenDrawable",
+        "encoding": "d16@0:8",
+        "implementation_image": "MetalKit",
+        "implementation_image_uuid": "a8ffae9c-dd22-3ea5-a32b-a032dc3f1691",
+        "selector": "presentedTime"
+      },
+      {
+        "argument_count": 2,
+        "class": "CAMetalDrawable",
+        "encoding": "d16@0:8",
+        "implementation_image": "QuartzCore",
+        "implementation_image_uuid": "0ae8ceb8-0dd6-363f-951d-16aac60a0951",
+        "selector": "presentedTime"
+      }
+    ],
+    "debugger_attach_requested": false,
+    "device_mutations": 0,
+    "explicit_graphics_device_or_draw_requested": false,
+    "framework_loads": [
+      {
+        "loaded": true,
+        "name": "Foundation"
+      },
+      {
+        "loaded": true,
+        "name": "Metal"
+      },
+      {
+        "loaded": true,
+        "name": "QuartzCore"
+      },
+      {
+        "loaded": true,
+        "name": "MetalKit"
+      }
+    ],
+    "images": [
+      {
+        "image": "Metal",
+        "uuid": "fc81787c-3d56-358e-8215-8495d583f6d4"
+      },
+      {
+        "image": "QuartzCore",
+        "uuid": "0ae8ceb8-0dd6-363f-951d-16aac60a0951"
+      },
+      {
+        "image": "MetalKit",
+        "uuid": "a8ffae9c-dd22-3ea5-a32b-a032dc3f1691"
+      }
+    ],
+    "registered_class_count": 16775,
+    "scope": "separate-python-process-runtime-provider-candidates"
+  },
+  "provider_identity_receipt": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.32021041703410447,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "own_process_provider_identity_read",
+    "pairing_requested": false,
+    "payload_sha256": "08fe4ca7f650d861f07efad10b25c8942511fc140fc2b76d14bd3ac9b0508a87",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 1360,
+    "stdout_sha256": "3dc1f708718ffd10c3bede05bda2780a2954d662c52b60c28e4c63c901a343e3",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "reports": {
+    "immediate": {
+      "assessment": {
+        "authenticity_verified": false,
+        "completed_record_consistent": false,
+        "device_acceptance": false,
+        "human_review_required": true,
+        "original_freeze_fixed": false,
+        "reason": "run_incomplete"
+      },
+      "context_and_recorded_event_intervals": {
+        "active_to_frame2_commit_seconds": 0.0029112499905750155,
+        "active_to_frame2_request_seconds": 0.000586708338232711,
+        "app_ready": {
+          "bundle_version": "2",
+          "machine": "iPad13,6",
+          "os": "16.4.1",
+          "os_build": "Version 16.4.1 (Build 20E252)",
+          "presentation_callback_supported": 1,
+          "target": "device"
+        },
+        "events": 31,
+        "run_context": {
+          "low_power": false,
+          "mode": "Metal",
+          "thermal": 0,
+          "trigger": "immediate"
+        },
+        "trigger": "immediate"
+      },
+      "endpoints": [
+        {
+          "error": "",
+          "event": "command_completed",
+          "four_samples_match": true,
+          "frame": 1,
+          "sample_bgra": [
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ]
+          ],
+          "status": 4,
+          "uptime_seconds": 203450.73656245833,
+          "wall_seconds": 1798650316.045223
+        },
+        {
+          "drawable_id": 0,
+          "event": "drawable_presented",
+          "frame": 1,
+          "positive_presented_time": 1,
+          "presented_time": 203450.7462534167,
+          "uptime_seconds": 203450.74669845836,
+          "wall_seconds": 1798650316.055361
+        },
+        {
+          "error": "",
+          "event": "command_completed",
+          "four_samples_match": true,
+          "frame": 2,
+          "sample_bgra": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ]
+          ],
+          "status": 4,
+          "uptime_seconds": 203463.948818375,
+          "wall_seconds": 1798650329.257677
+        },
+        {
+          "drawable_id": 1,
+          "event": "drawable_presented",
+          "frame": 2,
+          "positive_presented_time": 0,
+          "presented_time": 0,
+          "uptime_seconds": 203463.95633420834,
+          "wall_seconds": 1798650329.265193
+        },
+        {
+          "event": "run_failed",
+          "frame": 2,
+          "reason": "Presentation callback has no positive presentation timestamp",
+          "uptime_seconds": 203463.956402375,
+          "wall_seconds": 1798650329.265265
+        }
+      ],
+      "event_count": 31,
+      "original": {
+        "bytes": 13948,
+        "sha256": "26e365dd07e17891c044a842ffdcf14d6815331a4174d27a279fd7819eb8ea3e"
+      },
+      "public_fixture": {
+        "bytes": 13553,
+        "sha256": "7c20afb86c40a8088bc2d5cc569513ee74e91de1a28cc97b0b80d39948050d9f"
+      },
+      "retrieval": {
+        "automatic_retry": false,
+        "device_acceptance": false,
+        "elapsed_seconds": 0.4366579159977846,
+        "exit": 0,
+        "host_key_check": "strict existing known host",
+        "mutating_device_commands_requested": 0,
+        "operation": "read_existing_v2_export",
+        "pairing_requested": false,
+        "payload_sha256": "058474a83ad9fe635220b083efe457f20565fc169136ace5f535ad4d75af922c",
+        "raw_preserved_before_decode": true,
+        "read_only_query_commands_requested": null,
+        "relay_closed": true,
+        "relay_errors": [],
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 18899,
+        "stdout_sha256": "c9911367c64dfa5c4b87aaeaf59b287a808942cd0e0dad2322cf13f0983a4cb8",
+        "timed_out": false,
+        "transport": "USB-usbmux-local-relay"
+      }
+    },
+    "manual": {
+      "assessment": {
+        "authenticity_verified": false,
+        "completed_record_consistent": false,
+        "device_acceptance": false,
+        "human_review_required": true,
+        "original_freeze_fixed": false,
+        "reason": "run_incomplete"
+      },
+      "context_and_recorded_event_intervals": {
+        "active_to_frame2_commit_seconds": 7.467653708328726,
+        "active_to_frame2_request_seconds": 7.464868833340006,
+        "app_ready": {
+          "bundle_version": "2",
+          "machine": "iPad13,6",
+          "os": "16.4.1",
+          "os_build": "Version 16.4.1 (Build 20E252)",
+          "presentation_callback_supported": 1,
+          "target": "device"
+        },
+        "events": 33,
+        "run_context": {
+          "low_power": false,
+          "mode": "Metal",
+          "thermal": 0,
+          "trigger": "manual"
+        },
+        "trigger": "manual"
+      },
+      "endpoints": [
+        {
+          "error": "",
+          "event": "command_completed",
+          "four_samples_match": true,
+          "frame": 1,
+          "sample_bgra": [
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ],
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ]
+          ],
+          "status": 4,
+          "uptime_seconds": 200905.7601105,
+          "wall_seconds": 1798630372.322815
+        },
+        {
+          "drawable_id": 0,
+          "event": "drawable_presented",
+          "frame": 1,
+          "positive_presented_time": 1,
+          "presented_time": 200905.7731591667,
+          "uptime_seconds": 200905.77435233333,
+          "wall_seconds": 1798630372.3370562
+        },
+        {
+          "error": "",
+          "event": "command_completed",
+          "four_samples_match": true,
+          "frame": 2,
+          "sample_bgra": [
+            [
+              255,
+              0,
+              0,
+              255
+            ],
+            [
+              0,
+              255,
+              255,
+              255
+            ],
+            [
+              0,
+              0,
+              255,
+              255
+            ],
+            [
+              0,
+              255,
+              0,
+              255
+            ]
+          ],
+          "status": 4,
+          "uptime_seconds": 200923.21530395834,
+          "wall_seconds": 1798630389.777896
+        },
+        {
+          "drawable_id": 1,
+          "event": "drawable_presented",
+          "frame": 2,
+          "positive_presented_time": 0,
+          "presented_time": 0,
+          "uptime_seconds": 200923.22005458333,
+          "wall_seconds": 1798630389.7826471
+        },
+        {
+          "event": "run_failed",
+          "frame": 2,
+          "reason": "Presentation callback has no positive presentation timestamp",
+          "uptime_seconds": 200923.22012241668,
+          "wall_seconds": 1798630389.782717
+        }
+      ],
+      "event_count": 33,
+      "original": {
+        "bytes": 14386,
+        "sha256": "fb76e48a6a02789f1411ef8dd1446b2607cd347a911f88775dd1a6a73f93df07"
+      },
+      "public_fixture": {
+        "bytes": 13968,
+        "sha256": "2ab6318a4b268237439c4c9f1636f577e1f4239666cdf64dbed8e5762cd38bce"
+      },
+      "retrieval": {
+        "automatic_retry": false,
+        "device_acceptance": false,
+        "elapsed_seconds": 0.3211427499772981,
+        "exit": 0,
+        "host_key_check": "strict existing known host",
+        "mutating_device_commands_requested": 0,
+        "operation": "read_existing_v2_export",
+        "pairing_requested": false,
+        "payload_sha256": "058474a83ad9fe635220b083efe457f20565fc169136ace5f535ad4d75af922c",
+        "raw_preserved_before_decode": true,
+        "read_only_query_commands_requested": null,
+        "relay_closed": true,
+        "relay_errors": [],
+        "stderr_bytes": 0,
+        "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout_bytes": 19483,
+        "stdout_sha256": "e6d87cd6c74a0022643783166c9159910a9096a0071eaedc1dfbe2e6f1cd7770",
+        "timed_out": false,
+        "transport": "USB-usbmux-local-relay"
+      }
+    }
+  },
+  "schema": "macws.v2-metal-return-controls.v1",
+  "scope": "finite-manual-and-immediate-device-runs-with-separate-human-observations",
+  "timing_in_general_ruled_out": false,
+  "v1_and_v2_share_same_cause_proven": false
+}

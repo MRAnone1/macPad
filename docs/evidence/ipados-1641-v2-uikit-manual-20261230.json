@@ -1,0 +1,78 @@
+{
+  "app_launch_requested_for_retrieval": false,
+  "assessment": {
+    "authenticity_verified": false,
+    "completed_record_consistent": true,
+    "context": {
+      "bundle_version": "2",
+      "low_power": false,
+      "machine": "iPad13,6",
+      "os": "16.4.1",
+      "os_build": "Version 16.4.1 (Build 20E252)",
+      "thermal": 0
+    },
+    "core_sha256": "bf343496502237a2cd9f19571cd20dfe0fcba09213628eabf93a38f637cf592e",
+    "device_acceptance": false,
+    "device_presentation_records_complete": false,
+    "human_review_required": true,
+    "input_sha256": "babff0f6e2f2897914a5be7ab3c7775c01f8c5b5e22431a197f72cf534e6f95c",
+    "metadata_atomic": false,
+    "mode": "UIKit",
+    "original_freeze_fixed": false,
+    "run": "11111111-2222-4333-8444-555555555555",
+    "schema": "macws.presentation-record-assessment.v2",
+    "target": "device",
+    "trigger": "manual"
+  },
+  "assessment_run_uuid_replaced_with_public_fixture_placeholder": true,
+  "captured_record_regression_added": true,
+  "date": "2026-12-30",
+  "device_acceptance": false,
+  "fixture_transform": [
+    "replace nonempty run field values with one UUID placeholder",
+    "normalize JSON serialization only"
+  ],
+  "independent_review_checker_result_equal": true,
+  "matching_attachment_byte_count_does_not_attest_identity": true,
+  "original_clipboard_attachment_hash_unavailable": true,
+  "original_freeze_fixed": false,
+  "original_report": {
+    "bytes": 9674,
+    "sha256": "babff0f6e2f2897914a5be7ab3c7775c01f8c5b5e22431a197f72cf534e6f95c"
+  },
+  "public_fixture": {
+    "bytes": 9399,
+    "sha256": "49166517c6fddc28dc8262ead31a2863ca0f9354918949ee3e7978dd47d67c49"
+  },
+  "recorded_run_date_UTC": "2026-12-29",
+  "request_bounds_points": [
+    1154,
+    240
+  ],
+  "retrieval": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.5456737919594161,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "read_existing_v2_export",
+    "pairing_requested": false,
+    "payload_sha256": "058474a83ad9fe635220b083efe457f20565fc169136ace5f535ad4d75af922c",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 13198,
+    "stdout_sha256": "dbad8c58028be6e5f1ff699689f1366af8bf7162ff78cb306db02bd2917dc43a",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "scene_state_observed_not_null": true,
+  "schema": "macws.v2-uikit-manual-recovered-control.v1",
+  "scope": "existing-export-read-and-offline-assessment",
+  "test_rerun_for_retrieval": false,
+  "user_current_health_normal": true
+}
