@@ -1,0 +1,93 @@
+{
+  "JPEG_statically_linked_no_Homebrew_runtime_load_path": true,
+  "binary": {
+    "UUIDs": [
+      [
+        "B5914EC6-6459-3AA0-9F8E-EC4A28214176",
+        "arm64"
+      ]
+    ],
+    "architecture": "arm64",
+    "bytes": 542992,
+    "dependency_paths": [
+      "/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon",
+      "/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa",
+      "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+      "/System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL",
+      "/usr/lib/libz.1.dylib",
+      "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "/usr/lib/libobjc.A.dylib",
+      "/usr/lib/libc++.1.dylib",
+      "/usr/lib/libSystem.B.dylib",
+      "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+      "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+      "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+    ],
+    "minimum_os": "13.4",
+    "platform": "macOS",
+    "sdk": "27.3",
+    "sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e",
+    "undefined_symbol_count": 253,
+    "undefined_symbols_sha256": "b57f2874e351c6f3da5eaee0ade1a2a0531968fc5dddb5b97016965d52198ada"
+  },
+  "build_configuration": {
+    "CODE_SIGNING_ALLOWED": "NO",
+    "CXX": "full Xcode clang++",
+    "architecture": "arm64",
+    "build_outputs": "isolated workspace derived-data and module cache",
+    "configuration": "Deployment",
+    "headers": "OSXvnc-server; OSXvnc-server/include; locally installed jpeg-turbo/include",
+    "link_configuration": "arm64 xcconfig selects existing static libturbojpeg.a and original pre-login section declaration",
+    "minimum_macos": "13.4",
+    "scheme": "OSXvnc-server"
+  },
+  "build_receipt": {
+    "exit": 0,
+    "seconds": 1.8308013749992824,
+    "stderr": {
+      "bytes": 6108,
+      "sha256": "8d2a58d4ce0cbf4e65041321241abc91211f041208cd9eb06d74905b7e1fef26"
+    },
+    "stdout": {
+      "bytes": 28484,
+      "sha256": "9eff8bb85069731ef8a2792ce2d9fdd9fb2e79be2b28a774b7b7e7ce51fbe4ee"
+    },
+    "xcconfig_sha256": "0c9c15b45f68c1db00b13aa7bcd636cb6ec67c85a66852129623455917eb8b3d"
+  },
+  "date": "2026-12-31",
+  "device_installed": false,
+  "device_tested": false,
+  "homebrew_jpeg_version": "3.1.4.1",
+  "initial_attempts": [
+    {
+      "exit": 65,
+      "finding": "Host cache/session output was outside the writable build area. No server compilation acceptance claimed.",
+      "stage": "default-cache-build"
+    },
+    {
+      "exit": 65,
+      "finding": "Command-line arch-conditional linker setting parsed incorrectly. Moved the same setting to a measured xcconfig; program source unchanged.",
+      "stage": "isolated-cache-build"
+    }
+  ],
+  "jpeg_header_sha256": {
+    "jconfig.h": "13a9516f69f8d2bc38c4ffcbf260ad02a834a1fe65423ed535834ab9333caf8b",
+    "jmorecfg.h": "b86b4abf452d39b737cb45503591e04e9ca38c5fd0e90d429387d0464005a28b",
+    "jpeglib.h": "dc3e8220f34b7e9f9e48620f5cb8dc070834feb3214bb12bbad78478ebb29e60",
+    "turbojpeg.h": "ae2abca2e4613e9f5d431b040652cb9caf2f80fdec46b44fa021da3fd0e5de1c"
+  },
+  "jpeg_library_input": {
+    "bytes": 771248,
+    "sha256": "0cf879d8c985c9ef2f465280b7e2b4dd50bf7f82aecdc94feb50d8b69e41d2cf"
+  },
+  "macOS13_runtime_dependency_compatibility_verified": false,
+  "original_freeze_fixed": false,
+  "schema": "macws.vnc-source-build-candidate.v1",
+  "server_executed": false,
+  "source_commit": "df60d781812b2f36f21fc4037bad66638df3a7c1",
+  "source_license_sha256": "c61f12da7cdad526bdcbed47a4c0a603e60dbbfdaf8b66933cd088e9132c303f",
+  "source_tracked_files_changed": false,
+  "source_url": "https://github.com/stweil/OSXvnc",
+  "vnc_desktop_accepted": false
+}

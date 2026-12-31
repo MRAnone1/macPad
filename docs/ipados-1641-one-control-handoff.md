@@ -1,5 +1,11 @@
 # iPadOS 16.4.1: next single stopped control
 
+**Later 31 December VNC source build.** The [unmodified source candidate](evidence/ipados-1641-vnc-source-build-20261231.md)
+now builds arm64 with minimum macOS 13.4. Its exact executable UUID/hash and
+system-only dependency paths are recorded. No server is installed or executed.
+Ventura import/capture compatibility and the bounded owned start/stop path remain
+the next gates before an RFB/framebuffer witness.
+
 **31 December VNC-first milestone.** A [fresh USB inventory](evidence/ipados-1641-vnc-readiness-20261231.md)
 finds no matching WindowServer/VNC process and no VNC server at the selected
 standard path. Installed production GUI helper paths are absent; listener state

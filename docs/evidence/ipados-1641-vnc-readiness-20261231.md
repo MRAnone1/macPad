@@ -37,6 +37,10 @@ this pass. This is a source candidate, not an approved replacement for any
 MacWS-specific capture/input implementation. Source licensing must be retained
 with any later distribution.
 
+A later [source-build pass](ipados-1641-vnc-source-build-20261231.md) now produces
+an arm64 candidate. The inventory above remains the earlier no-launch capture;
+no runtime VNC acceptance is added by that build.
+
 ## THEORY — route and next bounded witness
 
 VNC may avoid the native iPad consumer/presentation path, but it still needs a
