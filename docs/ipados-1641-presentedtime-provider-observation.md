@@ -1,5 +1,12 @@
 # Next diagnostic: bind drawable observations to their actual provider
 
+31 December update: the [separate v3 candidate](evidence/ipados-1641-provider-diagnostic-candidate-20261231.md)
+is now implemented, built and host-tested. It is unsigned and has not run on the
+iPad. The original specification below records the earlier design stage; it is
+not a claim that the actual callback provider has already been identified.
+
+## Original specification, 30 December
+
 30 December 2026. Specification only; no new app, deployment or fix is claimed.
 The [manual/immediate v2 comparison](evidence/ipados-1641-v2-metal-return-20261230.md)
 retains zero second presentation times despite changed GPU samples and separate

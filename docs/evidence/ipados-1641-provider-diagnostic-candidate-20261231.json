@@ -1,0 +1,276 @@
+{
+  "controller_host_cases": [
+    30,
+    25
+  ],
+  "date": "2026-12-31",
+  "device_acceptance": false,
+  "full_suite_green": false,
+  "gates": {
+    "MacWSBootingGuide-diagnostics-publication": {
+      "audit": {
+        "exit": 0,
+        "seconds": 0.7305129169999418,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      "focused": {
+        "exit": 0,
+        "seconds": 7.8542306250001275,
+        "streams": {
+          "stderr": {
+            "bytes": 22518,
+            "sha256": "24cae7d11d825b66a7c9ec68f8e8b294ca7326268638d507036fb78c29c2c945"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "tests": 121
+      },
+      "full": {
+        "error_records": 0,
+        "exit": 1,
+        "known_failure_records": 43,
+        "same_failure_multiset_as_retained_baseline": true,
+        "seconds": 77.30128291700021,
+        "streams": {
+          "stderr": {
+            "bytes": 54398,
+            "sha256": "5ab97ae0d9a3598ce26b8229c351cb598eb8ae5bbedcf5d1b5ee0403766601d9"
+          },
+          "stdout": {
+            "bytes": 832,
+            "sha256": "807750a6a1901289aa8d7c4ae3148c314528969123671c3c3091f07837739fb4"
+          }
+        },
+        "tests": 1600
+      },
+      "protocol-final-build": {
+        "exit": 0,
+        "seconds": 0.1955143750001298,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "protocol-final-run": {
+        "exit": 0,
+        "seconds": 0.18125708300067345,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    },
+    "macPad": {
+      "audit": {
+        "exit": 0,
+        "seconds": 0.7233147500010091,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      "focused": {
+        "exit": 0,
+        "seconds": 8.1265268749994,
+        "streams": {
+          "stderr": {
+            "bytes": 22518,
+            "sha256": "eb6cc5eb37a642d10af5907df49f8d02713323de41befc4969ec7d1701ee2c35"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "tests": 121
+      },
+      "full": {
+        "error_records": 0,
+        "exit": 1,
+        "known_failure_records": 43,
+        "same_failure_multiset_as_retained_baseline": true,
+        "seconds": 77.33225391700034,
+        "streams": {
+          "stderr": {
+            "bytes": 51979,
+            "sha256": "a5065bfc706bde8f5b1c182a9902f40e09b9ba827c4aef79a91395d054d9914a"
+          },
+          "stdout": {
+            "bytes": 832,
+            "sha256": "807750a6a1901289aa8d7c4ae3148c314528969123671c3c3091f07837739fb4"
+          }
+        },
+        "tests": 1596
+      },
+      "protocol-final-build": {
+        "exit": 0,
+        "seconds": 0.1837509590004629,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "protocol-final-run": {
+        "exit": 0,
+        "seconds": 0.18434658300066076,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    }
+  },
+  "host_metadata_getter_calls": 0,
+  "host_metadata_resolver_calls": 0,
+  "independent_review_scope": "provider helper, metadata harness, callback integration and ownership; v3 checker implemented and tested by root",
+  "initial_validation_findings": [
+    "Initial simulator build refused the newly added device-only drawableID getter. Candidate now uses null acquisition ID for Simulator, without invoking that API. Both final architectures compile.",
+    "Initial negative test changed first ID above second and was correctly refused by inherited advancement guard. Test now changes the second callback ID and separately asserts that guard. No checker guard weakened.",
+    "Initial protocol build omitted explicit SDK and could not find assert.h. Explicit full-Xcode Mac SDK build/run succeeds; source unchanged.",
+    "Independent review removed resolver-capable metadata convenience lookup and makes duplicate selector entries explicit unknown."
+  ],
+  "installed": false,
+  "original_freeze_fixed": false,
+  "prepareMetal_source_bytes_unchanged_from_v2": true,
+  "products": {
+    "device": {
+      "UUIDs": [
+        [
+          "B9845094-B7DE-3856-ABB2-BDCF76BC4A76",
+          "arm64"
+        ]
+      ],
+      "architecture_output": "arm64",
+      "binary_bytes": 184808,
+      "binary_sha256": "76788962e98a53f6aafc7087854b1c7d0e0bb49f3cafa67c62dfe4a80b670a27",
+      "bundle_id": "dev.macws.presentationcompare.diagnostic3",
+      "version": "3"
+    },
+    "simulator": {
+      "UUIDs": [
+        [
+          "87F79A3A-BB39-38C1-84EC-40ED363F47B9",
+          "x86_64"
+        ],
+        [
+          "931647CA-875A-3F78-B10A-C2ECD917C792",
+          "arm64"
+        ]
+      ],
+      "architecture_output": "x86_64 arm64",
+      "binary_bytes": 283592,
+      "binary_sha256": "44d74a92d5f8c2c665e5aefc5d5f87dd59068480f1727f68cf734b915f402be5",
+      "bundle_id": "dev.macws.presentationcompare.diagnostic3",
+      "version": "3"
+    }
+  },
+  "provider_bindings_verified": false,
+  "provider_metadata_host_cases": 23,
+  "runtime_patch": false,
+  "schema": "macws.provider-diagnostic-candidate.v1",
+  "scope": "offline-standalone-v3-candidate-only",
+  "signed": false,
+  "source_pin_checked_before_compiler": true,
+  "sources": {
+    "misc/presentation_lifecycle_v3_preview/Info.plist": {
+      "bytes": 1368,
+      "sha256": "6d63db46b75215e2cf1e4ff7e16cbca6be41480d7977b7b56daa4dda9cb3361e"
+    },
+    "misc/presentation_lifecycle_v3_preview/MacWSPresentationCompare.xcodeproj/project.pbxproj": {
+      "bytes": 9212,
+      "sha256": "13eff3faa14150f0c51647133bcee2ff3e81066a240a070007a55107d7ca7228"
+    },
+    "misc/presentation_lifecycle_v3_preview/MacWSPresentationCompare.xcodeproj/xcshareddata/xcschemes/MacWSPresentationCompare.xcscheme": {
+      "bytes": 2323,
+      "sha256": "9d53f9c4870803e3aba332dc0fe4e753533f4c6347cc5ce61490098df158cb9a"
+    },
+    "misc/presentation_lifecycle_v3_preview/README.md": {
+      "bytes": 6604,
+      "sha256": "7d9715a890be92dbdf056bcbc3ff36e8c0e52e574fcb6828baa12e619449e69d"
+    },
+    "misc/presentation_lifecycle_v3_preview/check_report.py": {
+      "bytes": 11026,
+      "sha256": "1492bbc8c3598b64a093b60614ec42e68322a5fa749ae6c3b8ea2deb2c658c82"
+    },
+    "misc/presentation_lifecycle_v3_preview/controller_state_harness.m": {
+      "bytes": 35794,
+      "sha256": "6d4ba98190ed7f34af46ec53aba5d9a3c30f239b2f6e5a2adf8996cf24dc6335"
+    },
+    "misc/presentation_lifecycle_v3_preview/main.m": {
+      "bytes": 29127,
+      "sha256": "9eda2d0672b999ccdbe5931a529d1106cc24f580674a3a3eb944b4ad0749fd58"
+    },
+    "misc/presentation_lifecycle_v3_preview/provider_metadata.h": {
+      "bytes": 7793,
+      "sha256": "42d324ec9c904ed680973a4f9f2d9558925736ce2668c3d64f5550e34d73b4e5"
+    },
+    "misc/presentation_lifecycle_v3_preview/provider_metadata_harness.m": {
+      "bytes": 9433,
+      "sha256": "fab5b7310a7e416c891a48290373fed01eba53b22668e3f87f928a0fa78b938a"
+    },
+    "misc/presentation_lifecycle_v3_preview/run_controller_state.py": {
+      "bytes": 11677,
+      "sha256": "5cd7e7ddf2f19fa9b8d1561364152552f061497c27bca9a1a5fdc61589211b71"
+    },
+    "misc/test_presentation_controller_state_v3.py": {
+      "bytes": 7674,
+      "sha256": "1ef6545694442168951ff378b2616d6726f8535a90be1f1d080adc9010696be5"
+    },
+    "misc/test_presentation_lifecycle_v3_report.py": {
+      "bytes": 11841,
+      "sha256": "79a636488e3efdc2e1b07bf06ac676c65b60f83fe151f5b9ab532b30f98e1c02"
+    }
+  },
+  "timezone": "Europe/Zagreb",
+  "unsigned_IPA": {
+    "bytes": 42403,
+    "crc_checked": true,
+    "exact_entry_bytes_checked": true,
+    "executable_mode_checked": true,
+    "sha256": "40212f215ed8b8696b9f8031d6a95cd23eae3d8eafef6a7b5505b8952b31cf87",
+    "unsigned": true
+  },
+  "v3_device_run": false
+}

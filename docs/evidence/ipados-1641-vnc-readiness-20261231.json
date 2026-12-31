@@ -1,0 +1,159 @@
+{
+  "RFB_connections_opened": 0,
+  "date": "2026-12-31",
+  "device": {
+    "hw.machine": "iPad13,6",
+    "kern.osrelease": "22.4.0",
+    "kern.osversion": "20E252"
+  },
+  "device_mutations": 0,
+  "free_space": {
+    "/private/var": {
+      "available_bytes": 86361808896,
+      "readonly": false,
+      "total_bytes": 255927603200
+    },
+    "/private/var/mnt/rootfs": {
+      "available_bytes": 86361808896,
+      "readonly": false,
+      "total_bytes": 255927603200
+    }
+  },
+  "jailbreak_version": "3.0.10",
+  "matching_runtime_basenames": [],
+  "original_freeze_fixed": false,
+  "rootfs_directory_present": true,
+  "same_boot_identity_as_dec29": true,
+  "same_boot_within_capture": true,
+  "schema": "macws.vnc-readiness.v1",
+  "scope": "fresh-read-only-inventory-no-service-start",
+  "scoped_process_snapshot_complete": true,
+  "selected_binaries": [
+    {
+      "error": "FileNotFoundError",
+      "name": "OSXvnc_server"
+    },
+    {
+      "bytes": 205632,
+      "name": "stock_WindowServer",
+      "sha256": "c5855d1a3cf17bcb6638d7b1340cc1c1eb7681eb7b49fc2764084cec4599a5a7",
+      "slices": [
+        {
+          "UUID": "eaca179e-9cdf-3cb4-8a0c-ea3954178d3a",
+          "architecture": "x86_64",
+          "cpu_subtype": 3,
+          "filetype": 2
+        },
+        {
+          "UUID": "465422c7-3cfc-3e9f-9c04-813f3a265aa6",
+          "architecture": "arm64e",
+          "cpu_subtype": 2147483650,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "bytes": 85312,
+      "name": "selected_WindowServer",
+      "sha256": "b8386dbd24ceedb70fc82eab9c74a315e83d19131282522a3fc55ca2a69be416",
+      "slices": [
+        {
+          "UUID": "465422c7-3cfc-3e9f-9c04-813f3a265aa6",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 2
+        }
+      ]
+    },
+    {
+      "bytes": 68560,
+      "name": "selected_wrapper",
+      "sha256": "e7f1d9e9966826022372248a308c2e28126758a97057ada43551c1a206549d20",
+      "slices": [
+        {
+          "UUID": "bf207849-42b2-3a26-b431-a04b0f42818d",
+          "architecture": "arm64",
+          "cpu_subtype": 0,
+          "filetype": 2
+        }
+      ]
+    }
+  ],
+  "selected_start_files": [
+    {
+      "exists": false,
+      "path": "/var/jb/usr/macOS/bin/macos_gui.sh"
+    },
+    {
+      "exists": false,
+      "path": "/private/var/mnt/rootfs/usr/local/bin/macos_gui.sh"
+    },
+    {
+      "exists": false,
+      "path": "/var/jb/usr/libexec/macws-windowserver-preflight-20261007/com.macwsguide.windowserver.plist"
+    }
+  ],
+  "tcp_listener_state": "unknown: selected netstat tools unavailable",
+  "thermal_samples": [
+    "nominal",
+    "nominal"
+  ],
+  "transport_receipt": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.5602776659998199,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "vnc_readonly_inventory",
+    "pairing_requested": false,
+    "payload_sha256": "4d63c68595653004a97f10c6bc7574534478b74b831fea3d75a7e0ca66a1dc84",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 95563,
+    "stdout_sha256": "536e56101196ae6303a40544ff530e014147cfc89bba6fc441644cf710a473c9",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "trust_entry_lengths": [
+    100
+  ],
+  "unchanged_direct_binary_labels_since_dec29": [
+    "jbctl",
+    "libjailbreak",
+    "SpringBoard",
+    "MTLCompilerService",
+    "selected_WindowServer",
+    "selected_arm64_hook",
+    "selected_arm64e_hook",
+    "selected_wrapper",
+    "macOS_dyld"
+  ],
+  "upstream_source_reference": {
+    "build_executed": false,
+    "commit": "df60d781812b2f36f21fc4037bad66638df3a7c1",
+    "license": "GPL-3.0-or-later per source README",
+    "server_compatibility_verified": false,
+    "source_fetched": true,
+    "submodule_fetched": false,
+    "url": "https://github.com/stweil/OSXvnc"
+  },
+  "versions": {
+    "iPadOS": {
+      "ProductBuildVersion": "20E252",
+      "ProductName": "iPhone OS",
+      "ProductVersion": "16.4.1"
+    },
+    "macOS_rootfs": {
+      "ProductBuildVersion": "22F66",
+      "ProductName": "macOS",
+      "ProductVersion": "13.4"
+    }
+  },
+  "vnc_desktop_accepted": false,
+  "workloads_started": 0
+}

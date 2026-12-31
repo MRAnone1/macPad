@@ -1,5 +1,22 @@
 # iPadOS 16.4.1: next single stopped control
 
+**31 December VNC-first milestone.** A [fresh USB inventory](evidence/ipados-1641-vnc-readiness-20261231.md)
+finds no matching WindowServer/VNC process and no VNC server at the selected
+standard path. Installed production GUI helper paths are absent; listener state
+is unknown because selected tools are unavailable. No service is launched.
+The upstream VNC source is pinned in an isolated reference checkout, without
+executing its dependency/build scripts. Next: source/runtime compatibility and
+a bounded owned start/stop path before a first RFB/framebuffer witness.
+
+**31 December provider-observation candidate.** The [separate v3 app](evidence/ipados-1641-provider-diagnostic-candidate-20261231.md)
+builds/analyzes for iOS and compiles for Simulator, with 121 focused tests per
+repository. Actual callback getter order, scalar identity comparison and
+metadata-only lookup are host-tested; provider identity on the iPad is still
+unknown. An unsigned package is prepared, with no installation or device run.
+Both full suites retain exactly the same 43 historical Metal failures and no
+errors. No timestamp guard or native runtime is changed. This candidate is not
+a prerequisite for preparing the user's VNC milestone.
+
 **30 December both v2 Metal return triggers.** [Manual and immediate reports](evidence/ipados-1641-v2-metal-return-20261230.md)
 each complete both GPU commands with exact frame-specific samples, but frame 2
 has a zero presentation timestamp and the strict record fails. The user reports
