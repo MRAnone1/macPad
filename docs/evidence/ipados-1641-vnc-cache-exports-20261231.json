@@ -1,0 +1,1455 @@
+{
+  "ABI_compatibility_verified": false,
+  "budget": {
+    "max_read_calls": 256,
+    "max_requested_file_bytes": 8388608,
+    "read_calls": 59,
+    "read_deadline_seconds": 8,
+    "requested_file_bytes": 1232383,
+    "returned_file_bytes": 1232383
+  },
+  "cache_headers": [
+    {
+      "UUID": "7d9faa84-5c6b-3ef4-9379-faba64346673",
+      "header_sha256": "6724ed4bf7067567f15ce101d042d61d3d8bb2e663f0b14837718edf877bb5d6",
+      "name": "dyld_shared_cache_arm64e"
+    },
+    {
+      "UUID": "61cacec9-9ebc-369e-a153-fd2d158ed354",
+      "header_sha256": "ab736013d22b0c7eb7126f3203e75df7dee1f00b26dd16305be3096d4d490aef",
+      "name": "dyld_shared_cache_arm64e.01"
+    }
+  ],
+  "candidate_sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e",
+  "capture_complete": true,
+  "constant_class_observations": [
+    {
+      "UUID": "203e4401-8c2e-3157-a24b-92f52551d43e",
+      "dependency_path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "name": "_OBJC_CLASS_$_NSConstantArray",
+      "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "state": "available_static_export",
+      "terminal": {
+        "address": 1526444456,
+        "flags": 0,
+        "kind": "regular",
+        "weak_definition": false
+      },
+      "weak_reference": false
+    },
+    {
+      "UUID": "203e4401-8c2e-3157-a24b-92f52551d43e",
+      "dependency_path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "name": "_OBJC_CLASS_$_NSConstantDictionary",
+      "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+      "state": "available_static_export",
+      "terminal": {
+        "address": 1526444696,
+        "flags": 0,
+        "kind": "regular",
+        "weak_definition": false
+      },
+      "weak_reference": false
+    },
+    {
+      "UUID": "d5337cc6-a075-3ca0-b5bf-b49da8878337",
+      "dependency_path": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "name": "_OBJC_CLASS_$_NSConstantIntegerNumber",
+      "path": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+      "state": "available_static_export",
+      "terminal": {
+        "address": 1510119304,
+        "flags": 0,
+        "kind": "regular",
+        "weak_definition": false
+      },
+      "weak_reference": false
+    }
+  ],
+  "date": "2026-12-31",
+  "device_mutations": 0,
+  "errors": [],
+  "identity": {
+    "hw.machine": "iPad13,6",
+    "kern.osversion": "20E252",
+    "kern.uuid": "D6B9E234-64F1-30EA-AE62-ED8F2DC6EFDB"
+  },
+  "images": [
+    {
+      "UUID": "bae979fb-4976-3456-ab6c-206e642a1f3c",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/CommonPanels.framework/Versions/A/CommonPanels",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 2,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Help.framework/Versions/A/Help",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 3,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 4,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/ImageCapture.framework/Versions/A/ImageCapture",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 5,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/OpenScripting.framework/Versions/A/OpenScripting",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 6,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Ink.framework/Versions/A/Ink",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 7,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/Print.framework/Versions/A/Print",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 8,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SecurityHI.framework/Versions/A/SecurityHI",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 9,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SpeechRecognition.framework/Versions/A/SpeechRecognition",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 10,
+          "path": "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 11,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 48,
+      "export_sha256": "b61bb2f50641404e7229a48ca2c8731c5b940a73f961b6223e0862c2acca8ba3",
+      "header_bytes": 2048,
+      "header_sha256": "51b3936512391bdbcb7b6fb175bbaa6a012e46761b25c75240aef1de48357be5",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Carbon"
+    },
+    {
+      "UUID": "e773765a-1a50-3907-b785-05c282a0ee2b",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 2,
+          "path": "/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 3,
+          "path": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 48,
+      "export_sha256": "d8934dde85e44828e4c52924b4ca1d68e4f2b6a13761d30ca70cf78e525ce128",
+      "header_bytes": 984,
+      "header_sha256": "e9a6a0552c31c2503b7ec72819982219670939f8868522dd410291360b2ddaf4",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/Cocoa.framework/Versions/A/Cocoa"
+    },
+    {
+      "UUID": "5299a9d2-e26e-3368-ad3a-a0a1eccc0310",
+      "dependencies": [
+        {
+          "command": 2147483672,
+          "ordinal": 1,
+          "path": "/usr/lib/liboah.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 2,
+          "path": "/usr/lib/libDiagnosticMessagesClient.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 3,
+          "path": "/usr/lib/libenergytrace.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/usr/lib/libbsm.0.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 6,
+          "path": "/usr/lib/libz.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 7,
+          "path": "/usr/lib/system/libkxld.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 8,
+          "path": "/usr/lib/libc++.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 9,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 10,
+          "path": "/System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 11,
+          "path": "/usr/lib/libobjc.A.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 58736,
+      "export_sha256": "7e25785fccec412a5add7a6fe90c39aa1d0e44eb648dfa4ed86059d7286bdc24",
+      "header_bytes": 4224,
+      "header_sha256": "041b80a7998d3a168568d5232e6781a36a1cc8b6bcb219d52956b3b0e4099955",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit"
+    },
+    {
+      "UUID": "b37b4068-1e62-30d0-af3e-dd1a3c1ac2cb",
+      "dependencies": [
+        {
+          "command": 12,
+          "ordinal": 1,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 2,
+          "path": "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 3,
+          "path": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 6,
+          "path": "/System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics",
+          "reexport": false
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 7,
+          "path": "/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGLU.dylib",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 8,
+          "path": "/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGFXShared.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 9,
+          "path": "/usr/lib/libbsm.0.dylib",
+          "reexport": false
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 10,
+          "path": "/System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/libGL.dylib",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 11,
+          "path": "/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 12,
+          "path": "/usr/lib/libc++.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 13,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 1832,
+      "export_sha256": "494633bd7ead9303954b099f5af5656ac81b6e7c50337910880593a5288adc89",
+      "header_bytes": 3032,
+      "header_sha256": "3036ab5cf59aca3903c253cc65e8c09f239673a5ffc346a556e3d55aee0147a7",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL"
+    },
+    {
+      "UUID": "80f58a75-b306-353b-bf77-1382a792d3e7",
+      "dependencies": [
+        {
+          "command": 12,
+          "ordinal": 1,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 1224,
+      "export_sha256": "3a99f0e5741a6ab2bde210e29dab6808f1a9b7c88cb9c6884ff896026eebc708",
+      "header_bytes": 1480,
+      "header_sha256": "41e86f1bdf76a471ff1623791d1844f279dfc32a3d9a950cd4c9e6a997a88e0f",
+      "lookup": "captured",
+      "path": "/usr/lib/libz.1.dylib"
+    },
+    {
+      "UUID": "d5337cc6-a075-3ca0-b5bf-b49da8878337",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/usr/lib/libobjc.A.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 2,
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "reexport": true
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 3,
+          "path": "/System/Library/PrivateFrameworks/CoreAutoLayout.framework/Versions/A/CoreAutoLayout",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/usr/lib/libz.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 6,
+          "path": "/usr/lib/libfakelink.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 7,
+          "path": "/usr/lib/libcompression.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 8,
+          "path": "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 9,
+          "path": "/System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 10,
+          "path": "/usr/lib/libarchive.2.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 11,
+          "path": "/usr/lib/libDiagnosticMessagesClient.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 12,
+          "path": "/usr/lib/libicucore.A.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 13,
+          "path": "/usr/lib/libxml2.2.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 14,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 15,
+          "path": "/usr/lib/liblangid.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 16,
+          "path": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 17,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 18,
+          "path": "/System/Library/Frameworks/Combine.framework/Versions/A/Combine",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 19,
+          "path": "/System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 20,
+          "path": "/usr/lib/swift/libswiftCore.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 21,
+          "path": "/usr/lib/swift/libswiftCoreFoundation.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 22,
+          "path": "/usr/lib/swift/libswiftDarwin.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 23,
+          "path": "/usr/lib/swift/libswiftDispatch.dylib",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 24,
+          "path": "/usr/lib/swift/libswiftIOKit.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 25,
+          "path": "/usr/lib/swift/libswiftObjectiveC.dylib",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 26,
+          "path": "/usr/lib/swift/libswiftXPC.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 27,
+          "path": "/usr/lib/swift/libswift_Concurrency.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 28,
+          "path": "/usr/lib/swift/libswift_StringProcessing.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 29,
+          "path": "/usr/lib/swift/libswiftos.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 376000,
+      "export_sha256": "c3572fa2b1a9ecf1a06eb8880d3e605149195e7fb4bc4df57959cf3f17d23b5f",
+      "header_bytes": 8224,
+      "header_sha256": "33bbf6a7d912c163a511d7b907a60cd4b7949b1f1964472ee19e3911c5c5ff84",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation"
+    },
+    {
+      "UUID": "5beafa2b-3af4-3ed2-b054-1f58a7c851ef",
+      "dependencies": [
+        {
+          "command": 12,
+          "ordinal": 1,
+          "path": "/usr/lib/libc++abi.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 2,
+          "path": "/usr/lib/liboah.dylib",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 3,
+          "path": "/usr/local/lib/libobjc-env.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/usr/lib/libc++.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 9112,
+      "export_sha256": "78a7ee532bdf4c5a604f0262215efb466e2d808be38ca58130ad2806313de940",
+      "header_bytes": 4384,
+      "header_sha256": "29412f799ab2564e93331a4ad6f23114a1f566317603fd6f51a3062edc79770e",
+      "lookup": "captured",
+      "path": "/usr/lib/libobjc.A.dylib"
+    },
+    {
+      "UUID": "54e8fbe1-df0d-33a2-b8fa-356565c12929",
+      "dependencies": [
+        {
+          "command": 12,
+          "ordinal": 1,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 2,
+          "path": "/usr/lib/libc++abi.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 68688,
+      "export_sha256": "093d92be58990fe97ac16168c1543cb33f2a4fe40a6058a8264a41e9c3d0d4f6",
+      "header_bytes": 2712,
+      "header_sha256": "f51dd1ef16f5a47eb09312877b89428cff2a0c0cc180ce010adbd6bb95c44313",
+      "lookup": "captured",
+      "path": "/usr/lib/libc++.1.dylib"
+    },
+    {
+      "UUID": "4bebcd61-9e62-39be-bfd2-c7d0689a826d",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/usr/lib/system/libcache.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 2,
+          "path": "/usr/lib/system/libcommonCrypto.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 3,
+          "path": "/usr/lib/system/libcompiler_rt.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 4,
+          "path": "/usr/lib/system/libcopyfile.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 5,
+          "path": "/usr/lib/system/libcorecrypto.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 6,
+          "path": "/usr/lib/system/libdispatch.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 7,
+          "path": "/usr/lib/system/libdyld.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 8,
+          "path": "/usr/lib/system/libkeymgr.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 9,
+          "path": "/usr/lib/system/libmacho.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 10,
+          "path": "/usr/lib/system/libquarantine.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 11,
+          "path": "/usr/lib/system/libremovefile.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 12,
+          "path": "/usr/lib/system/libsystem_asl.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 13,
+          "path": "/usr/lib/system/libsystem_blocks.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 14,
+          "path": "/usr/lib/system/libsystem_c.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 15,
+          "path": "/usr/lib/system/libsystem_collections.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 16,
+          "path": "/usr/lib/system/libsystem_configuration.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 17,
+          "path": "/usr/lib/system/libsystem_containermanager.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 18,
+          "path": "/usr/lib/system/libsystem_coreservices.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 19,
+          "path": "/usr/lib/system/libsystem_darwin.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 20,
+          "path": "/usr/lib/system/libsystem_dnssd.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 21,
+          "path": "/usr/lib/system/libsystem_featureflags.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 22,
+          "path": "/usr/lib/system/libsystem_info.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 23,
+          "path": "/usr/lib/system/libsystem_m.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 24,
+          "path": "/usr/lib/system/libsystem_malloc.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 25,
+          "path": "/usr/lib/system/libsystem_networkextension.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 26,
+          "path": "/usr/lib/system/libsystem_notify.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 27,
+          "path": "/usr/lib/system/libsystem_sandbox.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 28,
+          "path": "/usr/lib/system/libsystem_secinit.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 29,
+          "path": "/usr/lib/system/libsystem_kernel.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 30,
+          "path": "/usr/lib/system/libsystem_platform.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 31,
+          "path": "/usr/lib/system/libsystem_pthread.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 32,
+          "path": "/usr/lib/system/libsystem_symptoms.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 33,
+          "path": "/usr/lib/system/libsystem_trace.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 34,
+          "path": "/usr/lib/system/libunwind.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 35,
+          "path": "/usr/lib/system/libxpc.dylib",
+          "reexport": true
+        }
+      ],
+      "export_bytes": 120,
+      "export_sha256": "cc2d097e1893005a983dda803275661cde2870fe9873daf631556b43cc860c30",
+      "header_bytes": 3928,
+      "header_sha256": "7f523404a2873afcde524ded00ab0d85068d2a6247f99c0969d3b361288676b5",
+      "lookup": "captured",
+      "path": "/usr/lib/libSystem.B.dylib"
+    },
+    {
+      "UUID": "041c7d21-21cc-3eea-ae53-d39f5ca6a24e",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/UIFoundation",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 2,
+          "path": "/System/Library/PrivateFrameworks/CollectionViewCore.framework/Versions/A/CollectionViewCore",
+          "reexport": true
+        },
+        {
+          "command": 2147483683,
+          "ordinal": 3,
+          "path": "/System/Library/PrivateFrameworks/RemoteViewServices.framework/Versions/A/RemoteViewServices",
+          "reexport": false
+        },
+        {
+          "command": 2147483683,
+          "ordinal": 4,
+          "path": "/System/Library/PrivateFrameworks/XCTTargetBootstrap.framework/Versions/A/XCTTargetBootstrap",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/System/Library/PrivateFrameworks/InternationalSupport.framework/Versions/A/InternationalSupport",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 6,
+          "path": "/System/Library/PrivateFrameworks/UserActivity.framework/Versions/A/UserActivity",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 7,
+          "path": "/System/Library/PrivateFrameworks/WindowManagement.framework/Versions/A/WindowManagement",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 8,
+          "path": "/System/Library/Frameworks/SystemConfiguration.framework/Versions/A/SystemConfiguration",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 9,
+          "path": "/usr/lib/libspindump.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 10,
+          "path": "/System/Library/Frameworks/UniformTypeIdentifiers.framework/Versions/A/UniformTypeIdentifiers",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 11,
+          "path": "/usr/lib/libapp_launch_measurement.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 12,
+          "path": "/System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 13,
+          "path": "/System/Library/PrivateFrameworks/CoreAutoLayout.framework/Versions/A/CoreAutoLayout",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 14,
+          "path": "/System/Library/Frameworks/CoreData.framework/Versions/A/CoreData",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 15,
+          "path": "/System/Library/Frameworks/Metal.framework/Versions/A/Metal",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 16,
+          "path": "/usr/lib/liblangid.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 17,
+          "path": "/System/Library/PrivateFrameworks/CoreSVG.framework/Versions/A/CoreSVG",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 18,
+          "path": "/System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/SkyLight",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 19,
+          "path": "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 20,
+          "path": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 21,
+          "path": "/System/Library/PrivateFrameworks/IconServices.framework/Versions/A/IconServices",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 22,
+          "path": "/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 23,
+          "path": "/usr/lib/libDiagnosticMessagesClient.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 24,
+          "path": "/usr/lib/libz.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 25,
+          "path": "/System/Library/Frameworks/ApplicationServices.framework/Versions/A/ApplicationServices",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 26,
+          "path": "/System/Library/PrivateFrameworks/DFRFoundation.framework/Versions/A/DFRFoundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 27,
+          "path": "/usr/lib/libicucore.A.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 28,
+          "path": "/System/Library/Frameworks/AudioToolbox.framework/Versions/A/AudioToolbox",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 29,
+          "path": "/System/Library/PrivateFrameworks/DataDetectorsCore.framework/Versions/A/DataDetectorsCore",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 30,
+          "path": "/System/Library/PrivateFrameworks/TextInput.framework/Versions/A/TextInput",
+          "reexport": false
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 31,
+          "path": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 32,
+          "path": "/usr/lib/libMobileGestalt.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 33,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/HIToolbox.framework/Versions/A/HIToolbox",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 34,
+          "path": "/System/Library/Frameworks/QuartzCore.framework/Versions/A/QuartzCore",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 35,
+          "path": "/System/Library/Frameworks/Security.framework/Versions/A/Security",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 36,
+          "path": "/System/Library/Frameworks/Carbon.framework/Versions/A/Frameworks/SpeechRecognition.framework/Versions/A/SpeechRecognition",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 37,
+          "path": "/System/Library/PrivateFrameworks/CoreUI.framework/Versions/A/CoreUI",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 38,
+          "path": "/System/Library/Frameworks/CoreAudio.framework/Versions/A/CoreAudio",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 39,
+          "path": "/System/Library/Frameworks/DiskArbitration.framework/Versions/A/DiskArbitration",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 40,
+          "path": "/System/Library/PrivateFrameworks/MultitouchSupport.framework/Versions/A/MultitouchSupport",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 41,
+          "path": "/usr/lib/libenergytrace.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 42,
+          "path": "/System/Library/Frameworks/IOKit.framework/Versions/A/IOKit",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 43,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 44,
+          "path": "/System/Library/PrivateFrameworks/PerformanceAnalysis.framework/Versions/A/PerformanceAnalysis",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 45,
+          "path": "/System/Library/Frameworks/OpenGL.framework/Versions/A/OpenGL",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 46,
+          "path": "/usr/lib/libxml2.2.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 47,
+          "path": "/System/Library/PrivateFrameworks/MobileKeyBag.framework/Versions/A/MobileKeyBag",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 48,
+          "path": "/usr/lib/libobjc.A.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 49,
+          "path": "/usr/lib/libc++.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 50,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 51,
+          "path": "/System/Library/Frameworks/ColorSync.framework/Versions/A/ColorSync",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 52,
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 53,
+          "path": "/System/Library/Frameworks/CoreImage.framework/Versions/A/CoreImage",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 54,
+          "path": "/System/Library/Frameworks/CoreText.framework/Versions/A/CoreText",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 55,
+          "path": "/System/Library/Frameworks/ImageIO.framework/Versions/A/ImageIO",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 56,
+          "path": "/System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 106768,
+      "export_sha256": "9448b39eebdc7312270edad69fe909ce7c8f2c7498846838a4ff516507f5c425",
+      "header_bytes": 10448,
+      "header_sha256": "35650943527d5420f43e87949ff636f1e51ec391b1e3750b2d6f3ad53162f277",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/AppKit.framework/Versions/C/AppKit"
+    },
+    {
+      "UUID": "203e4401-8c2e-3157-a24b-92f52551d43e",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/usr/lib/libobjc.A.dylib",
+          "reexport": true
+        },
+        {
+          "command": 2147483683,
+          "ordinal": 2,
+          "path": "/System/Library/PrivateFrameworks/CoreServicesInternal.framework/Versions/A/CoreServicesInternal",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 3,
+          "path": "/usr/lib/liboah.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/usr/lib/libfakelink.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/usr/lib/libicucore.A.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 6,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 7,
+          "path": "/System/Library/PrivateFrameworks/SoftLinking.framework/Versions/A/SoftLinking",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 78536,
+      "export_sha256": "c8dafeaca514d4dc3ac07d6d7f76b98e14b92016d7f4376d21c20ba924534fee",
+      "header_bytes": 5880,
+      "header_sha256": "8482e4fac7d2c078c920a58cc1402106d81babf7ecc984c5d0c297031abb5877",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation"
+    },
+    {
+      "UUID": "fdc3c9f5-51db-3ac8-81da-cc9e19958b29",
+      "dependencies": [
+        {
+          "command": 2147483683,
+          "ordinal": 1,
+          "path": "/System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/SkyLight",
+          "reexport": false
+        },
+        {
+          "command": 2147483672,
+          "ordinal": 2,
+          "path": "/System/Library/PrivateFrameworks/CoreAnalytics.framework/Versions/A/CoreAnalytics",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 3,
+          "path": "/System/Library/PrivateFrameworks/FontServices.framework/libFontParser.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 4,
+          "path": "/System/Library/Frameworks/Accelerate.framework/Versions/A/Accelerate",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 5,
+          "path": "/System/Library/Frameworks/IOSurface.framework/Versions/A/IOSurface",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 6,
+          "path": "/usr/lib/libxml2.2.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 7,
+          "path": "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 8,
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 9,
+          "path": "/usr/lib/libz.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 10,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 11,
+          "path": "/System/Library/Frameworks/Foundation.framework/Versions/C/Foundation",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 12,
+          "path": "/usr/lib/libobjc.A.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 13,
+          "path": "/usr/lib/libc++.1.dylib",
+          "reexport": false
+        },
+        {
+          "command": 12,
+          "ordinal": 14,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 120808,
+      "export_sha256": "d103855b837a31047c11d09dd64c21806faf363a2792dd8449e5b8028b16452f",
+      "header_bytes": 5672,
+      "header_sha256": "8df32e429a5b3180ca404f3296839f619c85870152afab598e2bb0c87f7692fe",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/CoreGraphics.framework/Versions/A/CoreGraphics"
+    },
+    {
+      "UUID": "c10a5c6a-b4a3-3457-89a6-081585d72c7e",
+      "dependencies": [
+        {
+          "command": 2147483679,
+          "ordinal": 1,
+          "path": "/System/Library/Frameworks/CFNetwork.framework/Versions/A/CFNetwork",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 2,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/FSEvents",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 3,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/CarbonCore.framework/Versions/A/CarbonCore",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 4,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Metadata",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 5,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/OSServices.framework/Versions/A/OSServices",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 6,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SearchKit.framework/Versions/A/SearchKit",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 7,
+          "path": "/System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 8,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/AE.framework/Versions/A/AE",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 9,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/LaunchServices.framework/Versions/A/LaunchServices",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 10,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/DictionaryServices.framework/Versions/A/DictionaryServices",
+          "reexport": true
+        },
+        {
+          "command": 2147483679,
+          "ordinal": 11,
+          "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/SharedFileList.framework/Versions/A/SharedFileList",
+          "reexport": true
+        },
+        {
+          "command": 12,
+          "ordinal": 12,
+          "path": "/usr/lib/libSystem.B.dylib",
+          "reexport": false
+        }
+      ],
+      "export_bytes": 376,
+      "export_sha256": "93ea8ff0ba69dacf327fd13e3166d68fb432cca3f04f9943c87bb310b98c320c",
+      "header_bytes": 2248,
+      "header_sha256": "63b635e66d314eeda3f9d8a4bc02362361a091a67af6cd6e6aeabe607d4a0133",
+      "lookup": "captured",
+      "path": "/System/Library/Frameworks/CoreServices.framework/Versions/A/CoreServices"
+    }
+  ],
+  "launch_allowed": false,
+  "original_freeze_fixed": false,
+  "runtime_symbol_binding_verified": false,
+  "same_boot_during_capture": true,
+  "schema": "macws.vnc-cache-export-evidence.v1",
+  "scope": "filesystem-load-commands-and-export-trie-bytes-only",
+  "server_executed": false,
+  "static_import_counts": {
+    "available_static_export": 106,
+    "unknown": 147
+  },
+  "transport": {
+    "automatic_retry": false,
+    "device_acceptance": false,
+    "elapsed_seconds": 0.4279603750037495,
+    "exit": 0,
+    "host_key_check": "strict existing known host",
+    "mutating_device_commands_requested": 0,
+    "operation": "vnc_cache_export_metadata",
+    "pairing_requested": false,
+    "payload_sha256": "cc366d1555746b36ebadb601e855d43212f024ed0a67b614f36954f5171aa18d",
+    "raw_preserved_before_decode": true,
+    "read_only_query_commands_requested": null,
+    "relay_closed": true,
+    "relay_errors": [],
+    "stderr_bytes": 0,
+    "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stdout_bytes": 1200964,
+    "stdout_sha256": "a3cb445840ba516b054958b83b054f039d668f668c4dacfe5a285a43faf8d146",
+    "timed_out": false,
+    "transport": "USB-usbmux-local-relay"
+  },
+  "uncopied_reexports_are_unknown_not_missing": true
+}

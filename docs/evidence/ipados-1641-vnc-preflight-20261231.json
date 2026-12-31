@@ -1,0 +1,397 @@
+{
+  "backing_scale_layout_established": false,
+  "bounded_preflight_exit": 2,
+  "candidate": {
+    "UUID": "B5914EC6-6459-3AA0-9F8E-EC4A28214176",
+    "image_base": "0x100000000",
+    "sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e"
+  },
+  "constructor_instruction_ranges": {
+    "backing_scale_assignment": "0xb940-0xb94c",
+    "framebuffer_hook": "0xba18-0xba30",
+    "image_header_selection": "0xb8dc-0xb92c",
+    "program_name_check": "0xb7a8-0xb7bc",
+    "rectangle_hook": "0xba34-0xba4c",
+    "refresh_hook": "0xb99c-0xb9b4",
+    "rfbScreen_assignment": "0xb930-0xb93c",
+    "send_update_hook": "0xba50-0xba68"
+  },
+  "copied_disassembly": {
+    "bytes": 7452,
+    "file": "ipados-1641-vnc-preflight-20261231/initializer-excerpt.txt",
+    "sha256": "9fc597d36285e75edfa1961d2f006451f6be0f703ee2bed80de2649cc413bf1c"
+  },
+  "date": "2026-12-31",
+  "device_acceptance": false,
+  "native_runtime_changed": false,
+  "offset_comparison": {
+    "refreshCallback": {
+      "candidate_symbol_offset": "0x9198",
+      "installed_hook_fixed_offset": "0xd114",
+      "matches": false
+    },
+    "rfbGetFramebuffer": {
+      "candidate_symbol_offset": "0x9a24",
+      "installed_hook_fixed_offset": "0xd9d4",
+      "matches": false
+    },
+    "rfbGetFramebufferUpdateInRect": {
+      "candidate_symbol_offset": "0x9c68",
+      "installed_hook_fixed_offset": "0xdc28",
+      "matches": false
+    },
+    "rfbScreen": {
+      "candidate_symbol_offset": "0x69448",
+      "installed_hook_fixed_offset": "0x79bf8",
+      "matches": false
+    },
+    "rfbSendFramebufferUpdate": {
+      "candidate_symbol_offset": "0x10dd4",
+      "installed_hook_fixed_offset": "0x14e38",
+      "matches": false
+    }
+  },
+  "old_execution_controllers_reused": false,
+  "original_freeze_fixed": false,
+  "preflight": {
+    "actual_runtime_import_binding_verified": false,
+    "actual_wrapper_behavior_review_complete": false,
+    "backing_scale_layout_established": false,
+    "candidate_UUID": "b5914ec6-6459-3aa0-9f8e-ec4a28214176",
+    "candidate_sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e",
+    "copied_constructor_witness_offset": 45540,
+    "device_acceptance": false,
+    "device_mutations": 0,
+    "launch_allowed": false,
+    "offset_comparisons": [
+      {
+        "candidate_offset": 37272,
+        "hook_expected_offset": 53524,
+        "matches": false,
+        "symbol": "_refreshCallback"
+      },
+      {
+        "candidate_offset": 39460,
+        "hook_expected_offset": 55764,
+        "matches": false,
+        "symbol": "_rfbGetFramebuffer"
+      },
+      {
+        "candidate_offset": 40040,
+        "hook_expected_offset": 56360,
+        "matches": false,
+        "symbol": "_rfbGetFramebufferUpdateInRect"
+      },
+      {
+        "candidate_offset": 69076,
+        "hook_expected_offset": 85560,
+        "matches": false,
+        "symbol": "_rfbSendFramebufferUpdate"
+      },
+      {
+        "candidate_offset": 431176,
+        "hook_expected_offset": 498680,
+        "matches": false,
+        "symbol": "_rfbScreen"
+      }
+    ],
+    "original_freeze_fixed": false,
+    "reason": "adapter_layout_incompatible_or_unreviewed",
+    "runtime_compatibility_verified": false,
+    "schema": "macws.vnc-launch-preflight.v1",
+    "scope": "read-only-static-refusal-gate",
+    "selected_hook_UUID": "2552c7f2-0946-3525-9771-d6d48b44c0e9",
+    "selected_hook_sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b",
+    "server_executed": false
+  },
+  "runtime_failure_reproduced": false,
+  "schema": "macws.vnc-last-pass-evidence.v1",
+  "scope": "static-exact-binary-preflight-and-read-only-file-witnesses",
+  "selected_hook": {
+    "UUID": "2552C7F2-0946-3525-9771-D6D48B44C0E9",
+    "bytes": 1422432,
+    "constructor_section": {
+      "bytes": 88,
+      "file_offset": 755840,
+      "flags": 22,
+      "offsets": [
+        "0xb1e4",
+        "0x10600",
+        "0x10bc0",
+        "0x1101c",
+        "0x13bb4",
+        "0x1469c",
+        "0x14ccc",
+        "0x3c8b8",
+        "0x5eaf8",
+        "0x5f38c",
+        "0x5fd70",
+        "0x62664",
+        "0x64690",
+        "0x69964",
+        "0x6e518",
+        "0x6e810",
+        "0x70420",
+        "0x70bb0",
+        "0x73754",
+        "0x7b7e4",
+        "0xadf64",
+        "0xb0f84"
+      ],
+      "section": "__init_offsets",
+      "segment": "__TEXT"
+    },
+    "initializer_offset": "0xb1e4",
+    "initializer_symbol": "_InitStuff",
+    "matches_copied_device_inventory": true,
+    "sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b"
+  },
+  "server_executed": false,
+  "signature_or_debug_admission_changed": false,
+  "sources": {
+    "misc/test_vnc_candidate_inspection.py": {
+      "bytes": 8851,
+      "sha256": "12ea7297a8041cab56afbaa7f1328fbeb43431390535672d8383e80288b89336"
+    },
+    "misc/test_vnc_export_trie.py": {
+      "bytes": 6779,
+      "sha256": "c6b17f2b0b14d90ba0098bc0304f11e848e9f6c4e0aad473c040bf00f1815fbf"
+    },
+    "misc/test_vnc_launch_preflight.py": {
+      "bytes": 3152,
+      "sha256": "ff2b8f65efc5ba9f8a62e046974468ff48403f77cabb52ca0f4baec7eebca344"
+    },
+    "misc/vnc_candidate_inspection.py": {
+      "bytes": 13692,
+      "sha256": "1b979ef1162f2b6c7086054b0c9c44713f3df9f1f30ce64451e24bd992fd6777"
+    },
+    "misc/vnc_export_trie.py": {
+      "bytes": 6530,
+      "sha256": "971f46e2b1f90f5ae2077bc7b722bf19869c039c9429ec26183f7d51428fdb9b"
+    },
+    "misc/vnc_launch_preflight.py": {
+      "bytes": 3516,
+      "sha256": "e5eac58d90a05e8d82f56e3a3e3d95913dc0ac5626d24b53812c762676fa362e"
+    }
+  },
+  "startup_source_review": {
+    "commit": "df60d781812b2f36f21fc4037bad66638df3a7c1",
+    "exact_source_locations": [
+      "OSXvnc-server/main.c:850-895",
+      "OSXvnc-server/main.c:1117-1180"
+    ],
+    "help_calls_dynamic_bundle_startup_and_display_queries": true,
+    "help_graphics_free": false,
+    "implicit_port_scan_can_bind_all_interfaces": true,
+    "recognized_version_option_established": false,
+    "repository": "https://github.com/stweil/OSXvnc"
+  },
+  "timezone": "Europe/Zagreb",
+  "validation": {
+    "MacWSBootingGuide-diagnostics-publication": {
+      "audit": {
+        "exit": 0,
+        "seconds": 0.7212737909940188,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      "focused": {
+        "exit": 0,
+        "seconds": 9.635252374995616,
+        "streams": {
+          "stderr": {
+            "bytes": 26911,
+            "sha256": "4a5f67839c3dabee45951abf7c073c9d27ac8b49da2a47425251d1abb17011da"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "tests": 149
+      },
+      "full": {
+        "error_records": 0,
+        "exit": 1,
+        "failure_records": 43,
+        "same_failure_multiset_as_retained_baseline": true,
+        "seconds": 74.09971554100048,
+        "streams": {
+          "stderr": {
+            "bytes": 54426,
+            "sha256": "1beec42eaeb48786f6b5775068e8dff9697e90741f5ae620cd7057b3191f4322"
+          },
+          "stdout": {
+            "bytes": 832,
+            "sha256": "0011c82a9c2e1a8b8808ea83778584abb81e6d5a533aee724197fa48b09628ee"
+          }
+        },
+        "tests": 1628
+      },
+      "protocol-build": {
+        "exit": 0,
+        "seconds": 0.1395319169969298,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "protocol-run": {
+        "exit": 0,
+        "seconds": 0.19107433300086996,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    },
+    "macPad": {
+      "audit": {
+        "exit": 0,
+        "seconds": 0.7044123750019935,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      "focused": {
+        "exit": 0,
+        "seconds": 9.618479375007155,
+        "streams": {
+          "stderr": {
+            "bytes": 26911,
+            "sha256": "ac9493dcf04159ddd0c44f43c52fccdb752499b0a3fec8b93e45b5928514ffa2"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "tests": 149
+      },
+      "full": {
+        "error_records": 0,
+        "exit": 1,
+        "failure_records": 43,
+        "same_failure_multiset_as_retained_baseline": true,
+        "seconds": 74.1356945410007,
+        "streams": {
+          "stderr": {
+            "bytes": 52007,
+            "sha256": "afc34e7520882bbacce7a0114cac0aa2e6fcc86f91be9c48f84351ffc778eb83"
+          },
+          "stdout": {
+            "bytes": 832,
+            "sha256": "0011c82a9c2e1a8b8808ea83778584abb81e6d5a533aee724197fa48b09628ee"
+          }
+        },
+        "tests": 1624
+      },
+      "protocol-build": {
+        "exit": 0,
+        "seconds": 0.1452806250017602,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "protocol-run": {
+        "exit": 0,
+        "seconds": 0.18159108400141122,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    }
+  },
+  "wrapper_readback": {
+    "UUID_equal": true,
+    "file_backed_sections_equal": true,
+    "installed_bytes": 68560,
+    "installed_sha256": "e7f1d9e9966826022372248a308c2e28126758a97057ada43551c1a206549d20",
+    "load_command_comparison": {
+      "added_signature_extent": [
+        50880,
+        17680
+      ],
+      "file_backed_sections_compared": 6,
+      "header_added_one_16_byte_command": true,
+      "header_other_fields_equal": true,
+      "linkedit_size_changes": [
+        {
+          "after_filesize": 19408,
+          "after_vmsize": 32768,
+          "before_filesize": 1728,
+          "before_vmsize": 16384,
+          "segment": "__LINKEDIT"
+        }
+      ],
+      "load_commands_equal_except_added_signature_and_linkedit_sizes": true,
+      "signature_trust_verified": false,
+      "wrapper_behavior_executed": false
+    },
+    "load_dylib_commands_equal": true,
+    "retained_local_bytes": 50880,
+    "retained_local_sha256": "7bc6be61bbbb02d28b89bbcd25945ef40b0302eff13a12f6917d7558227bf890",
+    "transport": {
+      "automatic_retry": false,
+      "device_acceptance": false,
+      "elapsed_seconds": 0.3079856250042212,
+      "exit": 0,
+      "host_key_check": "strict existing known host",
+      "mutating_device_commands_requested": 0,
+      "operation": "vnc_wrapper_exact_readback",
+      "pairing_requested": false,
+      "payload_sha256": "8cecdce9f1150bead460cb9838ccae491194d8ee8b3356209aab9ec8fb8d8a76",
+      "raw_preserved_before_decode": true,
+      "read_only_query_commands_requested": null,
+      "relay_closed": true,
+      "relay_errors": [],
+      "stderr_bytes": 0,
+      "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout_bytes": 91618,
+      "stdout_sha256": "1c90703f767fb28bd8b92f424c3cfae042f741fa3091d9cd91242a20e070baf8",
+      "timed_out": false,
+      "transport": "USB-usbmux-local-relay"
+    }
+  }
+}

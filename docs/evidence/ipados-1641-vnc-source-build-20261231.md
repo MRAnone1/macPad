@@ -64,3 +64,7 @@ witnesses. The original freeze is still unresolved, and a usable VNC desktop
 is not yet accepted.
 
 [Machine-readable build and input fingerprints](ipados-1641-vnc-source-build-20261231.json)
+
+Later year-end review: the [exact adapter preflight](ipados-1641-vnc-preflight-20261231.md)
+refuses this successfully built candidate with the selected installed hook.
+The build result above is preserved; it is not a launch approval.

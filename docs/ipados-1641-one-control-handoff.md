@@ -1,5 +1,15 @@
 # iPadOS 16.4.1: next single stopped control
 
+**Year-end 31 December VNC refusal.** [Exact selected-hook disassembly and candidate symbols](evidence/ipados-1641-vnc-preflight-20261231.md)
+prove five fixed adapter offsets do not match this newly built server. The new
+read-only preflight refuses the pair before any execution; no runtime is patched.
+A copied 13-image Ventura export snapshot establishes partial static availability
+(106 imports, 147 unknown), not runtime compatibility. The installed/local wrapper
+program sections are now byte-bound, with signature/linkedit differences retained.
+149 focused methods pass per repo; full suites retain the same 43 known failures.
+Next year: verified adapter/capture profile, remaining imports and a separately
+owned ordinary start/stop path before a finite RFB/framebuffer witness.
+
 **Later 31 December VNC source build.** The [unmodified source candidate](evidence/ipados-1641-vnc-source-build-20261231.md)
 now builds arm64 with minimum macOS 13.4. Its exact executable UUID/hash and
 system-only dependency paths are recorded. No server is installed or executed.
