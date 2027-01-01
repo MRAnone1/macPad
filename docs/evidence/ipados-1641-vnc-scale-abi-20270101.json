@@ -1,0 +1,37 @@
+{
+  "artifact_sha256": {
+    "docs/evidence/ipados-1641-vnc-scale-abi-20270101/candidate-scale-disassembly.txt": "e1839bd1cc49cc81824a1021290c58acc03694012fe37fe7b86fc47d960495cc",
+    "misc/test_vnc_launch_preflight.py": "128ff7f87c739b2eb5a1944647356dcea41366d0b239ecaca8100705477c2595",
+    "misc/vnc_launch_preflight.py": "29a5a8314ce0eba63e66416b5b4d528297004367392aec4ad3446c660c219cc6"
+  },
+  "backing_scale_layout_established": false,
+  "candidate_UUID": "B5914EC6-6459-3AA0-9F8E-EC4A28214176",
+  "candidate_fallback_store_instruction_offset": 45216,
+  "candidate_framebuffer_load_instruction_offset": 39592,
+  "candidate_scale_offset": 432704,
+  "candidate_scale_storage_located": true,
+  "candidate_sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e",
+  "candidate_store_instruction_offset": 45176,
+  "date": "2027-01-01",
+  "device_acceptance": false,
+  "device_accessed": false,
+  "device_mutations": 0,
+  "hook_expected_scale_offset": 500200,
+  "known_address_mismatch_count": 6,
+  "launch_allowed": false,
+  "original_freeze_fixed": false,
+  "runtime_patch": false,
+  "schema": "macws.vnc-scale-abi.v1",
+  "scope": "offline-exact-binary-evidence",
+  "selected_hook_sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b",
+  "verification": {
+    "audit_passed": true,
+    "error_records": 0,
+    "failure_records": 43,
+    "focused_passed": true,
+    "focused_tests": 48,
+    "protocol_build_and_run_passed": true,
+    "same_failure_ids_as_previous": true,
+    "tests": 1644
+  }
+}

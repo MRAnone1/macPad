@@ -1,0 +1,62 @@
+{
+  "actual_runtime_import_binding_verified": false,
+  "actual_wrapper_behavior_review_complete": false,
+  "backing_scale_comparison": {
+    "candidate_fallback_store_instruction_offset": 45216,
+    "candidate_framebuffer_load_instruction_offset": 39592,
+    "candidate_offset": 432704,
+    "candidate_store_instruction_offset": 45176,
+    "evidence_kind": "exact-binary-disassembly",
+    "hook_expected_offset": 500200,
+    "matches": false,
+    "storage_bytes": 8
+  },
+  "backing_scale_layout_established": false,
+  "candidate_UUID": "b5914ec6-6459-3aa0-9f8e-ec4a28214176",
+  "candidate_sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e",
+  "copied_constructor_witness_offset": 45540,
+  "device_acceptance": false,
+  "device_mutations": 0,
+  "known_address_mismatch_count": 6,
+  "launch_allowed": false,
+  "offset_comparisons": [
+    {
+      "candidate_offset": 37272,
+      "hook_expected_offset": 53524,
+      "matches": false,
+      "symbol": "_refreshCallback"
+    },
+    {
+      "candidate_offset": 39460,
+      "hook_expected_offset": 55764,
+      "matches": false,
+      "symbol": "_rfbGetFramebuffer"
+    },
+    {
+      "candidate_offset": 40040,
+      "hook_expected_offset": 56360,
+      "matches": false,
+      "symbol": "_rfbGetFramebufferUpdateInRect"
+    },
+    {
+      "candidate_offset": 69076,
+      "hook_expected_offset": 85560,
+      "matches": false,
+      "symbol": "_rfbSendFramebufferUpdate"
+    },
+    {
+      "candidate_offset": 431176,
+      "hook_expected_offset": 498680,
+      "matches": false,
+      "symbol": "_rfbScreen"
+    }
+  ],
+  "original_freeze_fixed": false,
+  "reason": "adapter_layout_incompatible_or_unreviewed",
+  "runtime_compatibility_verified": false,
+  "schema": "macws.vnc-launch-preflight.v1",
+  "scope": "read-only-static-refusal-gate",
+  "selected_hook_UUID": "2552c7f2-0946-3525-9771-d6d48b44c0e9",
+  "selected_hook_sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b",
+  "server_executed": false
+}

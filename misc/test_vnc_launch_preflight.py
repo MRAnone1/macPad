@@ -35,9 +35,30 @@ class PreflightTests(unittest.TestCase):
         self.assertIs(result['launch_allowed'], False)
         self.assertEqual(len(result['offset_comparisons']), 5)
         self.assertTrue(all(not row['matches'] for row in result['offset_comparisons']))
+        self.assertEqual(result['known_address_mismatch_count'], 6)
+        scale = result['backing_scale_comparison']
+        self.assertEqual(scale['candidate_offset'], 0x69a40)
+        self.assertEqual(scale['hook_expected_offset'], 0x7a1e8)
+        self.assertEqual(scale['candidate_store_instruction_offset'], 0xb078)
+        self.assertEqual(scale['candidate_framebuffer_load_instruction_offset'], 0x9aa8)
+        self.assertFalse(scale['matches'])
         self.assertIs(result['backing_scale_layout_established'], False)
         self.assertIs(result['actual_runtime_import_binding_verified'], False)
         self.assertEqual(result['device_mutations'], 0)
+
+    def test_scale_witness_never_reported_for_unreviewed_bytes(self):
+        result = gate.assess_pair(b'unknown', b'unknown')
+        self.assertNotIn('backing_scale_comparison', result)
+        self.assertNotIn('known_address_mismatch_count', result)
+
+    def test_scale_report_is_owned_and_does_not_grant_layout_acceptance(self):
+        binary, hook = actual_pair(self)
+        result = gate.assess_pair(binary.read_bytes(), hook.read_bytes())
+        result['backing_scale_comparison']['candidate_offset'] = 0
+        again = gate.assess_pair(binary.read_bytes(), hook.read_bytes())
+        self.assertEqual(again['backing_scale_comparison']['candidate_offset'], 0x69a40)
+        self.assertFalse(again['launch_allowed'])
+        self.assertFalse(again['backing_scale_layout_established'])
 
     def test_changed_hook_and_changed_candidate_fail_identity(self):
         binary, hook = actual_pair(self)

@@ -1,5 +1,10 @@
 # iPadOS 16.4.1: next single stopped control
 
+**1 January 2027 backing-scale witness.** [Exact candidate instructions](evidence/ipados-1641-vnc-scale-abi-20270101.md)
+locate the stored scale at `0x69a40`; the selected hook assumes `0x7a1e8`.
+The read-only preflight now reports six known address mismatches and still
+refuses the pair. No runtime patch, device run or desktop acceptance.
+
 **1 January 2027 standalone frame reader.** The [bounded legacy file reader](evidence/ipados-1641-vnc-frame-reader-20270101.md)
 now copies one locked, stable publication without mmap, retries or writes.
 18 new host methods pass in both repositories; no live frame or device was

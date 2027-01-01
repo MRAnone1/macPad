@@ -24,6 +24,20 @@ EXPECTED_OFFSETS = {
     '_rfbSendFramebufferUpdate': 0x14e38,
     '_rfbScreen': 0x79bf8,
 }
+# Exact-candidate instruction witness, not a symbol-name guess or a patch
+# address. rfbScreenInit+0x6c stores the backingScaleFactor result as d0;
+# +0x94 stores double 1.0 on the fallback path. Both address base+0x69a40.
+# assess_candidate pins the complete binary before this metadata is reported.
+BACKING_SCALE_WITNESS = {
+    'hook_expected_offset': 0x7a1e8,
+    'candidate_offset': 0x69a40,
+    'candidate_store_instruction_offset': 0xb078,
+    'candidate_fallback_store_instruction_offset': 0xb0a0,
+    'candidate_framebuffer_load_instruction_offset': 0x9aa8,
+    'storage_bytes': 8,
+    'matches': False,
+    'evidence_kind': 'exact-binary-disassembly',
+}
 
 
 def assess_pair(candidate_raw, hook_raw):
@@ -49,6 +63,9 @@ def assess_pair(candidate_raw, hook_raw):
                   selected_hook_sha256=HOOK_SHA256, selected_hook_UUID=HOOK_UUID,
                   copied_constructor_witness_offset=0xb1e4,
                   offset_comparisons=comparisons,
+                  backing_scale_comparison=dict(BACKING_SCALE_WITNESS),
+                  known_address_mismatch_count=sum(not row['matches'] for row in comparisons) +
+                      int(not BACKING_SCALE_WITNESS['matches']),
                   backing_scale_layout_established=False,
                   actual_wrapper_behavior_review_complete=False,
                   actual_runtime_import_binding_verified=False,
