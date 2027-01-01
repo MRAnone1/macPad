@@ -1,5 +1,10 @@
 # iPadOS 16.4.1: next single stopped control
 
+**1 January 2027 format-route trace.** [Exact selected-hook instructions](evidence/ipados-1641-vnc-producer-format-20270101.md)
+show BGRA8 guards and byte-preserving row copies on two reviewed routes. The
+final route requests a BGRA8 destination. This is bounded static evidence, not
+a live producer/run or whole-file format attestation; all admission gates remain.
+
 **1 January 2027 owned-frame component.** The [standalone C store](evidence/ipados-1641-vnc-owned-frame-20270101.md)
 keeps one immutable owned frame across up to sixteen client updates, refusing
 publication while any view is live. Eleven synthetic C scenarios pass under

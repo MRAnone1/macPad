@@ -1,0 +1,43 @@
+{
+  "all_writers_exhaustively_reviewed": false,
+  "date": "2027-01-01",
+  "device_acceptance": false,
+  "device_accessed": false,
+  "device_mutations": 0,
+  "direct_texture_guard": {
+    "comparison": 530860,
+    "pixel_format": 80,
+    "pixel_format_call": 530856,
+    "publisher_call": 532244,
+    "refusal_branch": 530864
+  },
+  "excerpt_sha256": "1fb534be10a6042f3a55b4017a535f12783acf2be9a09db2f8ba96b1e83dc3d1",
+  "final_route_observations": {
+    "base_address_call": 535456,
+    "bound_surface_check": 535416,
+    "commit": 538044,
+    "descriptor_call": 535008,
+    "requested_destination_pixel_format": 80,
+    "row_copy": 538020,
+    "texture_creation_call": 535064
+  },
+  "inband_guard": {
+    "commit": 472032,
+    "comparison": 471156,
+    "pixel_format": 80,
+    "pixel_format_call": 471152,
+    "refusal_branch": 471160,
+    "row_copy": 472008
+  },
+  "launch_allowed": false,
+  "legacy_file_pixel_format_attested": false,
+  "live_writer_route_verified": false,
+  "opaque_output_verified": false,
+  "original_freeze_fixed": false,
+  "process_generation_verified": false,
+  "producer_identity_verified": false,
+  "schema": "macws.vnc-producer-format-trace.v1",
+  "scope": "bounded-offline-selected-binary-routes",
+  "selected_hook_UUID": "2552C7F2-0946-3525-9771-D6D48B44C0E9",
+  "selected_hook_sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b"
+}
