@@ -1,0 +1,71 @@
+{
+  "VNC_compatibility_verified": false,
+  "candidate_UUID": "B5914EC6-6459-3AA0-9F8E-EC4A28214176",
+  "candidate_sha256": "21e045e9f529efd422cb50ae46552c305bcd1c294549517ecc7b7a1e082e7b1e",
+  "date": "2027-01-01",
+  "device_acceptance": false,
+  "device_accessed": false,
+  "device_mutations": 0,
+  "format_contract": "BGRX8888-caller-declaration-only",
+  "integrated_into_vnc": false,
+  "launch_allowed": false,
+  "legacy_pixel_format_attested": false,
+  "maximum_frame_bytes": 67108864,
+  "maximum_replacement_pixel_allocation_bytes": 134217728,
+  "maximum_update_leases": 16,
+  "native_test_modes": {
+    "sanitized": {
+      "exit_code": 0,
+      "named_C_scenarios": 11,
+      "sanitizer_diagnostics": false
+    },
+    "strict": {
+      "exit_code": 0,
+      "named_C_scenarios": 11,
+      "sanitizer_diagnostics": false
+    }
+  },
+  "new_runtime_switches": 0,
+  "original_freeze_fixed": false,
+  "process_generation_verified": false,
+  "producer_identity_verified": false,
+  "production_object_compilation": {
+    "arm64": {
+      "exit_code": 0,
+      "observed_object_architecture": "arm64",
+      "scope": "standalone-object-only-no-server-link-or-execution"
+    },
+    "arm64e": {
+      "exit_code": 0,
+      "observed_object_architecture": "arm64e",
+      "scope": "standalone-object-only-no-server-link-or-execution"
+    }
+  },
+  "runtime_patch": false,
+  "schema": "macws.vnc-owned-frame.v1",
+  "scope": "standalone-host-only-ownership-component",
+  "source_sha256": {
+    "misc/test_vnc_owned_frame.py": "f1950af5f112fed4855685a10460ce4a2eb8a7b850cf567bda9530af212d6018",
+    "misc/vnc_owned_frame.c": "4716ac3214f44c670802c9e60d839fb1ee1ed09a6ae58fbe1ac22b076837c4ef",
+    "misc/vnc_owned_frame.h": "5284ab4fc6ae0f0b57f37d19a54078b977a083f87ad644fc17d67f871cb19b9a",
+    "misc/vnc_owned_frame_test.c": "4c2d65feb0ebc55df1c837262045a497d20743c382783524990beb5a15d10bb4"
+  },
+  "upstream_source_commit": "df60d781812b2f36f21fc4037bad66638df3a7c1",
+  "verification": {
+    "error_records": 0,
+    "failure_records": 43,
+    "focused_python_methods": 50,
+    "full_suite_green": false,
+    "full_tests": 1646,
+    "named_C_scenarios_per_native_mode": 11,
+    "native_modes": [
+      "strict",
+      "ASan+UBSan"
+    ],
+    "new_python_methods": 2,
+    "protocol_compile_and_run_passed": true,
+    "runtime_switch_audit_passed": true,
+    "same_failure_ids_as_previous": true,
+    "whitespace_passed": true
+  }
+}

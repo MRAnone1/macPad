@@ -1,5 +1,11 @@
 # iPadOS 16.4.1: next single stopped control
 
+**1 January 2027 owned-frame component.** The [standalone C store](evidence/ipados-1641-vnc-owned-frame-20270101.md)
+keeps one immutable owned frame across up to sixteen client updates, refusing
+publication while any view is live. Eleven synthetic C scenarios pass under
+strict and ASan/UBSan runs; arm64/arm64e objects compile. It is not linked into
+VNC; format/run attestation and source integration remain open. No device run.
+
 **1 January 2027 backing-scale witness.** [Exact candidate instructions](evidence/ipados-1641-vnc-scale-abi-20270101.md)
 locate the stored scale at `0x69a40`; the selected hook assumes `0x7a1e8`.
 The read-only preflight now reports six known address mismatches and still
