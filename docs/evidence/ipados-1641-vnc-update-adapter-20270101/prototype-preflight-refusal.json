@@ -1,0 +1,11 @@
+{
+  "schema": "macws.vnc-launch-preflight.v1",
+  "scope": "read-only-static-refusal-gate",
+  "launch_allowed": false,
+  "server_executed": false,
+  "device_mutations": 0,
+  "runtime_compatibility_verified": false,
+  "device_acceptance": false,
+  "original_freeze_fixed": false,
+  "reason": "unreviewed_candidate_identity"
+}

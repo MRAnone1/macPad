@@ -1,0 +1,15 @@
+{
+  "schema": "macws.vnc-update-prototype-build.v1",
+  "source_commit": "df60d781812b2f36f21fc4037bad66638df3a7c1",
+  "prototype_bytes": 545008,
+  "prototype_sha256": "030f0e7bd12d0caf0b45f13bf0384f6b813825afe1f4bafc4001ebb544d78274",
+  "prototype_UUID": "ac7fe78d-369f-3244-97ba-b72182afb6bc",
+  "server_executed": false,
+  "CODE_SIGNING_ALLOWED": false,
+  "device_accessed": false,
+  "launch_allowed": false,
+  "startup_capture_adapted": false,
+  "provider_configured": false,
+  "device_acceptance": false,
+  "region_geometry_and_area_guard": true
+}

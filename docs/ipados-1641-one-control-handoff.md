@@ -1,5 +1,11 @@
 # iPadOS 16.4.1: next single stopped control
 
+**1 January 2027 update-path integration.** The [pinned source prototype](evidence/ipados-1641-vnc-update-adapter-20270101.md)
+wraps the actual send body with backend-owned deferred receipts, fixed Raw/native
+format guards and bounded rectangle validation. The separate arm64 server links,
+but is never run; startup/provider/deadlines remain unadapted. The existing
+preflight refuses its new identity. No desktop or device acceptance.
+
 **1 January 2027 format-route trace.** [Exact selected-hook instructions](evidence/ipados-1641-vnc-producer-format-20270101.md)
 show BGRA8 guards and byte-preserving row copies on two reviewed routes. The
 final route requests a BGRA8 destination. This is bounded static evidence, not

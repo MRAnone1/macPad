@@ -1,0 +1,54 @@
+{
+  "compile_time_profile": "MACWS_VNC_OWNED_UPDATE_PROTOTYPE",
+  "date": "2027-01-01",
+  "device_acceptance": false,
+  "device_accessed": false,
+  "device_mutations": 0,
+  "generated_sha256s": {
+    "macws_vnc_owned_profile.h": "68544834a2d94902984f8856dbf7c4e303988c5c639808f66e766dcfda61145f",
+    "macws_vnc_owned_update.inc": "7e0fc5ef544e5b0ebd3c52578d7382620474b92bdb9003f554fca7f4c0c7471e",
+    "rfbserver.c": "006a06bbed6607e803c393bb398e1c802644e381875f6c95dcc646b00023eb2e"
+  },
+  "launch_allowed": false,
+  "legacy_pixel_format_attested": false,
+  "max_rectangles": 4096,
+  "max_transaction_slots": 16,
+  "new_runtime_switches": 0,
+  "original_freeze_fixed": false,
+  "process_generation_verified": false,
+  "producer_identity_verified": false,
+  "provider_configured_by_startup": false,
+  "schema": "macws.vnc-update-adapter-evidence.v1",
+  "scope": "offline-update-only-source-prototype",
+  "server_executed": false,
+  "source_commit": "df60d781812b2f36f21fc4037bad66638df3a7c1",
+  "source_sha256": "44f7beabdfa826d66e256b9bae5e7b37e18e86840167112ef11bb2c1abb120f9",
+  "source_sha256s": {
+    "test_vnc_source_update_profile.py": "5fc078934df904b2f8b5cb26287d5497a1cabb30556aad5fcc2a229cc06b6524",
+    "test_vnc_update_adapter.py": "07ff7d45e7d3475b420b954b8279a8e473e75608bda581ea4f3a9b4e70b4659d",
+    "vnc_source_update_profile.py": "f9dd867d3c429a694deed1086bbb20774e9ece402da6b07919412ffb91850867",
+    "vnc_source_update_test.c": "7980f201aba24d77b9e71f4932641937fd43b42f5f525e608c438f9a08570c38",
+    "vnc_update_adapter.c": "b840e689fbdb507cc9ee86ba47bf8fdcd3e6e5c08d61db2abddceca8d3263232",
+    "vnc_update_adapter.h": "9db223d2098847842a71eebf627418ffddd07db7d2cba0523577a7b7bd6188a4",
+    "vnc_update_adapter_test.c": "b4f0e217638a17a2e64edc2a88fc430adfc0fdd3e83268ff2f25fea0a97e572d"
+  },
+  "startup_capture_adapted": false,
+  "total_update_area_bounded_to_frame": true,
+  "verification": {
+    "error_records": 0,
+    "failure_records": 43,
+    "focused_python_methods": 55,
+    "full_suite_green": false,
+    "full_tests": 1651,
+    "generated_source_C_scenarios_per_native_mode": 5,
+    "native_modes": [
+      "strict",
+      "ASan+UBSan"
+    ],
+    "new_adapter_C_scenarios_per_native_mode": 8,
+    "new_python_methods": 5,
+    "protocol_compile_and_run_passed": true,
+    "runtime_switch_audit_passed": true,
+    "same_failure_ids_as_previous": true
+  }
+}
