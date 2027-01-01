@@ -1,5 +1,11 @@
 # iPadOS 16.4.1: next single stopped control
 
+**1 January 2027 standalone frame reader.** The [bounded legacy file reader](evidence/ipados-1641-vnc-frame-reader-20270101.md)
+now copies one locked, stable publication without mmap, retries or writes.
+18 new host methods pass in both repositories; no live frame or device was
+read. This is a separate component, not a VNC/backend installation. The existing
+VNC pair remains refused pending its versioned adapter/capture contract.
+
 **Year-end 31 December VNC refusal.** [Exact selected-hook disassembly and candidate symbols](evidence/ipados-1641-vnc-preflight-20261231.md)
 prove five fixed adapter offsets do not match this newly built server. The new
 read-only preflight refuses the pair before any execution; no runtime is patched.

@@ -1,0 +1,60 @@
+{
+  "provenance": "synthetic-host-fixture-not-device-evidence",
+  "stale_counter_refusal": {
+    "VNC_compatibility_verified": false,
+    "device_acceptance": false,
+    "original_freeze_fixed": false,
+    "physical_presentation_verified": false,
+    "process_generation_verified": false,
+    "producer_identity_verified": false,
+    "reason": "sequence_not_newer",
+    "schema": "macws.vnc-file-snapshot.v1",
+    "snapshot_consistent": false
+  },
+  "successful_file_checks": {
+    "VNC_compatibility_verified": false,
+    "bytes_per_pixel": 4,
+    "device_acceptance": false,
+    "file_bytes": 72,
+    "height": 2,
+    "original_freeze_fixed": false,
+    "physical_presentation_verified": false,
+    "pixel_bytes": 48,
+    "pixel_format_attested": false,
+    "pixel_sha256": "74d8732d5ae70f5b80fefb9b51890305398ba23a4912282f3af938a8b0f5600e",
+    "process_generation_verified": false,
+    "producer_identity_verified": false,
+    "publication_sequence": 2,
+    "quarter_pixel_bytes": [
+      [
+        0,
+        0,
+        255,
+        255
+      ],
+      [
+        0,
+        255,
+        0,
+        255
+      ],
+      [
+        255,
+        0,
+        0,
+        255
+      ],
+      [
+        0,
+        255,
+        255,
+        255
+      ]
+    ],
+    "schema": "macws.vnc-file-snapshot.v1",
+    "scope": "one-legacy-file-snapshot-only",
+    "snapshot_consistent": true,
+    "stride": 24,
+    "width": 4
+  }
+}

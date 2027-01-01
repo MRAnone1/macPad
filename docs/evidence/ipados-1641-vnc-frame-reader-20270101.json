@@ -1,0 +1,263 @@
+{
+  "VNC_compatibility_verified": false,
+  "VNC_server_changed": false,
+  "date": "2027-01-01",
+  "device_accessed_this_pass": false,
+  "existing_VNC_pair_still_refused": true,
+  "focused_VNC_methods_per_repository": 46,
+  "format_evidence": {
+    "consumer_function_offset": "0x2ee98",
+    "endianness": "little",
+    "excerpt_bytes": 2444,
+    "excerpt_sha256": "e3c9782e70d197ed517386def79f58e4b3b25c89aa9ab75b2e179e9e84d20a03",
+    "header_bytes": 16,
+    "height_offset": 8,
+    "literal_file_prefix_hex": "46434e56",
+    "magic_integer": "0x564e4346",
+    "payload_size": "stride * height",
+    "producer_function_offset": "0x7fe68",
+    "publication_counter_bytes": 8,
+    "sequence_offset": "16 + stride * height",
+    "stride_offset": 12,
+    "total_file_size": "24 + stride * height",
+    "width_offset": 4
+  },
+  "independent_review": {
+    "blocking_defects_found": false,
+    "date": "2027-01-01",
+    "limitations": [
+      "flock is advisory; snapshot_consistent records agreement among bounded observations, not proof that all writers cooperated or that uncooperative mmap writes cannot race.",
+      "Producer identity/run generation must be independently bound; same-size restarts can reuse counters. Existing flags correctly remain false.",
+      "The CLI signal alarm does not replace a parent deadline for filesystem stalls.",
+      "Failure JSON currently omits pixel_format_attested rather than explicitly emitting false; no positive format claim is made."
+    ],
+    "raw_output_note": "The independently executed run was observed in the tool result; reviewer did not retain separate raw stdout/stderr files. This receipt is a later record of that completed run, not a new execution.",
+    "repository": "MacWSBootingGuide-diagnostics-publication",
+    "review_scope": "read-only source/contract and semantic review; synthetic unit tests only",
+    "reviewer_raw_streams_saved_to_archive": false,
+    "schema": "macws.vnc-file-snapshot-independent-review.v1",
+    "scope_flags": {
+      "GPU_executed": false,
+      "VNC_compatibility_verified": false,
+      "device_accessed": false,
+      "display_verified": false,
+      "format_attested": false,
+      "original_freeze_fixed": false,
+      "producer_identity_verified": false,
+      "server_executed": false,
+      "source_edited": false
+    },
+    "sources": {
+      "misc/test_vnc_frame_snapshot.py": {
+        "bytes": 9883,
+        "sha256": "a826f243b0a520db835b1469e599050d7bd5624fd79dfa423757059faac9a4c3"
+      },
+      "misc/vnc_frame_snapshot.py": {
+        "bytes": 7263,
+        "sha256": "69e56e54f4b0b6c30aea8c2fbdf98a0a226aca3e888e3c6490855347f6568059"
+      }
+    },
+    "test_command": [
+      "python3",
+      "-m",
+      "unittest",
+      "misc.test_vnc_frame_snapshot",
+      "-v"
+    ],
+    "test_exit": 0,
+    "test_methods": 18,
+    "test_summary": "OK",
+    "tests_rerun_for_receipt": false,
+    "unittest_reported_seconds": 0.131
+  },
+  "live_frame_file_read": false,
+  "native_runtime_changed": false,
+  "new_test_methods": 18,
+  "original_freeze_fixed": false,
+  "preparation_started": "2026-12-31",
+  "producer_identity_verified": false,
+  "reader_bounds": {
+    "CLI_read_assessment_alarm_seconds": 10,
+    "automatic_retries": 0,
+    "file_data_reads": 5,
+    "library_parent_deadline_required": true,
+    "max_dimension": 8192,
+    "max_pixel_bytes": 67108864,
+    "max_stride_bytes": 1048576,
+    "mmap_used": false,
+    "nonblocking_shared_lock": true
+  },
+  "schema": "macws.vnc-frame-reader-evidence.v1",
+  "scope": "standalone-read-only-file-reader-and-host-tests-only",
+  "selected_hook_UUID": "2552c7f2-0946-3525-9771-d6d48b44c0e9",
+  "selected_hook_sha256": "bcd544a537fc81cbc16ec3fb8de2c7677708d35ada10c0caf044ba83f005340b",
+  "sources": {
+    "misc/test_vnc_frame_snapshot.py": {
+      "bytes": 9883,
+      "sha256": "a826f243b0a520db835b1469e599050d7bd5624fd79dfa423757059faac9a4c3"
+    },
+    "misc/vnc_frame_snapshot.py": {
+      "bytes": 7263,
+      "sha256": "69e56e54f4b0b6c30aea8c2fbdf98a0a226aca3e888e3c6490855347f6568059"
+    }
+  },
+  "synthetic_CLI_positive_exit": 0,
+  "synthetic_CLI_stale_exit": 2,
+  "timezone": "Europe/Zagreb",
+  "validation": {
+    "MacWSBootingGuide-diagnostics-publication": {
+      "audit": {
+        "exit": 0,
+        "seconds": 0.7356698340008734,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      "focused": {
+        "exit": 0,
+        "seconds": 0.7363570419984171,
+        "streams": {
+          "stderr": {
+            "bytes": 7530,
+            "sha256": "6317f1c86b02a38a94971dc6390ec9a227daf01469b32a64bb95b7c098d4e092"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "tests": 46
+      },
+      "full": {
+        "error_records": 0,
+        "exit": 1,
+        "failure_records": 43,
+        "same_failure_multiset_as_retained_baseline": true,
+        "seconds": 74.37798066599498,
+        "streams": {
+          "stderr": {
+            "bytes": 54444,
+            "sha256": "05a0ae39cd6ced64c9c47906067220c36ea5acc22d7a7436f1befd5e44669b30"
+          },
+          "stdout": {
+            "bytes": 832,
+            "sha256": "4185b44841505cbe9fbfcc3d80fd52879c693c442211fbd107eda107ffd63336"
+          }
+        },
+        "tests": 1646
+      },
+      "protocol-build": {
+        "exit": 0,
+        "seconds": 0.19050466699991375,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "protocol-run": {
+        "exit": 0,
+        "seconds": 0.3534528330055764,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    },
+    "macPad": {
+      "audit": {
+        "exit": 0,
+        "seconds": 0.735633542004507,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 102,
+            "sha256": "f8542d280bc836a9f2a9532585798c2c6fa9f56661bf0c79593ff08de37e12b0"
+          }
+        }
+      },
+      "focused": {
+        "exit": 0,
+        "seconds": 0.7359853330053738,
+        "streams": {
+          "stderr": {
+            "bytes": 7530,
+            "sha256": "01cbb783b13ae5d2ea6a82a76543a68d1d56acc2aa21b324cf6e2dd215cad9cb"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        },
+        "tests": 46
+      },
+      "full": {
+        "error_records": 0,
+        "exit": 1,
+        "failure_records": 43,
+        "same_failure_multiset_as_retained_baseline": true,
+        "seconds": 74.37824795799679,
+        "streams": {
+          "stderr": {
+            "bytes": 52025,
+            "sha256": "be2e2c0edbe71fc23f1bbbcb05f3b040e6addd6a93338d8fda28f74bbc492412"
+          },
+          "stdout": {
+            "bytes": 832,
+            "sha256": "4185b44841505cbe9fbfcc3d80fd52879c693c442211fbd107eda107ffd63336"
+          }
+        },
+        "tests": 1642
+      },
+      "protocol-build": {
+        "exit": 0,
+        "seconds": 0.1906317909961217,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          }
+        }
+      },
+      "protocol-run": {
+        "exit": 0,
+        "seconds": 0.3555223750008736,
+        "streams": {
+          "stderr": {
+            "bytes": 0,
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+          },
+          "stdout": {
+            "bytes": 32,
+            "sha256": "ddf6cc6f312c1cc8ddfa46fcca13d327c499d8f99042dffbc1755fb3296b88c5"
+          }
+        }
+      }
+    }
+  }
+}
